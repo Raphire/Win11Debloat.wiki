@@ -18,7 +18,7 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 
 ## Apps that are removed as part of the default mode
 
-### Microsoft bloat
+### Microsoft apps
 - Clipchamp.Clipchamp  
 - Microsoft.3DBuilder  
 - Microsoft.549981C3F5F10 (Cortana app)
@@ -59,7 +59,7 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - MicrosoftTeams (Old personal version of MS Teams from the MS Store)
 - MSTeams (New MS Teams app)
 
-### Third party bloat
+### Third party apps
 - ACGMediaPlayer  
 - ActiproSoftwareLLC  
 - AdobeSystemsIncorporated.AdobePhotoshopExpress  
