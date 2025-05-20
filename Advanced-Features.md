@@ -1,6 +1,6 @@
 ## Replacing pinned apps layout in Start
 
-Win11Debloat can replace the layout of pinned apps in the Windows 11 start menu for a specific user, or for all existing & new users. The script does this by replacing the `start2.bin` file that stores your list of pinned apps with a provided template file. This file is saved to `%localappdata%\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\LocalState\`. To get your own template file, simply create your desired pinned apps layout in Start and copy the `start2.bin` file from the location mentioned above. You can then use this file for other users or even on other computers.
+Win11Debloat can replace the layout of pinned apps in the Windows 11 start menu for a specific user, or for all existing & new users. The script does this by replacing the binary `start2.bin` file, which is responsible for storing your list of pinned apps, with a provided template file. To get your own template file, simply create your desired pinned apps layout in Start and copy the `start2.bin` file from `%localappdata%\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\LocalState\`. You can then use this file for other users or even on other computers.
 
 > [!CAUTION]
 > Ensure you use a valid `start2.bin` file from a Windows installation with version 22621 or later as a template. Using an invalid file will cause the Start layout to revert to the Windows default, and could cause other issues.
