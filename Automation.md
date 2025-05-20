@@ -15,7 +15,7 @@ This example will automatically download and run the latest version of Win11Debl
 
 ### Example 2: Run Win11Debloat in a background process
 
-This example starts a new powershell process where the script is executed in a hidden window. The process points to the script at `C:\Win11Debloat\Win11Debloat.ps1`. The script is run with 2 parameters: `-Silent` to ensure no user input is required, and `-RunDefaults` which runs the default settings automatically. `-Verb RunAs` ensures the command is run as administrator.
+This example starts a new powershell process where the script is executed in a hidden window. The process points to the script at `C:\Win11Debloat\Win11Debloat.ps1`. The script is run with 2 parameters: `-Silent` to ensure no user input is required, and `-RunDefaults` which runs the [default settings](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) automatically. `-Verb RunAs` ensures the command is run as administrator.
 
 ```Powershell
 Start-Process powershell.exe -PassThru -ArgumentList "-executionpolicy bypass -WindowStyle Hidden -File C:\Win11Debloat\Win11Debloat.ps1 -Silent -RunDefaults" -Verb RunAs
