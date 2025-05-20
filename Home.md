@@ -12,6 +12,10 @@ Win11Debloat is a lightweight and easy to use PowerShell script that allows you 
 
 Win11Debloat works for both Windows 10 and Windows 11. However, some features may be limited to specific Windows versions.
 
+### What changes are included as part of the default mode?
+
+[This page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) includes a full list of all changes included in the default mode.
+
 ### Can I undo changes made by Win11Debloat?
 
 All of the changes made by Win11Debloat can easily be reverted and almost all of the apps can be reinstalled through the Microsoft Store. A full guide on how to revert changes can be found [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes).
