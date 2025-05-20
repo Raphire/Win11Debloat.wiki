@@ -17,9 +17,9 @@ You can manually restore the pinned apps in your start menu using the backup cre
 ```
 %localappdata%\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\LocalState\
 ```
-3. In this folder you should see at least 2 files: `start2.bin` and `start2.bin.bak`. First, rename `start2.bin` to something else, like `start2.bin.old`
-5. Next, copy and paste the `start2.bin.bak` file inside the folder to duplicate it and name the copy `start2.bin`
-6. Lastly sign out of your user account or restart your PC. After logging back in your old start menu layout should be back!
+3. In this folder you should see at least 2 files: `start2.bin` and `start2.bin.bak`. Rename the `start2.bin` file to something else, like `start2.bin.old`
+4. Next, copy and paste the `start2.bin.bak` file inside the folder to duplicate it and name the copy `start2.bin`
+5. Lastly sign out of your user account or restart your PC. After logging back in your old start menu layout should be back!
 
 
 ## Re-enable Bing Web Search
