@@ -90,6 +90,8 @@ A table of all the supported parameters and what they do can be found below.
 | -DisableSuggestions                 |    Disable tips, tricks, suggestions and ads in start, settings, notifications and File Explorer. |
 | -DisableDesktopSpotlight            |    Disable the `Windows Spotlight` desktop background option. |
 | -DisableLockscreenTips              |    Disable tips & tricks on the lockscreen. |
+| -DisableSettings365Ads              |    Disable Microsoft 365 ads in Settings Home. |
+| -DisableSettingsHome                |    Hide the Settings Home page completely. Settings will open to the System tab instead. |
 | -DisableBing                        |    Disable & remove Bing web search, Bing AI & Cortana in Windows search. |
 | -DisableCopilot                     |    Disable and remove Microsoft Copilot. (Windows 11 only) |
 | -DisableRecall                      |    Disable Windows Recall snapshots. (Windows 11 only) |
@@ -107,7 +109,7 @@ A table of all the supported parameters and what they do can be found below.
 | -ShowSearchBoxTb                    |    Show search box on the taskbar. (Windows 11 only) |
 | -HideTaskview                       |    Hide the taskview button from the taskbar. (Windows 11 only) |
 | -HideChat                           |    Hide the chat (meet now) icon from the taskbar. |
-| -DisableWidgets                     |    Disable the widget service & hide the widget (news and interests) icon from the taskbar. |
+| -DisableWidgets                     |    Disable the widget service & hide the widget (news and interests) icon from the taskbar. This will also remove the `StartExperiencesApp`, which is responsible for `My feed` in the Widgets panel. |
 | -EnableEndTask                      |    Enable the `End Task` option in the taskbar right click menu. |
 | -HideHome                           |    Hide the home section from the File Explorer navigation pane and add a toggle in the File Explorer folder options. (Windows 11 only) |
 | -HideGallery                        |    Hide the gallery section from the File Explorer navigation pane and add a toggle in the File Explorer folder options. (Windows 11 only) |
