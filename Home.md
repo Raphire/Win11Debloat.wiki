@@ -14,7 +14,7 @@ Win11Debloat works for both Windows 10 and Windows 11. However, some features ma
 
 ### What changes are included as part of the default mode?
 
-[This page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) includes a full list of all changes included in the default mode.
+On [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) you can find a full list of all changes included in the default mode.
 
 ### Can I undo changes made by Win11Debloat?
 
