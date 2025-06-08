@@ -7,7 +7,7 @@ All of the functionality offered by Win11Debloat is available right from the com
 
 ### Example 1: Automatically download and run Win11Debloat
 
-This example will automatically download and run the latest version of Win11Debloat. 4 parameters are passed to the script in this example: `-Silent` to ensure no user input is required, `-CreateRestorePoint` ensures a restore point is created before execution, `-RemoveApps` removes the [default selection](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#default-apps) of bloatware apps, and `-DisableTelemetry` disables telemetry.
+This example will automatically download and run the latest version of Win11Debloat. 4 parameters are passed to the script in this example: `-Silent` to ensure the script runs without requiring any user input, `-CreateRestorePoint` ensures a restore point is created before execution, `-RemoveApps` removes the [default selection](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#default-apps) of bloatware apps, and `-DisableTelemetry` disables telemetry.
 
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -Silent -CreateRestorePoint -RemoveApps -DisableTelemetry
@@ -15,7 +15,7 @@ This example will automatically download and run the latest version of Win11Debl
 
 ### Example 2: Run Win11Debloat in a background process
 
-This example starts a new powershell process where the script is executed in a hidden window. The process points to the script at `C:\Win11Debloat\Win11Debloat.ps1`. The script is run with 2 parameters: `-Silent` to ensure no user input is required, and `-RunDefaults` which runs the [default settings](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) automatically. `-Verb RunAs` ensures the command is run as administrator.
+This example starts a new powershell process where the script is executed in a hidden window. The process points to the script at `C:\Win11Debloat\Win11Debloat.ps1`. The script is run with 2 parameters: `-Silent` to ensure the script runs without requiring any user input, and `-RunDefaults` which runs the [default settings](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) automatically. `-Verb RunAs` ensures the command is run as administrator.
 
 ```Powershell
 Start-Process powershell.exe -PassThru -ArgumentList "-executionpolicy bypass -WindowStyle Hidden -File C:\Win11Debloat\Win11Debloat.ps1 -Silent -RunDefaults" -Verb RunAs
