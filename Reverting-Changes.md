@@ -3,7 +3,7 @@
 Nearly all applications removed by Win11Debloat can easily be reinstalled through the [Microsoft Store](https://apps.microsoft.com/home) or via their respective websites. Alternatively they can also be reinstalled via [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/). To my knowledge, the only apps that cannot (easily) be reinstalled are the `Microsoft Store` itself and the `XboxSpeechToTextOverlay`.
 
 > [!TIP]  
-> Some apps like [Xbox Game Bar](https://apps.microsoft.com/detail/9nzkpstsnw4p) cannot be found through the Microsoft Store search, eventhough these apps are actually available on the store. If this is the case for the app you want to reinstall, try looking for the app in the Microsoft Store `Library` tab or search for a direct link to the app's Microsoft Store page by other means.
+> Some apps like [Xbox Game Bar](https://apps.microsoft.com/detail/9nzkpstsnw4p) cannot be found through the Microsoft Store search, even though these apps are actually available on the store. If this is the case for the app you want to reinstall, try looking for the app in the Microsoft Store `Library` tab or search for a direct link to the app's Microsoft Store page by other means.
 
 If you removed the Microsoft Store itself please refer to [this guide](https://www.elevenforum.com/t/uninstall-or-reinstall-microsoft-store-app-in-windows-10-and-windows-11.11428/) to reinstall it.
 
