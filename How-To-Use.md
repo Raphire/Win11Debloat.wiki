@@ -86,6 +86,7 @@ A table of all the supported parameters and what they do can be found below.
 | -ReplaceStart `<PATH>`              |    Replace the pinned apps from start for the current user with your template file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#replacing-pinned-apps-layout-in-start) for more details. (Windows 11 update 22H2 or later only) |
 | -ReplaceStartAllUsers `<PATH>`      |    Replace the pinned apps from start for all existing and new users with your template file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#replacing-pinned-apps-layout-in-start) for more details. (Windows 11 update 22H2 or later only) |
 | <pre>-DisableStartRecommended</pre> |    Disable & hide the recommended section in the start menu. This will also change the start menu layout to `More pins`. |
+| -DisableStartPhoneLink              |    Disable the Phone Link mobile devices integration in the start menu. This will not uninstall or disable Phone Link itself. |
 | -DisableTelemetry                   |    Disable telemetry, diagnostic data & targeted ads. |
 | -DisableSuggestions                 |    Disable tips, tricks, suggestions and ads in start, settings, notifications and File Explorer. |
 | -DisableDesktopSpotlight            |    Disable the `Windows Spotlight` desktop background option. |
