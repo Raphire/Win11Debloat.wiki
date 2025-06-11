@@ -4,7 +4,7 @@ Win11Debloat can remove a wide variety of preinstalled applications from your PC
 
 <h3 id="default-apps">Apps that are removed by default</h3>
 
-These apps are removed when running the script in it's default mode, when running the script with the `-RemoveApps` parameter or  in custom mode by selecting option `1` when asked if you want to remove any pre-installed apps.
+These apps are removed when running the script in it's default mode, when running the script with the `-RemoveApps` parameter or  in custom mode by selecting option `1` when asked if you want to remove any apps.
 
 <details>
     <summary>Click to expand</summary>
