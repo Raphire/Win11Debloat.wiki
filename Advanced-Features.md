@@ -10,6 +10,20 @@ To replace the start menu, launch the script with the `-ReplaceStart` or `-Repla
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -ReplaceStart "C:/start2.bin"
 ```
 
+## Running as another user
+
+Win11Debloat can apply changes to a different user profile instead of the currently logged-in user. This allows you to quickly apply changes to multiple users, without having the switch accounts. It also makes it possible to run the script for users that do not have administrator rights.
+
+> [!IMPORTANT]
+> The specified user must have logged on at least once, and cannot be logged in at the time the script is run.
+
+To run Win11Debloat as another user, simply execute the script with the `-User` parameter, followed by the name of the user account. 
+
+Example:
+```Powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -User jack
+```
+
 ## Sysprep Mode
 
 Sysprep Mode in Win11Debloat lets you modify the default user profile of your Windows installation. This ensures that any new user accounts created after running the script will automatically inherit all of the changes made by the script. 
@@ -28,17 +42,3 @@ Example:
 With Sysprep Mode, Win11Debloat can even make changes to a Windows image before any accounts are created. To do this, you first need to enter Windows Audit Mode by pressing **CTRL+SHIFT+F3** in the OOBE (Out-Of-Box-Experience) screen. This will boot your computer into Windows' built-in administrator account. From there, start a new Powershell window as administrator and launch the script with the `-Sysprep` parameter as explained above. Once the script completes, simply exit Windows Audit Mode and you're done! All user accounts will have the changes automatically applied to them.
 
 Please refer to [this article](https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/boot-windows-to-audit-mode-or-oobe?view=windows-11) from Microsoft for more information about Windows Audit Mode.
-
-## Running as another user
-
-Win11Debloat can apply changes to a different user profile instead of the currently logged-in user. This allows you to quickly apply changes to multiple users, without having the switch accounts. It also makes it possible to run the script for users that do not have administrator rights.
-
-> [!IMPORTANT]
-> The specified user must have logged on at least once, and cannot be logged in at the time the script is run.
-
-To run Win11Debloat as another user, simply execute the script with the `-User` parameter, followed by the name of the user account. 
-
-Example:
-```Powershell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -User jack
-```
