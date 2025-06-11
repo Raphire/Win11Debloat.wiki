@@ -22,5 +22,5 @@ All of the changes made by Win11Debloat can easily be reverted and almost all of
 
 ### Why do some settings say "managed by your organization"?
 
-This shows up because Win11Debloat uses so-called local machine policies to change certain settings. Policies are normally used by organisations to lock certain settings to prevent users from changing them. We try to avoid using policies as much as possible, but for some settings it's the only way to do it. If you want to change the setting you can use our guide [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes).
+This shows up because Win11Debloat uses so-called local machine policies to change certain settings. Policies are normally used by organisations to lock certain settings to prevent users from changing them. We try to avoid using policies as much as possible, but for some settings it's the only way to do it. If you want to revert any of these changes you can use our guide [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes).
 
