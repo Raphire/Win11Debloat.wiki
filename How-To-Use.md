@@ -103,6 +103,9 @@ A table of all the supported parameters and what they do can be found below.
 | -ShowHiddenFolders                  |    Show hidden files, folders and drives. |
 | -ShowKnownFileExt                   |    Show file extensions for known file types. |
 | -HideDupliDrive                     |    Hide duplicate removable drive entries from the File Explorer navigation pane, so only the entry under `This PC` remains. |
+| -EnableDarkMode                     |    Enable dark mode for system and apps. |
+| -DisableTransparency                |    Disable transparency effects. |
+| -DisableAnimations                  |    Disable animations and visual effects. |
 | -TaskbarAlignLeft                   |    Align taskbar icons to the left. (Windows 11 only) |
 | -HideSearchTb                       |    Hide search icon from the taskbar. (Windows 11 only) |
 | -ShowSearchIconTb                   |    Show search icon on the taskbar. (Windows 11 only) |
