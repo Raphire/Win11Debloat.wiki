@@ -212,7 +212,7 @@ Below is a table with all parameters related to app removal that are supported b
 | Parameter | Description |
 | :-------: | ----------- |
 | -RemoveApps                          |    Remove the default selection of bloatware apps. |
-| <pre>-RemoveAppsCustom</pre>           |    Remove all apps specified in the 'CustomAppsList' file. No apps will be removed if this file does not exist. IMPORTANT: You can generate your custom apps list by running the script with the `-RunAppsListGenerator` parameter as explained [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#generating-a-custom-apps-list). |
+| <pre>-RemoveAppsCustom</pre>           |    Remove all apps specified in the `CustomAppsList` file. No apps will be removed if this file does not exist. IMPORTANT: You can generate your custom apps list by running the script with the `-RunAppsListGenerator` parameter as explained [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#generating-a-custom-apps-list). |
 | -RemoveCommApps                     |    Remove the Mail, Calendar, and People apps. |
 | -RemoveW11Outlook                  |    Remove the new Outlook for Windows app. |
 | -RemoveDevApps                      |    Remove developer-related apps such as Remote Desktop, DevHome and Power Automate. |
