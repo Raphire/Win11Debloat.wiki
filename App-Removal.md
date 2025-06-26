@@ -187,7 +187,7 @@ Any time you use the app selection interface, the script will generate a `Custom
 > [!NOTE]
 > The `CustomAppsList` file is saved to the root folder of the script. If you used the Quick method to launch the script, this file can be found at `%temp%\Win11Debloat`
 
-If you wish to generate a `CustomAppsList` file without actually removing any apps, simply launch the script with the `-RunAppsListGenerator` parameter. 
+If you wish to generate a `CustomAppsList` file without actually removing any apps, you can launch the script with the `-RunAppsListGenerator` parameter.
 
 Example: 
 ```Powershell
