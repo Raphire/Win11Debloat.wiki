@@ -96,6 +96,8 @@ A table of all the supported parameters and what they do can be found below.
 | -DisableBing                        |    Disable & remove Bing web search, Bing AI & Cortana in Windows search. |
 | -DisableCopilot                     |    Disable and remove Microsoft Copilot. (Windows 11 only) |
 | -DisableRecall                      |    Disable Windows Recall snapshots. (Windows 11 only) |
+| -DisablePaintAI                     |    Disable AI features in Paint. (Windows 11 only) |
+| -DisableNotepadAI                   |    Disable AI features in Notepad. (Windows 11 only) |
 | -RevertContextMenu                  |    Restore the old Windows 10 style context menu. (Windows 11 only) |
 | -DisableMouseAcceleration           |    Turn off Enhance Pointer Precision, also known as mouse acceleration. Requires reboot to apply. |
 | -DisableStickyKeys                  |    Disable the Sticky Keys keyboard shortcut. |
@@ -115,6 +117,7 @@ A table of all the supported parameters and what they do can be found below.
 | -HideChat                           |    Hide the chat (meet now) icon from the taskbar. |
 | -DisableWidgets                     |    Disable the widget service & hide the widget (news and interests) icon from the taskbar. This will also remove the `StartExperiencesApp`, which is responsible for `My feed` in the Widgets panel. |
 | -EnableEndTask                      |    Enable the `End Task` option in the taskbar right click menu. |
+| -EnableLastActiveClick              |    Enable the 'Last Active Click' behavior in the taskbar app area. This allows you to repeatedly click on an application's icon in the taskbar to switch focus between the open windows of that application. |
 | -HideHome                           |    Hide the home section from the File Explorer navigation pane and add a toggle in the File Explorer folder options. (Windows 11 only) |
 | -HideGallery                        |    Hide the gallery section from the File Explorer navigation pane and add a toggle in the File Explorer folder options. (Windows 11 only) |
 | -ExplorerToHome                     |    Change File Explorer to open to `Home`. |
