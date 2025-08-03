@@ -1,4 +1,4 @@
-All of the functionality offered by Win11Debloat is available right from the command line. This allows you to not only run Win11Debloat directly from Powershell, but also integrate it in your existing setup/configuration scripts or automate it using Task Scheduler. Below you can find a few different examples on how Win11Debloat can be used.
+All of the functionality offered by Win11Debloat is available right from the command line. This allows you to not only run Win11Debloat directly from Powershell, but also integrate it in your existing setup/configuration scripts or automate it using Task Scheduler. Below you can find a few different examples.
 
 > [!TIP]
 > Check out [this page](https://github.com/Raphire/Win11Debloat/wiki/How-To-Use#parameters) for a full list of all parameters that are supported by Win11Debloat. 
