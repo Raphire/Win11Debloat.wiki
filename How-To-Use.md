@@ -89,6 +89,7 @@ A table of all the supported parameters and what they do can be found below.
 | -DisableStartPhoneLink              |    Disable the Phone Link mobile devices integration in the start menu. This will not uninstall or disable Phone Link itself. |
 | -DisableTelemetry                   |    Disable telemetry, diagnostic data & targeted ads. |
 | -DisableSuggestions                 |    Disable tips, tricks, suggestions and ads in start, settings, notifications and File Explorer. |
+| -DisableEdgeAds                     |    Disable ads and the MSN news feed in Microsoft Edge. |
 | -DisableDesktopSpotlight            |    Disable the `Windows Spotlight` desktop background option. |
 | -DisableLockscreenTips              |    Disable tips & tricks on the lockscreen. |
 | -DisableSettings365Ads              |    Disable Microsoft 365 ads in Settings Home. |
@@ -96,6 +97,7 @@ A table of all the supported parameters and what they do can be found below.
 | -DisableBing                        |    Disable & remove Bing web search, Bing AI & Cortana in Windows search. |
 | -DisableCopilot                     |    Disable and remove Microsoft Copilot. (Windows 11 only) |
 | -DisableRecall                      |    Disable Windows Recall snapshots. (Windows 11 only) |
+| -DisableEdgeAI                      |    Disable AI features in Edge. (Windows 11 only) |
 | -DisablePaintAI                     |    Disable AI features in Paint. (Windows 11 only) |
 | -DisableNotepadAI                   |    Disable AI features in Notepad. (Windows 11 only) |
 | -RevertContextMenu                  |    Restore the old Windows 10 style context menu. (Windows 11 only) |
