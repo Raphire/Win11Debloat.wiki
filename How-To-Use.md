@@ -56,6 +56,8 @@ This method supports command-line parameters to customize the behaviour of the s
 
 After launching the script you will be presented with a menu where you have a couple of options. To continue, simply enter the number of the desired option and hit enter. 
 
+<img width="930" height="234" alt="image" src="https://github.com/user-attachments/assets/4459803b-927b-448f-a338-97ef3b2be001" />
+
 ### (1) Default Mode
 
 The Default Mode allows you to quickly apply the changes that are recommended for most users. This includes uninstalling apps that most would consider bloatware, removing many annoying distractions across Windows and disabling telemetry and tracking. Please refer to [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) a full run-down of all changes that are included as part of the default mode.
