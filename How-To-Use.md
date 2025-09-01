@@ -80,7 +80,7 @@ As explained above, your custom settings and app selection are saved to the `Sav
 
 ## Parameters
 
-Both the quick and advanced launch methods support command-line parameters which allow you to customize the behaviour of Win11Debloat to meet your needs. To use parameters, simply launch the script as you normally would, but add the parameters you want to use at the end with spaces in between. 
+Both the quick and advanced launch methods support command-line parameters, these allow you to customize the behaviour of Win11Debloat to meet your needs. To use parameters, simply launch the script as you normally would, but add the parameters you want to use at the end with spaces in between. 
 
 For instance, you can run the script with the `-RunDefaults` and `-Silent` parameters to quickly apply the default settings of the script and skip all interactive prompts. Example:
 
