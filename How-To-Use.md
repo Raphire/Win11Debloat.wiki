@@ -54,7 +54,9 @@ This method supports command-line parameters to customize the behaviour of the s
 
 ## Parameters
 
-Both the quick and advanced launch methods support command-line parameters, which allow you to customize the behaviour of Win11Debloat to meet your needs. To use parameters, simply launch the script as you normally would, but add the parameters you want to use at the end with spaces in between. Example:
+Both the quick and advanced launch methods support command-line parameters, which allow you to customize the behaviour of Win11Debloat to meet your needs. To use parameters, simply launch the script as you normally would, but add the parameters you want to use at the end with spaces in between. 
+
+For instance, you can run the script with the `-RunDefaults` and `-Silent` parameters to quickly apply the default settings of the script and skip all interactive prompts. Example:
 
 ```PowerShell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults -Silent
