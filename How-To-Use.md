@@ -56,25 +56,25 @@ This method supports command-line parameters to customize the behaviour of the s
 
 After launching the script you will be presented with a menu where you have a couple of options. To continue, simply enter the number of the desired option and hit enter. 
 
-### Default Mode (1)
+### (1) Default Mode
 
 The Default Mode allows you to quickly apply the changes that are recommended for most users. This includes uninstalling apps that most would consider bloatware, removing many annoying distractions across Windows and disabling telemetry and tracking. Please refer to [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) a full run-down of all changes that are included as part of the default mode.
 
-### Custom Mode (2)
+### (2) Custom Mode
 
 In the Custom Mode you have more control over what changes the script makes to your system. It is recommended that you carefully read through all the options here to prevent disabling features and apps that you may actually want to use. In case you do accidentally disable something that you want to re-enable, don't worry! We have a full guide [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes) on how to revert changes made by the script.
 
 Win11Debloat will automatically remember the settings you selected in Custom Mode, allowing you to quickly re-apply them whenever you run the script in the future. The last used settings are saved to the `SavedSettings` file in the root folder of the script. If you used the Quick Method to launch the script, this can be found in `%temp%/Win11Debloat`.
 
-### App Removal Mode (3)
+### (3) App Removal Mode
 
 If you're only interested in quickly removing pre-installed applications you can use the App Removal Mode. After selecting this mode you'll be greeted with an interface where you can select all the apps that you wish to uninstall. Apps that Win11Debloat considers bloatware will be selected by default. You can find more information about app removal [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal).
 
 Win11Debloat  will automatically remember your app selection, so you can quickly uninstall unwanted apps again. The custom apps selection is saved to the `CustomAppsList` file, found in the root folder of the script. If you used the Quick Method to launch the script, this can be found in `%temp%/Win11Debloat`.
 
-### Last Custom Settings (4)
+### (4) Apply Saved Custom Settings
 
-With this option, you can quickly apply the custom settings that you used last time. 
+With this option you can quickly apply the custom settings that you used last time. 
 
 As explained above, your custom settings and app selection are saved to the `SavedSettings` and `CustomAppsList` files respectively, which are saved to the root folder of the script. If you used the Quick Method to launch the script, these can be found in `%temp%/Win11Debloat`.
 
