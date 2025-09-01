@@ -76,9 +76,7 @@ Win11Debloat  will automatically remember your app selection, so you can quickly
 
 ### (4) Apply Saved Custom Settings
 
-With this option you can quickly apply the custom settings that you used last time. 
-
-As explained above, your custom settings and app selection are saved to the `SavedSettings` and `CustomAppsList` files respectively, which are saved to the root folder of the script. If you used the Quick Method to launch the script, these can be found in `%temp%/Win11Debloat`.
+With this option you can quickly apply the custom settings that you used last time. As explained above, your last used custom settings and app selection are saved to the `SavedSettings` and `CustomAppsList` files respectively, which are saved to the root folder of the script. If you used the Quick Method to launch the script, these can be found in `%temp%/Win11Debloat`.
 
 ## Parameters
 
