@@ -54,7 +54,7 @@ This method supports command-line parameters to customize the behaviour of the s
 
 ## Usage
 
-After launching the script you will be presented with a menu, where you have a couple of options. To continue, simply enter the number of the desired option and hit enter. 
+After launching the script you will be presented with a menu where you have a couple of options. To continue, simply enter the number of the desired option and hit enter. 
 
 ### Default Mode (1)
 
