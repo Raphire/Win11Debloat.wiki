@@ -72,6 +72,8 @@ Win11Debloat will automatically remember the settings you selected in Custom Mod
 
 If you're only interested in quickly removing pre-installed applications you can use the App Removal Mode. After selecting this mode you'll be greeted with an interface where you can select all the apps that you wish to uninstall. Apps that Win11Debloat considers bloatware will be selected by default. You can find more information about app removal [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal).
 
+<img width="402" height="534" alt="image" src="https://github.com/user-attachments/assets/07ebf180-641f-45ee-8665-1e36674dfa01" />
+
 Win11Debloat  will automatically remember your app selection, so you can quickly uninstall unwanted apps again. The custom apps selection is saved to the `CustomAppsList` file, found in the root folder of the script. If you used the Quick Method to launch the script, this can be found in `%temp%/Win11Debloat`.
 
 ### (4) Apply Saved Custom Settings
