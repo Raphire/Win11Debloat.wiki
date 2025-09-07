@@ -148,7 +148,7 @@ A table of all the supported parameters and what they do can be found below.
 | -ShowSearchBoxTb                    |    Show search box on the taskbar. (Windows 11 only) |
 | -HideTaskview                       |    Hide the taskview button from the taskbar. (Windows 11 only) |
 | -HideChat                           |    Hide the chat (meet now) icon from the taskbar. |
-| -DisableWidgets                     |    Disable the widget service & hide the widget (news and interests) icon from the taskbar. This will also remove the `StartExperiencesApp`, which is responsible for `My feed` in the Widgets panel. |
+| -DisableWidgets                     |    Disable the widget service, which disables widgets on the desktop and lockscreen. This will also remove the `StartExperiencesApp`, which is responsible for `My feed` in the Widgets panel. |
 | -EnableEndTask                      |    Enable the `End Task` option in the taskbar right click menu. |
 | -EnableLastActiveClick              |    Enable the 'Last Active Click' behavior in the taskbar app area. This allows you to repeatedly click on an application's icon in the taskbar to switch focus between the open windows of that application. |
 | -HideHome                           |    Hide the home section from the File Explorer navigation pane and add a toggle in the File Explorer folder options. (Windows 11 only) |
