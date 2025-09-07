@@ -134,6 +134,7 @@ A table of all the supported parameters and what they do can be found below.
 | -DisableMouseAcceleration           |    Turn off Enhance Pointer Precision, also known as mouse acceleration. Requires reboot to apply. |
 | -DisableStickyKeys                  |    Disable the Sticky Keys keyboard shortcut. |
 | -DisableFastStartup                 |    Disables Fast Start-up to ensure a full shutdown. |
+| <pre>-DisableModernStandbyNetworking</pre> | Disable network connectivity during Modern Standby to reduce battery drain during sleep. (Windows 11 only) |
 | -ShowHiddenFolders                  |    Show hidden files, folders and drives. |
 | -ShowKnownFileExt                   |    Show file extensions for known file types. |
 | -HideDupliDrive                     |    Hide duplicate removable drive entries from the File Explorer navigation pane, so only the entry under `This PC` remains. |
