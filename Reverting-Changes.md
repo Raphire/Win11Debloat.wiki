@@ -27,7 +27,7 @@ You can manually restore the pinned apps in your start menu using the backup cre
 
 ## Re-enable Bing Web Search
 
-Bing Web Search in Windows Search can be restored by running the `Enable_Bing_Cortana_In_Search.reg` file that is provided by the script, You can find it by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download this registry file [here](https://github.com/Raphire/Win11Debloat/blob/d785704e0811b907f01847a5d995f2fd0f175a0f/Regfiles/Undo/Enable_Bing_Cortana_In_Search.reg).
+Bing Web Search in Windows Search can be restored by running the `Enable_Bing_Cortana_In_Search.reg` file that is provided by the script. You can find it by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download this registry file [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Bing_Cortana_In_Search.reg).
 
 If your Windows Region is set to a country within the EEA (European Economic Area) you may also need to reinstall the [Web Search from Microsoft Bing](https://apps.microsoft.com/detail/9nzbf4gt040c) app. Ensure this app is enabled in the Windows Search settings.
 
@@ -43,6 +43,13 @@ Once opened, navigate to the view tab and scroll all the way down. Here you can 
 ![image](https://github.com/user-attachments/assets/3f38371a-6793-446e-b699-7d7793b204af)
 
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
+
+
+## Re-enable settings in Microsoft Edge
+
+Win11Debloat may have disabled/locked certain settings in Microsoft Edge. You can unlock these settings by using the registry files: `Allow_Edge_Telemetry.reg`, `Enable_Edge_Ads_And_Suggestions.reg` and `Enable_Edge_AI_Features.reg` respectively. You can find these files by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download the registry files individually [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Allow_Edge_Telemetry.reg), [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Edge_Ads_And_Suggestions.reg) and [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Edge_AI_Features.reg).
+
+You will need to fully restart Microsoft Edge to apply the changes.
 
 
 ## Reverting other changes
