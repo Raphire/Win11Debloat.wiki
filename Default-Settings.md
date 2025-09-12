@@ -49,7 +49,7 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - Microsoft.Office.Sway  
 - Microsoft.OneConnect  
 - Microsoft.Print3D  
-- Microsoft.StartExperiencesApp<sup>2</sup>
+- Microsoft.StartExperiencesApp<sup>2</sup> (Widgets app)
 - Microsoft.SkypeApp  
 - Microsoft.Todos  
 - Microsoft.WindowsAlarms  
