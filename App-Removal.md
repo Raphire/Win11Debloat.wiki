@@ -49,10 +49,11 @@ These apps are removed when running the script in it's default mode, when runnin
       - Microsoft.XboxApp (Old Xbox Console Companion App, no longer supported)
       - Microsoft.ZuneVideo  
       - MicrosoftCorporationII.MicrosoftFamily (Microsoft Family Safety)
+      - MicrosoftCorporationII.QuickAssist (Remote assistance tool)
       - MicrosoftTeams (Old personal version of MS Teams from the MS Store)
       - MSTeams (New MS Teams app)
   
-      Third party bloat:
+      Third party bloat:    
       - ACGMediaPlayer  
       - ActiproSoftwareLLC  
       - AdobeSystemsIncorporated.AdobePhotoshopExpress  
@@ -65,7 +66,6 @@ These apps are removed when running the script in it's default mode, when runnin
       - CyberLinkMediaSuiteEssentials  
       - DisneyMagicKingdoms  
       - Disney 
-      - Dolby  
       - DrawboardPDF  
       - Duolingo-LearnLanguagesforFree  
       - EclipseManager  
@@ -94,7 +94,6 @@ These apps are removed when running the script in it's default mode, when runnin
       - Shazam  
       - Sidia.LiveWallpaper  
       - SlingTV  
-      - Speed Test  
       - Spotify  
       - TikTok
       - TuneInRadio  
