@@ -28,7 +28,7 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - Microsoft.BingFoodAndDrink 
 - Microsoft.BingHealthAndFitness
 - Microsoft.BingNews  
-- Microsoft.BingSearch (Bing web search in Windows)
+- Microsoft.BingSearch<sup>1</sup> (Bing web search in Windows)
 - Microsoft.BingSports  
 - Microsoft.BingTranslator  
 - Microsoft.BingTravel   
@@ -49,6 +49,7 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - Microsoft.Office.Sway  
 - Microsoft.OneConnect  
 - Microsoft.Print3D  
+- Microsoft.StartExperiencesApp<sup>2</sup>
 - Microsoft.SkypeApp  
 - Microsoft.Todos  
 - Microsoft.WindowsAlarms  
@@ -58,6 +59,7 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - Microsoft.XboxApp (Old Xbox Console Companion App, no longer supported)
 - Microsoft.ZuneVideo  
 - MicrosoftCorporationII.MicrosoftFamily (Microsoft Family Safety)
+- MicrosoftCorporationII.QuickAssist (Remote assistance tool)
 - MicrosoftTeams (Old personal version of MS Teams from the MS Store)
 - MSTeams (New MS Teams app)
 
@@ -74,7 +76,6 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - CyberLinkMediaSuiteEssentials  
 - DisneyMagicKingdoms  
 - Disney 
-- Dolby  
 - DrawboardPDF  
 - Duolingo-LearnLanguagesforFree  
 - EclipseManager  
@@ -103,7 +104,6 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - Shazam  
 - Sidia.LiveWallpaper  
 - SlingTV  
-- Speed Test  
 - Spotify  
 - TikTok
 - TuneInRadio  
@@ -112,3 +112,6 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - WinZipUniversal  
 - Wunderlist  
 - XING
+
+<sup>1</sup> Removed when disabling Bing web search, Bing AI and Cortana from Windows search<br>
+<sup>2</sup> Removed when disabling widgets on the taskbar & lockscreen
