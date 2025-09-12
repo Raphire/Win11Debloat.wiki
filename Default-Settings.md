@@ -8,14 +8,15 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - Remove the default selection of bloatware apps. (See below for full list)
 - Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
 - Disable tips, tricks, suggestions and ads in start, settings, notifications, File Explorer, and on the lockscreen.
-- Disable ads and the MSN news feed in Microsoft Edge.
+- Disable ads, suggestions and the MSN news feed in Microsoft Edge.
 - Disable & remove Bing web search, Bing AI and Cortana from Windows search.
 - Disable & remove Microsoft Copilot. (W11 only)
+- Disable Windows Recall snapshots. (W11 only)
 - Disable Fast Start-up to ensure a full shutdown.
 - Disable network connectivity during Modern Standby to reduce battery drain. (W11 only)
 - Show file extensions for known file types.
 - Hide the 3D objects folder under 'This pc' from File Explorer. (W10 only)
-- Disable the widget service & hide the icon from the taskbar.
+- Disable widgets on the taskbar & lockscreen.
 - Hide the Chat (meet now) icon from the taskbar.
 
 ## Apps that are removed as part of the default mode
