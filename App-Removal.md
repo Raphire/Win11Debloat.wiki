@@ -1,6 +1,6 @@
 ## Supported apps
 
-Win11Debloat can remove a wide variety of preinstalled applications from your PC, be it apps from Microsoft, OEMs such as HP, or third parties such as TikTok. The script uses built-in Windows package management tools for removing these apps, such as [Appx](https://learn.microsoft.com/en-us/powershell/module/appx/) and [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/).
+Win11Debloat can remove a wide variety of preinstalled applications from your PC, be it apps from Microsoft, OEMs such as HP, or third parties such as TikTok. The script uses Windows' built-in package management tools [Appx](https://learn.microsoft.com/en-us/powershell/module/appx/) and [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) to remove these apps.
 
 Below is a list of all apps that can be removed by Win11Debloat. Separated into apps that are removed by default, and apps that are not removed by default.
 
