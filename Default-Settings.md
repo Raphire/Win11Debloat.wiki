@@ -24,7 +24,7 @@ Example:
 
 ## Default selection of apps
 
-These apps are removed when opting to remove the default selection of apps. This includes apps from both Microsoft and third parties.
+These apps are uninstalled when you opt to remove the default selection of apps. This list includes both apps from Microsoft themselves, aswell as third-party apps that commonly come pre-installed with Windows.
 
 ### Microsoft apps
 - Clipchamp.Clipchamp  
