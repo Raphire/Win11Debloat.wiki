@@ -60,7 +60,7 @@ After launching the script you will be presented with a menu where you have a co
 
 ### (1) Default Mode
 
-The Default Mode allows you to quickly apply the changes that are recommended for most users. This includes uninstalling apps that most would consider bloatware, removing many annoying distractions across Windows and disabling telemetry and tracking. Please refer to [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) a full run-down of all changes that are included as part of the default mode.
+Win11Debloat's default mode allows you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling the default or your custom selection of apps. Please refer to [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) a full run-down of all changes that are included as part of the default mode.
 
 ### (2) Custom Mode
 
