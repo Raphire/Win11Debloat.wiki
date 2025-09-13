@@ -64,7 +64,7 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 
 ### (2) Custom Mode
 
-In the Custom Mode you have more control over what changes the script makes to your system. It is recommended that you carefully read through all the options here to prevent disabling features and apps that you may actually want to use. In case you do accidentally disable something that you want to re-enable, don't worry! We have a full guide [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes) on how to revert changes made by the script.
+In the Custom Mode you have more control over what changes the script makes to your system. It is recommended that you carefully read through all the options here to prevent disabling features and removing apps that you may actually want to use. In case you do accidentally disable something that you want to re-enable, don't worry! We have a full guide [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes) on how to revert changes made by the script.
 
 Win11Debloat will automatically remember the settings you selected in Custom Mode, allowing you to quickly re-apply them whenever you run the script in the future. The last used settings are saved to the `SavedSettings` file in the root folder of the script. If you used the Quick Method to launch the script, this can be found in `%temp%/Win11Debloat`.
 
