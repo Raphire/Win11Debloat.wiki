@@ -1,11 +1,11 @@
-Win11Debloat's default mode allows you to quickly and easily apply the changes that are recommended for most people. This includes uninstalling apps that most would consider bloatware, removing many annoying distractions and disabling telemetry and tracking. To apply the default settings, launch the script as you normally would and select option `1` in the script menu. Alternatively, you can launch the script with the `-RunDefaults` parameter to immediately run the defaults without going through the menu. Example:
+Win11Debloat's default mode allows you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling the default or your custom selection of apps. To apply the default settings, launch the script as you normally would and select option `1` in the script menu. Alternatively, you can launch the script with the `-RunDefaults` parameter to immediately run the defaults without going through the menu or the app removal options. Example:
 
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults
 ```
   
 ## Changes included in the default mode
-- Remove the default selection of bloatware apps. (See below for full list)
+- Remove the default or your custom selection of apps. (See below for the default selection of apps)
 - Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
 - Disable tips, tricks, suggestions and ads in start, settings, notifications, File Explorer, and on the lockscreen.
 - Disable ads, suggestions and the MSN news feed in Microsoft Edge.
@@ -19,7 +19,9 @@ Win11Debloat's default mode allows you to quickly and easily apply the changes t
 - Disable widgets on the taskbar & lockscreen.
 - Hide the Chat (meet now) icon from the taskbar.
 
-## Apps that are removed as part of the default mode
+## Default selection of apps
+
+These apps are removed when opting to remove the default selection of apps. This includes apps from both Microsoft and third parties.
 
 ### Microsoft apps
 - Clipchamp.Clipchamp  
