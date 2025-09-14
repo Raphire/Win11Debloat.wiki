@@ -13,45 +13,45 @@ These apps are uninstalled when you opt to remove the default selection of apps.
     <blockquote>
       
       Microsoft bloat:
-      - Clipchamp.Clipchamp  
-      - Microsoft.3DBuilder  
-      - Microsoft.549981C3F5F10 (Cortana app)
-      - Microsoft.BingFinance  
-      - Microsoft.BingFoodAndDrink 
-      - Microsoft.BingHealthAndFitness
-      - Microsoft.BingNews 
-      - Microsoft.BingSports  
-      - Microsoft.BingTranslator  
-      - Microsoft.BingTravel   
-      - Microsoft.BingWeather  
-      - Microsoft.Copilot
-      - Microsoft.Getstarted (Cannot be uninstalled in Windows 11)
-      - Microsoft.Messaging  
-      - Microsoft.Microsoft3DViewer  
-      - Microsoft.MicrosoftJournal
-      - Microsoft.MicrosoftOfficeHub  
-      - Microsoft.MicrosoftPowerBIForWindows  
-      - Microsoft.MicrosoftSolitaireCollection  
-      - Microsoft.MicrosoftStickyNotes  
-      - Microsoft.MixedReality.Portal  
-      - Microsoft.NetworkSpeedTest  
-      - Microsoft.News  
-      - Microsoft.Office.OneNote (Discontinued UWP version only, does not remove new MS365 versions)
-      - Microsoft.Office.Sway  
-      - Microsoft.OneConnect  
-      - Microsoft.Print3D  
-      - Microsoft.SkypeApp  
-      - Microsoft.Todos  
-      - Microsoft.WindowsAlarms  
-      - Microsoft.WindowsFeedbackHub  
-      - Microsoft.WindowsMaps  
-      - Microsoft.WindowsSoundRecorder  
+      - Clipchamp.Clipchamp (Video editor from Microsoft)
+      - Microsoft.3DBuilder (Basic 3D modeling software)
+      - Microsoft.549981C3F5F10 (Cortana app, discontinued)
+      - Microsoft.BingFinance (Finance news and tracking via Bing, discontinued)
+      - Microsoft.BingFoodAndDrink (Recipes and food news via Bing, discontinued)
+      - Microsoft.BingHealthAndFitness (Health and fitness tracking/news via Bing, discontinued)
+      - Microsoft.BingNews (News aggregator via Bing, replaced by Microsoft News/Start)
+      - Microsoft.BingSports (Sports news and scores via Bing, discontinued)
+      - Microsoft.BingTranslator (Translation service via Bing)
+      - Microsoft.BingTravel (Travel planning and news via Bing, discontinued)
+      - Microsoft.BingWeather (Weather forecast via Bing)
+      - Microsoft.Copilot (AI assistant integrated into Windows)
+      - Microsoft.Getstarted (Tips and introductory guide for Windows, cannot be uninstalled in Windows 11)
+      - Microsoft.Messaging (Messaging app, often integrates with Skype, largely deprecated) 
+      - Microsoft.Microsoft3DViewer (Viewer for 3D models)
+      - Microsoft.MicrosoftJournal (Digital note-taking app optimized for pen input)
+      - Microsoft.MicrosoftOfficeHub (Hub to access Microsoft Office apps and documents, precursor to Microsoft 365 app)
+      - Microsoft.MicrosoftPowerBIForWindows (Business analytics service client)
+      - Microsoft.MicrosoftSolitaireCollection (Collection of solitaire card games)
+      - Microsoft.MicrosoftStickyNotes (Digital sticky notes app, deprecated & replaced by OneNote)
+      - Microsoft.MixedReality.Portal (Portal for Windows Mixed Reality headsets)
+      - Microsoft.NetworkSpeedTest (Internet connection speed test utility)
+      - Microsoft.News (News aggregator. Replaced Bing News and now part of Microsoft Start)
+      - Microsoft.Office.OneNote (Digital note-taking app, Universal Windows Platform version)
+      - Microsoft.Office.Sway (Presentation and storytelling app)
+      - Microsoft.OneConnect (Mobile Operator management app, replaced by Mobile Plans)
+      - Microsoft.Print3D (3D printing preparation software)
+      - Microsoft.SkypeApp (Skype communication app, Universal Windows Platform version)
+      - Microsoft.Todos (To-do list and task management app)
+      - Microsoft.WindowsAlarms (Alarms & Clock app)
+      - Microsoft.WindowsFeedbackHub (App for providing feedback to Microsoft on Windows)
+      - Microsoft.WindowsMaps (Mapping and navigation app)
+      - Microsoft.WindowsSoundRecorder (Basic audio recording app)
       - Microsoft.XboxApp (Old Xbox Console Companion App, no longer supported)
-      - Microsoft.ZuneVideo  
-      - MicrosoftCorporationII.MicrosoftFamily (Microsoft Family Safety)
+      - Microsoft.ZuneVideo (Movies & TV app for renting/buying/playing video content. Rebranded as "Films & TV")
+      - MicrosoftCorporationII.MicrosoftFamily (Family Safety App for managing family accounts and settings)
       - MicrosoftCorporationII.QuickAssist (Remote assistance tool)
-      - MicrosoftTeams (Old personal version of MS Teams from the MS Store)
-      - MSTeams (New MS Teams app)
+      - MicrosoftTeams (Old MS Teams personal, MS Store version)
+      - MSTeams (New MS Teams app. Work/School or Personal)
   
       Third party bloat:    
       - ACGMediaPlayer  
