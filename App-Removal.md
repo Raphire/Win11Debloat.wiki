@@ -107,7 +107,7 @@ These apps are uninstalled when you opt to remove the default selection of apps.
 
 ### Apps that are NOT removed by default
 
-These apps will not be removed by Win11Debloat unless explicitly selected by the user. For example, when running the script in app removal mode, or in custom mode by selecting option 3 when asked if you want to remove any pre-installed apps.
+These apps will not be removed by Win11Debloat unless explicitly selected by the user. For example, when running the script in app removal mode, or in custom mode by selecting option `3` when asked if you want to remove any pre-installed apps.
 
 <details>
     <summary>Click to expand</summary>
