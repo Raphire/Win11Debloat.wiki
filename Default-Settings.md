@@ -12,7 +12,8 @@ Alternatively, you can launch the script with the `-RunDefaults` or `-RunDefault
 - Disable ads, suggestions and the MSN news feed in Microsoft Edge.
 - Disable & remove Bing web search, Bing AI and Cortana from Windows search.
 - Disable & remove Microsoft Copilot.
-- Disable Windows Recall snapshots. (W11 only)
+- Disable Windows Recall. (W11 only)
+- Disable Click to Do, AI text & image analysis tool. (W11 only)
 - Disable Fast Start-up to ensure a full shutdown.
 - Disable network connectivity during Modern Standby to reduce battery drain. (W11 only)
 - Show file extensions for known file types.
