@@ -127,8 +127,8 @@ A table of all the supported parameters and what they do can be found below.
 | -DisableSettingsHome                |    Hide the Settings Home page completely. Settings will open to the System tab instead. |
 | -DisableBing                        |    Disable & remove Bing web search, Bing AI & Cortana in Windows search. |
 | -DisableCopilot                     |    Disable and remove Microsoft Copilot. (Windows 11 only) |
-| -DisableRecall                      |    Disable Windows Recall. (Windows 11 only) |
-| -DisableClickToDo                   |    Disable Click to Do, AI text & image analysis tool. (W11 only) |
+| -DisableRecall                      |    Disable Windows Recall, an AI snapshot history tool for Copilot+ PC's. (Windows 11 only) |
+| -DisableClickToDo                   |    Disable Click to Do, an AI text & image analysis tool for Copilot+ PC's. (Windows 11 only) |
 | -DisableEdgeAI                      |    Disable AI features in Edge. (Windows 11 only) |
 | -DisablePaintAI                     |    Disable AI features in Paint. (Windows 11 only) |
 | -DisableNotepadAI                   |    Disable AI features in Notepad. (Windows 11 only) |
