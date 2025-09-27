@@ -143,6 +143,9 @@ A table of all the supported parameters and what they do can be found below.
 | -DisableTransparency                |    Disable transparency effects. |
 | -DisableAnimations                  |    Disable animations and visual effects. |
 | -TaskbarAlignLeft                   |    Align taskbar icons to the left. (Windows 11 only) |
+| -CombineTaskbarAlways               |    Set the taskbar to always combine buttons and hide labels. (Windows 11 only) |
+| -CombineTaskbarWhenFull             |    Set the taskbar to only combine buttons and hide labels when the taskbar is full. (Windows 11 only) |
+| -CombineTaskbarNever                |    Set the taskbar to never combine buttons and always show labels. (Windows 11 only) |
 | -HideSearchTb                       |    Hide search icon from the taskbar. (Windows 11 only) |
 | -ShowSearchIconTb                   |    Show search icon on the taskbar. (Windows 11 only) |
 | -ShowSearchLabelTb                  |    Show search icon with label on the taskbar. (Windows 11 only) |
