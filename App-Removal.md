@@ -276,12 +276,12 @@ Below is a table with all parameters related to app removal that are supported b
 
 ### Editing the Appslist.txt file
 
-The `Appslist.txt` file is used by Win11Debloat to determine what apps it can remove and what apps are removed as part of the default selection. You can change the default selection of the script by modifying this file, which is explained in more detail below. The `Appslist.txt` file can be found in the root directory of the script.
+The `Appslist.txt` file, which can be found in the root directory of the script, is used by Win11Debloat to determine what apps it can remove and which of those apps are removed by default. You can change the default app selection of the script by modifying this file, which is explained in more detail below. 
 
 > [!IMPORTANT]
 > Editing the Appslist.txt file requires you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
 
-To edit this file, simply add a `#` character in front of any app you want to keep, and remove the `#` character in front of any app you wish to remove. For people with some programming knowledge this should be very familiar. For those that don't, I have attached a few images below that should give you a better idea of what this will look like.
+To change what apps are removed as part of the default selection simply open the `Appslist.txt` file in a program like Notepad or Notepad++. Next, add a `#` character in front of any app you want to keep and remove the `#` character in front of any app you wish to remove. For people with some programming knowledge this should be very familiar. For those that don't, I have attached a few images below that should give you a better idea of what this will look like.
 
 ![image](https://github.com/user-attachments/assets/41cd70ce-056b-4c2e-82d2-93f985c76729)
 ![image](https://github.com/user-attachments/assets/1be076f4-110e-44dc-8e42-216f9a7a52d1)
