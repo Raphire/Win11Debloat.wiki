@@ -113,6 +113,7 @@ These apps will not be removed by Win11Debloat unless explicitly selected by the
     <summary>Click to expand</summary>
     <blockquote>
 
+      Miscellaneous apps:
       - Microsoft.Edge (Edge browser, only removeable in the EEA)
       - Microsoft.GetHelp (Required for some Windows 11 Troubleshooters)
       - Microsoft.MSPaint (Paint 3D)
