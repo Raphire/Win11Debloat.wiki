@@ -8,7 +8,7 @@ Alternatively, you can launch the script with the `-RunDefaults` or `-RunDefault
 ## Changes included in the default mode
 - Remove the default or your custom selection of apps. (See below for the default selection of apps)
 - Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
-- Disable tips, tricks, suggestions and ads in start, settings, notifications, File Explorer, and on the lockscreen.
+- Disable tips, tricks, suggestions & ads across Windows.
 - Disable ads, suggestions and the MSN news feed in Microsoft Edge.
 - Disable & remove Bing web search, Bing AI and Cortana from Windows search.
 - Disable & remove Microsoft Copilot.
@@ -19,7 +19,7 @@ Alternatively, you can launch the script with the `-RunDefaults` or `-RunDefault
 - Show file extensions for known file types.
 - Hide the 3D objects folder under 'This pc' from File Explorer. (W10 only)
 - Disable widgets on the taskbar & lockscreen.
-- Hide the Chat (meet now) icon from the taskbar.
+- Hide the Chat (meet now) icon from the taskbar. (W10 only)
 
 ## Default selection of apps
 
