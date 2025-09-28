@@ -276,7 +276,7 @@ Below is a table with all parameters related to app removal that are supported b
 
 ### Editing the Appslist.txt file
 
-The last option is to edit the `Appslist.txt` file directly. This is the file used by the script to determine what apps are and are not removed by default. The file can be found in the root directory of the script.
+The `Appslist.txt` file is used by Win11Debloat to determine what apps it can remove and what apps are removed as part of the default selection. You can change the default selection of the script by modifying this file, which is explained in more detail below. The `Appslist.txt` file can be found in the root directory of the script.
 
 > [!IMPORTANT]
 > Editing the Appslist.txt file requires you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
