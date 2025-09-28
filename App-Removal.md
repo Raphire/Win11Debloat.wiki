@@ -12,7 +12,7 @@ These apps are uninstalled when you opt to remove the default selection of apps.
     <summary>Click to expand</summary>
     <blockquote>
       
-      Microsoft bloat:
+      Microsoft apps:
       - Clipchamp.Clipchamp (Video editor from Microsoft)
       - Microsoft.3DBuilder (Basic 3D modeling software)
       - Microsoft.549981C3F5F10 (Cortana app, discontinued)
@@ -53,7 +53,7 @@ These apps are uninstalled when you opt to remove the default selection of apps.
       - MicrosoftTeams (Old MS Teams personal, MS Store version)
       - MSTeams (New MS Teams app. Work/School or Personal)
   
-      Third party bloat:    
+      Third party apps:    
       - ACGMediaPlayer  
       - ActiproSoftwareLLC  
       - AdobeSystemsIncorporated.AdobePhotoshopExpress  
@@ -113,7 +113,6 @@ These apps will not be removed by Win11Debloat unless explicitly selected by the
     <summary>Click to expand</summary>
     <blockquote>
 
-      General apps that are not removed by default:
       - Microsoft.Edge (Edge browser, only removeable in the EEA)
       - Microsoft.GetHelp (Required for some Windows 11 Troubleshooters)
       - Microsoft.MSPaint (Paint 3D)
@@ -134,8 +133,20 @@ These apps will not be removed by Win11Debloat unless explicitly selected by the
       - Microsoft.Xbox.TCUI (UI framework, removing this may break MS store, photos and certain games)
       - Microsoft.ZuneMusic (Modern Media Player)
       - MicrosoftWindows.CrossDevice (Phone integration within File Explorer, Camera and more)
+  
+      Gaming related apps:
+      - Microsoft.GamingApp (Modern Xbox Gaming App, required for installing some games)
+      - Microsoft.XboxGameOverlay (Game overlay, required for some games)
+      - Microsoft.XboxGamingOverlay (Game overlay, required for some games)
+      - Microsoft.XboxIdentityProvider (Xbox sign-in framework, required for some games)
+      - Microsoft.XboxSpeechToTextOverlay (Might be required for some games, NOTE: This app cannot be reinstalled!)
+  
+      Developer related apps:
+      - Microsoft.PowerAutomateDesktop
+      - Microsoft.RemoteDesktop
+      - Windows.DevHome
 
-      HP apps that are not removed by default:
+      HP apps:
       - AD2F1837.HPAIExperienceCenter
       - AD2F1837.HPConnectedMusic
       - AD2F1837.HPConnectedPhotopoweredbySnapfish
@@ -156,18 +167,6 @@ These apps will not be removed by Win11Debloat unless explicitly selected by the
       - AD2F1837.HPWelcome
       - AD2F1837.HPWorkWell
       - AD2F1837.myHP
-  
-      Gaming related apps that are not removed by default:
-      - Microsoft.GamingApp (Modern Xbox Gaming App, required for installing some games)
-      - Microsoft.XboxGameOverlay (Game overlay, required for some games)
-      - Microsoft.XboxGamingOverlay (Game overlay, required for some games)
-      - Microsoft.XboxIdentityProvider (Xbox sign-in framework, required for some games)
-      - Microsoft.XboxSpeechToTextOverlay (Might be required for some games, NOTE: This app cannot be reinstalled!)
-  
-      Developer related apps that are not removed by default:
-      - Microsoft.PowerAutomateDesktop
-      - Microsoft.RemoteDesktop
-      - Windows.DevHome
   </blockquote>
   </details>
 
