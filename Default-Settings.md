@@ -26,7 +26,7 @@ Alternatively, you can launch the script with the `-RunDefaults` or `-RunDefault
 These apps are uninstalled when you opt to remove the default selection of apps. This list includes both apps from Microsoft themselves, aswell as third-party apps that commonly come pre-installed with Windows. 
 
 > [!TIP]
-> Did you know you can change Win11Debloat's default selection by modifying the `Appslist.txt` file? Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more details.
+> Did you know you can change Win11Debloat's default app selection by modifying the `Appslist.txt` file? Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more details.
 
 ### Microsoft apps
 - Clipchamp.Clipchamp  
