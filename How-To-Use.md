@@ -108,7 +108,6 @@ A table of all the supported parameters and what they do can be found below.
 | -RemoveHPApps                       |    Remove preinstalled HP apps. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#hp-apps) for a full list. |
 | -RemoveCommApps                     |    Remove the Mail, Calendar, and People apps. |
 | -RemoveW11Outlook                   |    Remove the new Outlook for Windows app. |
-| -RemoveDevApps                      |    Remove developer-related apps such as Remote Desktop, DevHome and Power Automate. |
 | -RemoveGamingApps                   |    Remove the Xbox App and Xbox Gamebar. |
 | -ForceRemoveEdge                    |    Forcefully remove Microsoft Edge, this option leaves Core, WebView and Update components installed for compatibility. NOT RECOMMENDED! |
 | -DisableDVR                         |    Disable Xbox game/screen recording feature & stop gaming overlay popups. |
