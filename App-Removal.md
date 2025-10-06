@@ -40,8 +40,10 @@ These apps are uninstalled when you opt to remove the default selection of apps.
       - Microsoft.Office.Sway (Presentation and storytelling app)
       - Microsoft.OneConnect (Mobile Operator management app, replaced by Mobile Plans)
       - Microsoft.Print3D (3D printing preparation software)
+      - Microsoft.PowerAutomateDesktop (Desktop automation tool)
       - Microsoft.SkypeApp (Skype communication app, Universal Windows Platform version)
       - Microsoft.Todos (To-do list and task management app)
+      - Microsoft.Windows.DevHome (Developer dashboard and tool configuration utility, no longer supported)
       - Microsoft.WindowsAlarms (Alarms & Clock app)
       - Microsoft.WindowsFeedbackHub (App for providing feedback to Microsoft on Windows)
       - Microsoft.WindowsMaps (Mapping and navigation app)
@@ -121,6 +123,7 @@ These apps will not be removed by Win11Debloat unless explicitly selected by the
       - Microsoft.OneDrive (OneDrive consumer)
       - Microsoft.Paint (Classic Paint)
       - Microsoft.People (Required for & included with Mail & Calendar)
+      - Microsoft.RemoteDesktop
       - Microsoft.ScreenSketch (Snipping Tool)
       - Microsoft.Whiteboard (Only preinstalled on devices with touchscreen and/or pen support)
       - Microsoft.Windows.Photos
@@ -141,11 +144,6 @@ These apps will not be removed by Win11Debloat unless explicitly selected by the
       - Microsoft.XboxGamingOverlay (Game overlay, required for some games)
       - Microsoft.XboxIdentityProvider (Xbox sign-in framework, required for some games)
       - Microsoft.XboxSpeechToTextOverlay (Might be required for some games, NOTE: This app cannot be reinstalled!)
-  
-      Developer related apps:
-      - Microsoft.PowerAutomateDesktop
-      - Microsoft.RemoteDesktop
-      - Windows.DevHome
 
       HP apps:
       - AD2F1837.HPAIExperienceCenter
@@ -216,21 +214,8 @@ Below is a table with all parameters related to app removal that are supported b
 | <pre>-RemoveAppsCustom</pre>           |    Remove all apps specified in the `CustomAppsList` file. No apps will be removed if this file does not exist. IMPORTANT: You can generate your custom apps list by running the script with the `-RunAppsListGenerator` parameter as explained [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#generating-a-custom-apps-list). |
 | -RemoveCommApps                     |    Remove the Mail, Calendar, and People apps. |
 | -RemoveW11Outlook                  |    Remove the new Outlook for Windows app. |
-| -RemoveDevApps                      |    Remove developer-related apps such as Remote Desktop, DevHome and Power Automate. |
 | -RemoveGamingApps                   |    Remove the Xbox App and Xbox Gamebar. |
 | -RemoveHPApps                       |    Remove preinstalled HP apps. |
-
-**Developer apps**
-
-<details>
-  <summary>Click to see what apps are removed when using the `-RemoveDevApps` parameter</summary>
-  <blockquote>
-
-    - Microsoft.PowerAutomateDesktop
-    - Microsoft.RemoteDesktop
-    - Windows.DevHome
-</blockquote>
-</details>
 
 **Gaming apps**
 
