@@ -33,6 +33,7 @@ If your Windows Region is set to a country within the EEA (European Economic Are
 
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
 
+
 ## Re-enable Widgets
 
 Win11Debloat completely disables the Widget service from running and locks the setting for all users on the machine using a local machine policy. To re-enable the option you can run the `Enable_Widgets_Service.reg` file that is provided by the script. You can find it by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download this registry file [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Widgets_Service.reg).
@@ -40,6 +41,7 @@ Win11Debloat completely disables the Widget service from running and locks the s
 You may also need to reinstall the [Start Experiences App](https://apps.microsoft.com/detail/9pc1h9vn18cm) to return the full functionality of the Widgets panel.
 
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
+
 
 ## Re-enable the Home and Gallery sections in File Explorer
 
