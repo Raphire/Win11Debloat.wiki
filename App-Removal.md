@@ -195,7 +195,14 @@ Example:
 
 #### Using your custom apps list
 
-To remove your custom selection of apps (again) you can run the script with the `-RemoveAppsCustom` parameter. Please refer to the [section below](#parameters) for more information about using parameters.
+To remove your custom selection of apps (again) you can run the script with the `-RemoveAppsCustom` parameter. 
+
+Example:
+```Powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveAppsCustom
+```
+
+Please refer to the [section below](#parameters) for more information about using parameters.
 
 <h3 id="parameters">Parameters</h3>
 
