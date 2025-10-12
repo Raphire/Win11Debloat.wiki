@@ -144,6 +144,8 @@ Registry key: [Hide_Taskview_Taskbar.reg](https://github.com/Raphire/Win11Debloa
 
 ### Disable widgets on the taskbar & lockscreen
 
+This removes the `Microsoft.StartExperiencesApp` app and disables the Widget Service using local machine policies.
+
 Registry key: [Disable_Widgets_Service.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Widgets_Service.reg)
 
 ### Hide the chat (meet now) icon from the taskbar (W10 only)
