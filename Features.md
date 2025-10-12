@@ -44,7 +44,7 @@ Registry key: [Disable_Copilot.reg](https://github.com/Raphire/Win11Debloat/blob
 
 ### Disable Windows Recall (W11 only)
 
-This disables Windows Recall using user and local machine policies
+This disables Windows Recall using user and local machine policies.
 
 Registry key: [Disable_AI_Recall.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_AI_Recall.reg)
 
