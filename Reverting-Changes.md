@@ -67,7 +67,7 @@ You will need to fully restart Microsoft Edge to apply the changes.
 
 All of the other changes can be reverted by using the registry files that are provided with the script, these registry files can be found by navigating to `Win11Debloat` > `Regfiles` > `Undo`. Alternatively these registry files can be individually viewed and downloaded [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo). 
 
-Simply run the registry file that applies to the setting you want to revert, and you're done!
+Simply run the registry file that applies to the setting you want to revert, and you're done! You can find an overview of all features and the related registry files [here](https://github.com/Raphire/Win11Debloat/wiki/Features).
 
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
 
