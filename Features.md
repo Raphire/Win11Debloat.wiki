@@ -13,6 +13,8 @@ Win11Debloat can remove the layout of pinned apps in the Windows 11 start menu f
 
 ### Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads
 
+This disables a wide variety of telemetry and tracking related settings.
+
 Registry key: [Disable_Telemetry.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Telemetry.reg)
 
 ### Disable tips, tricks, suggestions & ads across Windows
