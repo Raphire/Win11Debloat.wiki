@@ -7,7 +7,7 @@ TikTok. You can find more info about app removal [here](https://github.com/Raphi
 
 ### Remove all pinned apps from start (W11 only)
 
-Win11Debloat can remove the layout of pinned apps in the Windows 11 start menu for a specific user, or for all existing & new users. The script does this by replacing the binary start2.bin file, which is responsible for storing your list of pinned apps, with a provided template file.
+This will remove the layout of pinned apps in the Windows 11 start menu for a specific user, or for all existing & new users. The script does this by replacing the binary start2.bin file, which is responsible for storing your list of pinned apps, with a provided template file.
 
 ## Telemetry, Tracking & Suggested Content
 
