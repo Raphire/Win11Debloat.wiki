@@ -117,7 +117,7 @@ Registry keys: [Hide_3D_Objects_Folder.reg](https://github.com/Raphire/Win11Debl
 
 ### Hide duplicate removable drive entries from the File Explorer navigation pane
 
-This removes the seperate disk entry, so only the entry under 'This PC' remains.
+This removes the separate disk entry, so only the entry under 'This PC' remains.
 
 Registry key: [Hide_duplicate_removable_drives_from_navigation_pane_of_File_Explorer.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_duplicate_removable_drives_from_navigation_pane_of_File_Explorer.reg)
 
