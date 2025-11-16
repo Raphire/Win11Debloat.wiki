@@ -169,6 +169,8 @@ Registry key: [Enable_Last_Active_Click.reg](https://github.com/Raphire/Win11Deb
 
 ### Disable the recommended section in the start menu (W11 only)
 
+This setting is no longer relevant for users running Windows version 26200 and above, as the start menu was replaced with a new, redesigned version.
+
 Registry key: [Disable_Start_Recommended.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Start_Recommended.reg)
 
 ### Disable the Phone Link mobile devices integration in the start menu (W11 only)
