@@ -95,7 +95,7 @@ A table of all the supported parameters and what they do can be found below.
 | Parameter | Description |
 | :-------: | ----------- |
 | -CreateRestorePoint                 |    Create a system restore point before making any changes. Unless a restore point was already created in the last 24 hours. |
-| -NoRestartExplorer                  |    This prevents the script from restarting the Windows Explorer process after applying changes. This means that some changes will not be applied until you manually restart or sign-out. |
+| -NoRestartExplorer                  |    This prevents the script from restarting the Windows Explorer process after applying changes like it would normally do. This means that most of the changes made by Win11Debloat will not be applied until you manually restart or sign-out. |
 | -Silent                             |    Suppresses all interactive prompts, so the script will run without requiring any user input. |
 | -Sysprep                            |    Run the script in Sysprep mode. All changes will be applied to the Windows default user profile and will only affect new user accounts. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#sysprep-mode) for more details. |
 | -LogPath `<PATH>`                   |    Change in what folder the script will save the log file. The log will be saved to the root folder of the script if no path is specified, or if the specified path doesn't exist. |
