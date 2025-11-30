@@ -180,13 +180,13 @@ Registry key: [Disable_Phone_Link_In_Start.reg](https://github.com/Raphire/Win11
 
 ## Other
 
-### Disable Xbox game/screen recording
+### Disable Xbox Game Bar integration & game/screen recording. 
 
-This also stops gaming overlay popups, as shown below.
+This also disables `ms-gamingoverlay`/`ms-gamebar` popups if you uninstall the Xbox Game Bar.
 
 <img width="537" height="239" alt="image" src="https://github.com/user-attachments/assets/b4e7b8e4-41bc-4cd3-a579-846c932a66e5" />
 
-Registry key: [Disable_DVR.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_DVR.reg)
+Registry keys: [Disable_DVR.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_DVR.reg), [Disable_Game_Bar_Integration.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Game_Bar_Integration.reg)
 
 ### Disable Fast Start-up
 
