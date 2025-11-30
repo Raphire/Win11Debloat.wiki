@@ -112,6 +112,7 @@ A table of all the supported parameters and what they do can be found below.
 | -RemoveGamingApps                   |    Remove the Xbox App and Xbox Gamebar. |
 | -ForceRemoveEdge                    |    Forcefully remove Microsoft Edge, this option leaves Core, WebView and Update components installed for compatibility. NOT RECOMMENDED! |
 | -DisableDVR                         |    Disable Xbox game/screen recording feature & stop gaming overlay popups. |
+| -DisableGameBarIntegration          |    Disable Xbox Game Bar integration & game/screen recording. This also disables `ms-gamingoverlay`/`ms-gamebar` popups if you uninstall the Xbox Game Bar. |
 | -ClearStart                         |    Remove all pinned apps from start for the current user. (Windows 11 update 22H2 or later only) |
 | -ClearStartAllUsers                 |    Remove all pinned apps from start for all existing and new users. (Windows 11 update 22H2 or later only) |
 | -ReplaceStart `<PATH>`              |    Replace the pinned apps from start for the current user with your template file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#replacing-pinned-apps-layout-in-start) for more details. (Windows 11 update 22H2 or later only) |
