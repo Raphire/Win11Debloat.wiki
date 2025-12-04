@@ -213,4 +213,4 @@ Win11Debloat can apply changes to a different user profile instead of the curren
 
 ### Sysprep Mode
 
-Sysprep Mode in Win11Debloat lets you modify the default user profile of your Windows installation. This ensures that any new user accounts created after running the script will automatically inherit all of the changes made by the script. You can find more information [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#sysprep-mode).
+Sysprep Mode in Win11Debloat lets you modify the default user profile of your Windows installation. This ensures that any new user accounts created after running the script will automatically inherit all of the changes. You can find more information [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#sysprep-mode).
