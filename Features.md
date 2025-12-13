@@ -182,7 +182,7 @@ Registry key: [Disable_Phone_Link_In_Start.reg](https://github.com/Raphire/Win11
 
 ### Disable Xbox Game Bar integration & game/screen recording. 
 
-This also disables `ms-gamingoverlay`/`ms-gamebar` popups if you uninstall the Xbox Game Bar.
+This also disables `ms-gamingoverlay`/`ms-gamebar` popups if you uninstall the  `Game Bar` app.
 
 <img width="537" height="239" alt="image" src="https://github.com/user-attachments/assets/b4e7b8e4-41bc-4cd3-a579-846c932a66e5" />
 
