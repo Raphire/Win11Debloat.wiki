@@ -6,6 +6,10 @@ Alternatively, you can launch the script with the `-RunDefaults` or `-RunDefault
 ```
   
 ## Changes included in the default mode
+
+> [!TIP]
+> You can easily modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here]() for more info.
+
 - Remove the default or your custom selection of apps. (See below for the default selection of apps)
 - Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
 - Disable tips, tricks, suggestions & ads across Windows.
@@ -123,3 +127,35 @@ These apps are uninstalled when you opt to remove the default selection of apps.
 
 <sup>1</sup> Removed when disabling Bing web search, Bing AI and Cortana from Windows search<br>
 <sup>2</sup> Removed when disabling widgets on the taskbar & lockscreen
+
+## Modifying the default settings
+
+> [!IMPORTANT]
+> Editing the `DefaultSettings.json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
+
+The default settings used by the script are defined in the `DefaultSettings.json` file that is found in the root folder of the script. You can edit what features are included by editing the `Value` that corresponds with the setting you want to change. A value of `true` means the setting will be used, a value of `false` ensures that setting will not used.
+
+> [!NOTE]
+App removal settings are not defined in the `DefaultSettings.json` file, as the user can choose what apps to remove during runtime. You can change what apps are removed as part of the default by editing the `Appslist.txt` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more information.
+
+To give an example, say you wish to also enable the dark mode and align the taskbar to the left as part of the default settings. You can do that by going into the `DefaultSettings.json` file, looking for the `EnableDarkMode` and `TaskbarAlignLeft` settings and setting their `Value` to `true`. If you would rather wish to disable a certain setting you can simply set the `Value` of that setting to `false` instead.
+
+This would look something like this:
+```
+{
+    "Version": "1.0",
+    "Settings": [
+			...
+			{
+				"Name": "TaskbarAlignLeft",
+				"Value": true
+			},
+			...
+			{
+				"Name": "EnableDarkMode",
+				"Value": true
+			}
+			...
+		]
+}
+```
