@@ -207,7 +207,7 @@ Please refer to the [section below](#parameters) for more information about usin
 
 <h3 id="parameters">Parameters</h3>
 
-You can quickly remove specific apps by using the `-RemoveApps` parameter and supplying a comma separated list of apps to remove with the `-Apps` parameter. 
+You can quickly remove specific apps by using the `-RemoveApps` parameter and supplying a comma separated list of apps to remove with the `-Apps` parameter. If the `-Apps` parameter is omitted the default selection of apps, as defined in the `Appslist.txt` file, is removed.
 
 > [!IMPORTANT]
 > Please note that the app names supplied with the `-Apps` have to match the name or ID of the app as it's written in the `Appslist.txt` file. Any apps that are not found in the `Appslist.txt` file will not be uninstalled, to prevent accidental removal of the wrong app.
