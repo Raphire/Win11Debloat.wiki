@@ -106,6 +106,12 @@ Registry key: [Show_Hidden_Folders.reg](https://github.com/Raphire/Win11Debloat/
 
 Registry key: [Show_Extensions_For_Known_File_Types.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Extensions_For_Known_File_Types.reg)
 
+### Add all common folders back to 'This PC' in File Explorer. (W11 only)
+
+Adds all commonly used folders back to the 'This PC' page in File Explorer. These were removed with the Windows 11 update.
+
+Registry key: [Add_All_Folders_Under_This_PC.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Add_All_Folders_Under_This_PC.reg)
+
 ### Hide the Home or Gallery section from the File Explorer navigation pane (W11 only)
 
 Registry keys: [Hide_Home_from_Explorer.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Home_from_Explorer.reg), [Hide_Gallery_from_Explorer.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Gallery_from_Explorer.reg)
