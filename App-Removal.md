@@ -207,23 +207,34 @@ Please refer to the [section below](#parameters) for more information about usin
 
 <h3 id="parameters">Parameters</h3>
 
-You can quickly remove specific groups of apps by running the script with certain parameters. This not only includes things like removing gaming-related apps, but also removing your own custom selection of apps.
+You can quickly remove specific apps by using the `-RemoveApps` parameter and supplying a comma separated list of apps to remove with the `-Apps` parameter. 
 
-Example: 
+> [!IMPORTANT]
+> Please note that the app names supplied with the `-Apps` have to match the name or ID of the app as it's written in the `Appslist.txt` file. Any apps that are not found in the `Appslist.txt` file will not be uninstalled, to prevent accidental removal of the wrong app.
+
+Example of removing the `Phone Link` and `Cross Device Experience` apps: 
+```Powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveApps -Apps "Microsoft.YourPhone,MicrosoftWindows.CrossDevice"
+```
+
+It's also possible to remove certain subsets of apps, such as removing gaming-related apps and HP specific apps. 
+
+Example of removing gaming-related apps: 
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveGamingApps
 ```
 
 Below is a table with all parameters related to app removal that are supported by the script. On [this page](https://github.com/Raphire/Win11Debloat/wiki/How-To-Use#parameters) you can find a complete list of all supported parameters.
 
-| Parameter | Description |
-| :-------: | ----------- |
-| -RemoveApps                          |    Remove the default selection of bloatware apps. |
-| <pre>-RemoveAppsCustom</pre>           |    Remove all apps specified in the `CustomAppsList` file. No apps will be removed if this file does not exist. IMPORTANT: You can generate your custom apps list by running the script with the `-RunAppsListGenerator` parameter as explained [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#generating-a-custom-apps-list). |
-| -RemoveCommApps                     |    Remove the Mail, Calendar, and People apps. |
-| -RemoveW11Outlook                  |    Remove the new Outlook for Windows app. |
-| -RemoveGamingApps                   |    Remove the Xbox App and Xbox Gamebar. |
-| -RemoveHPApps                       |    Remove preinstalled HP apps. |
+|          Parameter           | Description                                                                                                                                                                                                                                                                                                                                  |
+| :--------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|         -RemoveApps          | Remove the apps specified with the `-Apps` parameter. If the `-Apps` parameter is omitted the default selection of apps is removed.                                                                                                                                                                                                          |
+|        -Apps `<APPS>`        | The selection of apps to remove, specified as a comma separated list. If the `-Apps` parameter is omitted the default selection of apps is removed. Example usage: `-RemoveApps -Apps "Microsoft.OneDrive,Microsoft.Whiteboard"`                                                                                                             |
+| <pre>-RemoveAppsCustom</pre> | Remove all apps specified in the `CustomAppsList` file. No apps will be removed if this file does not exist. IMPORTANT: You can generate your custom apps list by running the script with the `-RunAppsListGenerator` parameter as explained [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#generating-a-custom-apps-list). |
+|       -RemoveCommApps        | Remove the Mail, Calendar, and People apps.                                                                                                                                                                                                                                                                                                  |
+|      -RemoveW11Outlook       | Remove the new Outlook for Windows app.                                                                                                                                                                                                                                                                                                      |
+|      -RemoveGamingApps       | Remove the Xbox App and Xbox Gamebar.                                                                                                                                                                                                                                                                                                        |
+|        -RemoveHPApps         | Remove preinstalled HP apps.                                                                                                                                                                                                                                                                                                                 |
 
 **Gaming apps**
 
@@ -272,7 +283,7 @@ Below is a table with all parameters related to app removal that are supported b
 The `Appslist.txt` file, which can be found in the root directory of the script, is used by Win11Debloat to determine what apps it can remove and which of those apps are removed by default. You can change the default app selection of the script by modifying this file, which is explained in more detail below. 
 
 > [!IMPORTANT]
-> Editing the Appslist.txt file requires you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
+> Editing the `Appslist.txt` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
 
 To change what apps are removed as part of the default selection simply open the `Appslist.txt` file in a program like Notepad or Notepad++. Next, add a `#` character in front of the name of any app you want to keep and remove the `#` character in front of the name of any app you wish to remove. 
 
