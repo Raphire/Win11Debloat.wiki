@@ -26,7 +26,7 @@ Example:
 
 ## Sysprep Mode
 
-Sysprep Mode in Win11Debloat lets you modify the default user profile of your Windows installation. This ensures that any new user accounts created after running the script will automatically inherit all of the changes made by the script. 
+Sysprep Mode in Win11Debloat lets you apply changes to the default user profile of your Windows installation. This ensures that any new user accounts created after running the script will automatically have all of the changes applied to it. 
 
 To use Sysprep Mode, launch Win11Debloat with the `-Sysprep` parameter.
 
@@ -36,7 +36,7 @@ Example:
 ```
 
 > [!NOTE]
-> Some changes made with Sysprep Mode are only applied after the user has logged in for the first time. These will be visible the next time the system is booted, or after the user signs out and back in.
+> Because of technical limitations some of the changes made in Sysprep Mode will only be applied after a new user logs in for the first time. This means that these changes will not be visible until the user logs out and back in again.
 
 ### Windows Audit Mode
 With Sysprep Mode, Win11Debloat can even make changes to a Windows image before any accounts are created. To do this, you first need to enter Windows Audit Mode by pressing **CTRL+SHIFT+F3** in the OOBE (Out-Of-Box-Experience) screen. This will boot your computer into Windows' built-in administrator account. From there, start a new Powershell window as administrator and launch the script with the `-Sysprep` parameter as explained above. Once the script completes, simply exit Windows Audit Mode and you're done! All user accounts will have the changes automatically applied to them.
