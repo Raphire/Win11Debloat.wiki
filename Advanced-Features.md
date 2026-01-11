@@ -28,15 +28,20 @@ Example:
 
 Sysprep Mode in Win11Debloat lets you apply changes to the default user profile of your Windows installation. This ensures that any new user accounts created after running the script will automatically have all of the changes applied to it. 
 
-To use Sysprep Mode, launch Win11Debloat with the `-Sysprep` parameter.
+> [!NOTE]
+> Because of technical limitations some of the changes made in Sysprep Mode will only be applied after a new user logs in for the first time. This means that these changes will not be visible until the user logs out and back in again.
+
+To use Sysprep Mode, launch Win11Debloat with the `-Sysprep` parameter. 
 
 Example:
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -Sysprep
 ```
 
-> [!NOTE]
-> Because of technical limitations some of the changes made in Sysprep Mode will only be applied after a new user logs in for the first time. This means that these changes will not be visible until the user logs out and back in again.
+You can also use the `-Sysprep` parameter in combination with other parameters. Say for example if you want to quickly want to apply the recommended changes in Sysprep Mode without requiring any user input during runtime, you can use `-Sysprep`, `-RunDefaults` and `-Silent` parameters:
+```Powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -Sysprep -RunDefaults -Silent
+```
 
 ### Windows Audit Mode
 With Sysprep Mode, Win11Debloat can even make changes to a Windows image before any accounts are created. To do this, you first need to enter Windows Audit Mode by pressing **CTRL+SHIFT+F3** in the OOBE (Out-Of-Box-Experience) screen. This will boot your computer into Windows' built-in administrator account. From there, start a new Powershell window as administrator and launch the script with the `-Sysprep` parameter as explained above. Once the script completes, simply exit Windows Audit Mode and you're done! All user accounts will have the changes automatically applied to them.
