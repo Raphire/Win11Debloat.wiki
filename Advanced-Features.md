@@ -38,7 +38,7 @@ Example:
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -Sysprep
 ```
 
-You can also use the `-Sysprep` parameter in combination with [other parameters](https://github.com/Raphire/Win11Debloat/wiki/How-To-Use#parameters). Say for example if you want to quickly want to apply the recommended changes in Sysprep Mode without requiring any user input during runtime, you can use `-Sysprep`, `-RunDefaults` and `-Silent` parameters:
+You can also use the `-Sysprep` parameter in combination with [other parameters](https://github.com/Raphire/Win11Debloat/wiki/How-To-Use#parameters). Say for example if you want to quickly want to apply the recommended changes in Sysprep Mode without requiring any user input during runtime, you can run the script with the `-Sysprep`, `-RunDefaults` and `-Silent` parameters:
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -Sysprep -RunDefaults -Silent
 ```
