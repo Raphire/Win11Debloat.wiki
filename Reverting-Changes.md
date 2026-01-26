@@ -10,7 +10,7 @@ If you removed the Microsoft Store itself please refer to [this guide](https://w
 If you uninstalled any Xbox-related services, I advise using the official Microsoft [Gaming Service Repair Tool](https://support.xbox.com/en-US/help/games-apps/troubleshooting/gaming-services-repair-tool) to reinstall all required services for games.
 
 
-## Restoring the Start Menu
+## Restoring Start Menu pinned apps layout
 
 You can manually restore the pinned apps in your start menu using the backup created by the script.
 
