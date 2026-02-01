@@ -137,7 +137,7 @@ These apps are uninstalled when you opt to remove the default selection of apps.
 > Editing the `DefaultSettings.json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
 
 > [!NOTE]
-App removal settings are not defined in the `DefaultSettings.json` file, as the user can choose what apps to remove during runtime. You can change what apps are removed as part of the default by editing the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more information.
+App removal settings are not defined in the `DefaultSettings.json` file. You can change the default app selection by editing the `Apps.json` file instead. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more information.
 
 The default settings used by the script are defined in the `DefaultSettings.json` file that is found in the root folder of the script. You can edit what features are included by editing the `Value` that corresponds with the setting you want to change. A value of `true` means the setting will be applied, a value of `false` ensures that setting will NOT be applied.
 
