@@ -145,9 +145,9 @@ Below is a list of all apps that can be removed by Win11Debloat.
 | Xbox TCUI Framework | UI framework, seems to be required for MS store, photos and certain games | Microsoft.Xbox.TCUI |
 | XING | Professional networking platform popular in German-speaking countries | XING |
 
-### App Removal Options
+## App Removal via CLI
 
-You can quickly remove specific apps by using the `-RemoveApps` parameter and supplying a comma separated list of apps to remove with the `-Apps` parameter. The default selection of apps, as defined in the `Appslist.txt` file, will be removed if you omit the `-Apps` parameter entirely.
+Win11Debloat includes the option to remove apps through the command-line, instead of going through the normal user interface. For example, you can quickly remove specific apps by launching the script with the `-RemoveApps` parameter and supplying a comma separated list of apps to remove with the `-Apps` parameter. The default selection of apps, as defined in the `Apps.json` file, will be removed if you omit the `-Apps` parameter entirely.
 
 > [!IMPORTANT]
 > Please note that the app names supplied with the `-Apps` have to match the `AppId` of the app as it's written in the `Apps.json` file. Any apps that are not found in the `Apps.json` file will not be uninstalled, to prevent accidental removal of the wrong app.
