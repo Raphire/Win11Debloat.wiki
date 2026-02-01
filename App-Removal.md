@@ -5,8 +5,7 @@ Win11Debloat can remove a wide variety of preinstalled applications from your PC
 Below is a list of all apps that can be removed by Win11Debloat.
 
 <details>
-    <summary>Click to expand</summary>
-    <blockquote>
+<summary>Click to expand</summary>
 
 - 3D Builder (Microsoft.3DBuilder)
 - 3D Viewer (Microsoft.Microsoft3DViewer)
@@ -146,8 +145,7 @@ Below is a list of all apps that can be removed by Win11Debloat.
 - Xbox Speech To Text (Microsoft.XboxSpeechToTextOverlay)
 - Xbox TCUI Framework (Microsoft.Xbox.TCUI)
 - XING (XING)
-  </blockquote>
-  </details>
+</details>
 
 ## Customizing app removal
 > [!IMPORTANT]
