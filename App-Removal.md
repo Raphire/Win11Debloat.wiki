@@ -4,148 +4,146 @@ Win11Debloat can remove a wide variety of preinstalled applications from your PC
 
 Below is a list of all apps that can be removed by Win11Debloat.
 
-<details>
-<summary>Click to expand</summary>
-
-- 3D Builder (Microsoft.3DBuilder)
-- 3D Viewer (Microsoft.Microsoft3DViewer)
-- ACG Media Player (ACGMediaPlayer)
-- Actipro Software (ActiproSoftwareLLC)
-- Adobe Photoshop Express (AdobeSystemsIncorporated.AdobePhotoshopExpress)
-- Alarms & Clock (Microsoft.WindowsAlarms)
-- Amazon (Amazon.com.Amazon)
-- Asphalt 8 (Asphalt8Airborne)
-- Autodesk SketchBook (AutodeskSketchBook)
-- Bing Finance (Microsoft.BingFinance)
-- Bing Food And Drink (Microsoft.BingFoodAndDrink)
-- Bing Health And Fitness (Microsoft.BingHealthAndFitness)
-- Bing News (Microsoft.BingNews)
-- Bing Search (Microsoft.BingSearch)
-- Bing Sports (Microsoft.BingSports)
-- Bing Translator (Microsoft.BingTranslator)
-- Bing Travel (Microsoft.BingTravel)
-- Bing Weather (Microsoft.BingWeather)
-- Bubble Witch 3 (king.com.BubbleWitch3Saga)
-- Caesars Slots (CaesarsSlotsFreeCasino)
-- Calculator (Microsoft.WindowsCalculator)
-- Camera (Microsoft.WindowsCamera)
-- Candy Crush Saga (king.com.CandyCrushSaga)
-- Candy Crush Soda (king.com.CandyCrushSodaSaga)
-- Clipchamp (Clipchamp.Clipchamp)
-- Cooking Fever (COOKINGFEVER)
-- Copilot (Microsoft.Copilot)
-- Cortana (Microsoft.549981C3F5F10)
-- Cross Device Experience (MicrosoftWindows.CrossDevice)
-- CyberLink Media Suite (CyberLinkMediaSuiteEssentials)
-- Dev Home (Microsoft.Windows.DevHome)
-- Disney (Disney)
-- Disney Magic Kingdoms (DisneyMagicKingdoms)
-- Drawboard PDF (DrawboardPDF)
-- Duolingo (Duolingo-LearnLanguagesforFree)
-- Eclipse Manager (EclipseManager)
-- Facebook (Facebook)
-- Family Safety (MicrosoftCorporationII.MicrosoftFamily)
-- FarmVille 2 (FarmVille2CountryEscape)
-- Feedback Hub (Microsoft.WindowsFeedbackHub)
-- Fitbit (fitbit)
-- Flipboard (Flipboard)
-- Get Help (Microsoft.GetHelp)
-- Get Started (Microsoft.Getstarted)
-- Hidden City (HiddenCity)
-- HP AI Experience Center (AD2F1837.HPAIExperienceCenter)
-- HP Connected Music (AD2F1837.HPConnectedMusic)
-- HP Connected Photo (AD2F1837.HPConnectedPhotopoweredbySnapfish)
-- HP Desktop Support Utilities (AD2F1837.HPDesktopSupportUtilities)
-- HP Easy Clean (AD2F1837.HPEasyClean)
-- HP File Viewer (AD2F1837.HPFileViewer)
-- HP JumpStarts (AD2F1837.HPJumpStarts)
-- HP PC Hardware Diagnostics (AD2F1837.HPPCHardwareDiagnosticsWindows)
-- HP Power Manager (AD2F1837.HPPowerManager)
-- HP Printer Control (AD2F1837.HPPrinterControl)
-- HP Privacy Settings (AD2F1837.HPPrivacySettings)
-- HP QuickDrop (AD2F1837.HPQuickDrop)
-- HP QuickTouch (AD2F1837.HPQuickTouch)
-- HP Registration (AD2F1837.HPRegistration)
-- HP Support Assistant (AD2F1837.HPSupportAssistant)
-- HP Sure Shield AI (AD2F1837.HPSureShieldAI)
-- HP System Information (AD2F1837.HPSystemInformation)
-- HP Welcome (AD2F1837.HPWelcome)
-- HP WorkWell (AD2F1837.HPWorkWell)
-- Hulu (HULULLC.HULUPLUS)
-- iHeartRadio (iHeartRadio)
-- Instagram (Instagram)
-- LinkedIn (LinkedInforWindows)
-- Live Wallpaper (Sidia.LiveWallpaper)
-- Mail & Calendar (Microsoft.windowscommunicationsapps)
-- March of Empires (MarchofEmpires)
-- Media Player (Microsoft.ZuneMusic)
-- Messaging (Microsoft.Messaging)
-- Microsoft 365 Companions (Microsoft.M365Companions)
-- Microsoft Edge (Microsoft.Edge)
-- Microsoft Journal (Microsoft.MicrosoftJournal)
-- Microsoft News (Microsoft.News)
-- Microsoft Store (Microsoft.WindowsStore)
-- Microsoft To Do (Microsoft.Todos)
-- Mixed Reality Portal (Microsoft.MixedReality.Portal)
-- Movies & TV (Microsoft.ZuneVideo)
-- MS Teams (New) (MSTeams)
-- MS Teams (Old) (MicrosoftTeams)
-- myHP (AD2F1837.myHP)
-- Netflix (Netflix)
-- Network Speed Test (Microsoft.NetworkSpeedTest)
-- Notepad (Microsoft.WindowsNotepad)
-- NYT Crossword (NYTCrossword)
-- Office Hub (Microsoft.MicrosoftOfficeHub)
-- One Calendar (OneCalendar)
-- One Connect (Microsoft.OneConnect)
-- OneDrive (Microsoft.OneDrive)
-- OneNote (Microsoft.Office.OneNote)
-- Outlook for Windows (Microsoft.OutlookForWindows)
-- Paint (Microsoft.Paint)
-- Paint 3D (Microsoft.MSPaint)
-- Pandora (PandoraMediaInc)
-- People (Microsoft.People)
-- Phone Link (Microsoft.YourPhone)
-- Photos (Microsoft.Windows.Photos)
-- Phototastic Collage (PhototasticCollage)
-- PicsArt (PicsArt-PhotoStudio)
-- Plex (Plex)
-- Polarr Photo Editor (PolarrPhotoEditorAcademicEdition)
-- Power Automate (Microsoft.PowerAutomateDesktop)
-- Power BI (Microsoft.MicrosoftPowerBIForWindows)
-- Prime Video (AmazonVideo.PrimeVideo)
-- Print 3D (Microsoft.Print3D)
-- Quick Assist (MicrosoftCorporationII.QuickAssist)
-- Remote Desktop (Microsoft.RemoteDesktop)
-- Royal Revolt (Royal Revolt)
-- Shazam (Shazam)
-- Skype (UWP) (Microsoft.SkypeApp)
-- Sling TV (SlingTV)
-- Snipping Tool (Microsoft.ScreenSketch)
-- Solitaire Collection (Microsoft.MicrosoftSolitaireCollection)
-- Sound Recorder (Microsoft.WindowsSoundRecorder)
-- Spotify (Spotify)
-- Sticky Notes (Microsoft.MicrosoftStickyNotes)
-- Sway (Microsoft.Office.Sway)
-- TikTok (TikTok)
-- TuneIn Radio (TuneInRadio)
-- Twitter (Twitter)
-- Viber (Viber)
-- Whiteboard (Microsoft.Whiteboard)
-- Widgets Experience (Microsoft.StartExperiencesApp)
-- Windows Maps (Microsoft.WindowsMaps)
-- Windows Terminal (Microsoft.WindowsTerminal)
-- WinZip (WinZipUniversal)
-- Wunderlist (Wunderlist)
-- Xbox Console Companion (Microsoft.XboxApp)
-- Xbox Game Overlay (Microsoft.XboxGameOverlay)
-- Xbox Gaming App (Microsoft.GamingApp)
-- Xbox Gaming Overlay (Microsoft.XboxGamingOverlay)
-- Xbox Identity Provider (Microsoft.XboxIdentityProvider)
-- Xbox Speech To Text (Microsoft.XboxSpeechToTextOverlay)
-- Xbox TCUI Framework (Microsoft.Xbox.TCUI)
-- XING (XING)
-</details>
+| Name | Description | App ID |
+| --- | --- | --- |
+| 3D Builder | Basic 3D modeling software | Microsoft.3DBuilder |
+| 3D Viewer | Viewer for 3D models | Microsoft.Microsoft3DViewer |
+| ACG Media Player | Media player app | ACGMediaPlayer |
+| Actipro Software | Potentially UI controls or software components, often bundled by OEMs | ActiproSoftwareLLC |
+| Adobe Photoshop Express | Basic photo editing app from Adobe | AdobeSystemsIncorporated.AdobePhotoshopExpress |
+| Alarms & Clock | Alarms & Clock app | Microsoft.WindowsAlarms |
+| Amazon | Amazon shopping app | Amazon.com.Amazon |
+| Asphalt 8 | Racing game | Asphalt8Airborne |
+| Autodesk SketchBook | Digital drawing and sketching app | AutodeskSketchBook |
+| Bing Finance | Finance news and tracking via Bing (Discontinued) | Microsoft.BingFinance |
+| Bing Food And Drink | Recipes and food news via Bing (Discontinued) | Microsoft.BingFoodAndDrink |
+| Bing Health And Fitness | Health and fitness tracking/news via Bing (Discontinued) | Microsoft.BingHealthAndFitness |
+| Bing News | News aggregator via Bing (Replaced by Microsoft News/Start) | Microsoft.BingNews |
+| Bing Search | Web Search from Microsoft Bing (Integrates into Windows Search) | Microsoft.BingSearch |
+| Bing Sports | Sports news and scores via Bing (Discontinued) | Microsoft.BingSports |
+| Bing Translator | Translation service via Bing | Microsoft.BingTranslator |
+| Bing Travel | Travel planning and news via Bing (Discontinued) | Microsoft.BingTravel |
+| Bing Weather | Weather forecast via Bing | Microsoft.BingWeather |
+| Bubble Witch 3 | Puzzle game from King | king.com.BubbleWitch3Saga |
+| Caesars Slots | Casino slot machine game | CaesarsSlotsFreeCasino |
+| Calculator | Calculator app | Microsoft.WindowsCalculator |
+| Camera | Camera app for using built-in or connected cameras | Microsoft.WindowsCamera |
+| Candy Crush Saga | Puzzle game from King | king.com.CandyCrushSaga |
+| Candy Crush Soda | Puzzle game from King | king.com.CandyCrushSodaSaga |
+| Clipchamp | Video editor from Microsoft | Clipchamp.Clipchamp |
+| Cooking Fever | Restaurant simulation game | COOKINGFEVER |
+| Copilot | AI assistant integrated into Windows | Microsoft.Copilot |
+| Cortana | Microsoft Cortana voice assistant (Discontinued) | Microsoft.549981C3F5F10 |
+| Cross Device Experience | Phone integration within File Explorer, Camera and more (Part of Phone Link features) | MicrosoftWindows.CrossDevice |
+| CyberLink Media Suite | Multimedia software suite (often preinstalled by OEMs) | CyberLinkMediaSuiteEssentials |
+| Dev Home | Developer dashboard and tool configuration utility (Discontinued) | Microsoft.Windows.DevHome |
+| Disney | General Disney content app (may vary by region/OEM, often Disney+) | Disney |
+| Disney Magic Kingdoms | Disney theme park building game | DisneyMagicKingdoms |
+| Drawboard PDF | PDF viewing and annotation app, often focused on pen input | DrawboardPDF |
+| Duolingo | Language learning app | Duolingo-LearnLanguagesforFree |
+| Eclipse Manager | Often related to specific OEM software or utilities (e.g., for managing screen settings) | EclipseManager |
+| Facebook | Facebook social media app | Facebook |
+| Family Safety | Family Safety App for managing family accounts and settings | MicrosoftCorporationII.MicrosoftFamily |
+| FarmVille 2 | Farming simulation game | FarmVille2CountryEscape |
+| Feedback Hub | App for providing feedback to Microsoft on Windows | Microsoft.WindowsFeedbackHub |
+| Fitbit | Fitbit activity tracker companion app | fitbit |
+| Flipboard | News and social network aggregator styled as a magazine | Flipboard |
+| Get Help | Required for some Windows 11 Troubleshooters and support interactions | Microsoft.GetHelp |
+| Get Started | Tips and introductory guide for Windows (Cannot be uninstalled in Windows 11) | Microsoft.Getstarted |
+| Hidden City | Hidden object puzzle adventure game | HiddenCity |
+| HP AI Experience Center | HP OEM software, AI-enhanced features and support | AD2F1837.HPAIExperienceCenter |
+| HP Connected Music | HP OEM software for music (Potentially discontinued) | AD2F1837.HPConnectedMusic |
+| HP Connected Photo | HP OEM software for photos, integrated with Snapfish (Potentially discontinued) | AD2F1837.HPConnectedPhotopoweredbySnapfish |
+| HP Desktop Support Utilities | HP OEM software providing desktop support tools | AD2F1837.HPDesktopSupportUtilities |
+| HP Easy Clean | HP OEM software for system cleaning or optimization | AD2F1837.HPEasyClean |
+| HP File Viewer | HP OEM software for viewing specific file types | AD2F1837.HPFileViewer |
+| HP JumpStarts | HP OEM software for tutorials, app discovery, or quick access to HP features | AD2F1837.HPJumpStarts |
+| HP PC Hardware Diagnostics | HP OEM software for PC hardware diagnostics | AD2F1837.HPPCHardwareDiagnosticsWindows |
+| HP Power Manager | HP OEM software for managing power settings and battery | AD2F1837.HPPowerManager |
+| HP Printer Control | HP OEM software for managing HP printers | AD2F1837.HPPrinterControl |
+| HP Privacy Settings | HP OEM software for managing privacy settings | AD2F1837.HPPrivacySettings |
+| HP QuickDrop | HP OEM software for quick file transfer between devices | AD2F1837.HPQuickDrop |
+| HP QuickTouch | HP OEM software, possibly for touch-specific shortcuts or controls | AD2F1837.HPQuickTouch |
+| HP Registration | HP OEM software for product registration | AD2F1837.HPRegistration |
+| HP Support Assistant | HP OEM software for support, updates, and troubleshooting | AD2F1837.HPSupportAssistant |
+| HP Sure Shield AI | HP OEM security software, likely AI-based threat protection | AD2F1837.HPSureShieldAI |
+| HP System Information | HP OEM software for displaying system information | AD2F1837.HPSystemInformation |
+| HP Welcome | HP OEM software providing a welcome experience or initial setup help | AD2F1837.HPWelcome |
+| HP WorkWell | HP OEM software focused on well-being, possibly with break reminders or ergonomic tips | AD2F1837.HPWorkWell |
+| Hulu | Hulu streaming service app | HULULLC.HULUPLUS |
+| iHeartRadio | Internet radio streaming app | iHeartRadio |
+| Instagram | Instagram social media app | Instagram |
+| LinkedIn | LinkedIn professional networking app | LinkedInforWindows |
+| Live Wallpaper | Live wallpaper app | Sidia.LiveWallpaper |
+| Mail & Calendar | Mail & Calendar app suite (Discontinued) | Microsoft.windowscommunicationsapps |
+| March of Empires | Strategy game | MarchofEmpires |
+| Media Player | Modern Media Player (Replaced Groove Music, plays local audio/video) | Microsoft.ZuneMusic |
+| Messaging | Messaging app, often integrates with Skype (Largely deprecated) | Microsoft.Messaging |
+| Microsoft 365 Companions | Microsoft 365 (Business) Calendar, Files and People mini-apps, these apps may be reinstalled if enabled by your Microsoft 365 admin | Microsoft.M365Companions |
+| Microsoft Edge | Edge browser (Can only be uninstalled in European Economic Area) | Microsoft.Edge |
+| Microsoft Journal | Digital note-taking app optimized for pen input | Microsoft.MicrosoftJournal |
+| Microsoft News | News aggregator (Replaced Bing News, now part of Microsoft Start) | Microsoft.News |
+| Microsoft Store | Microsoft Store, WARNING: This app cannot be reinstalled easily if removed! | Microsoft.WindowsStore |
+| Microsoft To Do | To-do list and task management app | Microsoft.Todos |
+| Mixed Reality Portal | Portal for Windows Mixed Reality headsets | Microsoft.MixedReality.Portal |
+| Movies & TV | Movies & TV app for renting/buying/playing video content (Rebranded as "Films & TV") | Microsoft.ZuneVideo |
+| MS Teams (New) | New MS Teams app (Work/School or Personal) | MSTeams |
+| MS Teams (Old) | Old MS Teams personal (MS Store version) | MicrosoftTeams |
+| myHP | HP OEM central hub app for device info, support, and services | AD2F1837.myHP |
+| Netflix | Netflix streaming service app | Netflix |
+| Network Speed Test | Internet connection speed test utility | Microsoft.NetworkSpeedTest |
+| Notepad | Notepad text editor app | Microsoft.WindowsNotepad |
+| NYT Crossword | New York Times crossword puzzle app | NYTCrossword |
+| Office Hub | Hub to access Microsoft Office apps and documents (Precursor to Microsoft 365 app) | Microsoft.MicrosoftOfficeHub |
+| One Calendar | Calendar aggregation app | OneCalendar |
+| One Connect | Mobile Operator management app (Replaced by Mobile Plans) | Microsoft.OneConnect |
+| OneDrive | OneDrive consumer cloud storage client | Microsoft.OneDrive |
+| OneNote | Digital note-taking app (Universal Windows Platform version) | Microsoft.Office.OneNote |
+| Outlook for Windows | New Outlook for Windows mail client | Microsoft.OutlookForWindows |
+| Paint | Classic Paint (Traditional 2D paint application) | Microsoft.Paint |
+| Paint 3D | Paint 3D (Modern paint application with 3D features) | Microsoft.MSPaint |
+| Pandora | Pandora music streaming app | PandoraMediaInc |
+| People | Required for & included with Mail & Calendar (Contacts management) | Microsoft.People |
+| Phone Link | Phone link (Connects Android/iOS phone to PC) | Microsoft.YourPhone |
+| Photos | Default photo viewing and basic editing app | Microsoft.Windows.Photos |
+| Phototastic Collage | Photo collage creation app | PhototasticCollage |
+| PicsArt | Photo editing and creative app | PicsArt-PhotoStudio |
+| Plex | Media server and player app | Plex |
+| Polarr Photo Editor | Photo editing app (Academic Edition) | PolarrPhotoEditorAcademicEdition |
+| Power Automate | Desktop automation tool (RPA) | Microsoft.PowerAutomateDesktop |
+| Power BI | Business analytics service client | Microsoft.MicrosoftPowerBIForWindows |
+| Prime Video | Amazon Prime Video streaming service app | AmazonVideo.PrimeVideo |
+| Print 3D | 3D printing preparation software | Microsoft.Print3D |
+| Quick Assist | Remote assistance tool | MicrosoftCorporationII.QuickAssist |
+| Remote Desktop | Remote Desktop client app | Microsoft.RemoteDesktop |
+| Royal Revolt | Tower defense / strategy game | Royal Revolt |
+| Shazam | Music identification app | Shazam |
+| Skype (UWP) | Skype communication app, Universal Windows Platform version (Discontinued) | Microsoft.SkypeApp |
+| Sling TV | Live TV streaming service app | SlingTV |
+| Snipping Tool | Snipping Tool (Screenshot and annotation tool) | Microsoft.ScreenSketch |
+| Solitaire Collection | Collection of solitaire card games | Microsoft.MicrosoftSolitaireCollection |
+| Sound Recorder | Basic audio recording app | Microsoft.WindowsSoundRecorder |
+| Spotify | Spotify music streaming app | Spotify |
+| Sticky Notes | Digital sticky notes app (Deprecated & replaced by OneNote) | Microsoft.MicrosoftStickyNotes |
+| Sway | Presentation and storytelling app | Microsoft.Office.Sway |
+| TikTok | TikTok short-form video app | TikTok |
+| TuneIn Radio | Internet radio streaming app | TuneInRadio |
+| Twitter | Twitter (now X) social media app | Twitter |
+| Viber | Messaging and calling app | Viber |
+| Whiteboard | Digital collaborative whiteboard app | Microsoft.Whiteboard |
+| Widgets Experience | This app powers Windows Widgets My Feed | Microsoft.StartExperiencesApp |
+| Windows Maps | Mapping and navigation app | Microsoft.WindowsMaps |
+| Windows Terminal | Default terminal app in windows 11 (Command Prompt, PowerShell, WSL) | Microsoft.WindowsTerminal |
+| WinZip | File compression and extraction utility (Universal Windows Platform version) | WinZipUniversal |
+| Wunderlist | To-do list app (Acquired by Microsoft, functionality moved to Microsoft To Do) | Wunderlist |
+| Xbox Console Companion | Old Xbox Console Companion App (Discontinued) | Microsoft.XboxApp |
+| Xbox Game Overlay | Game overlay, required/useful for some games (Part of Xbox Game Bar) | Microsoft.XboxGameOverlay |
+| Xbox Gaming App | Modern Xbox Gaming App, required for installing some PC games | Microsoft.GamingApp |
+| Xbox Gaming Overlay | Game overlay, required/useful for some games (Part of Xbox Game Bar) | Microsoft.XboxGamingOverlay |
+| Xbox Identity Provider | Xbox sign-in framework, required for some games and Xbox services | Microsoft.XboxIdentityProvider |
+| Xbox Speech To Text | Accessibility feature required for some games, WARNING: This app cannot be reinstalled easily! | Microsoft.XboxSpeechToTextOverlay |
+| Xbox TCUI Framework | UI framework, seems to be required for MS store, photos and certain games | Microsoft.Xbox.TCUI |
+| XING | Professional networking platform popular in German-speaking countries | XING |
 
 ## Customizing app removal
 > [!IMPORTANT]
