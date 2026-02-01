@@ -145,49 +145,12 @@ Below is a list of all apps that can be removed by Win11Debloat.
 | Xbox TCUI Framework | UI framework, seems to be required for MS store, photos and certain games | Microsoft.Xbox.TCUI |
 | XING | Professional networking platform popular in German-speaking countries | XING |
 
-## Customizing app removal
-> [!IMPORTANT]
-> Due to recent changes with release 2026.02.01, some of the information on this page is outdated. This page will be updated as soon as possible.
-
-### App removal mode
-
-The easiest way to customize what apps are removed by the script is to use the app removal mode. This can be opened by selecting option `3` in the script's main menu. Alternatively you can select option `2` to run the script in custom mode and next select option `3` when asked if you want to remove any pre-installed apps. 
-
-As shown below, you'll be greeted with an interface where you can select any apps that you want to remove. All apps that the script would normally remove are selected by default, but you can easily select/deselect all with the tickbox at the top. If you only want to see apps that are installed, you can tick the option `Only show installed apps` in the bottom right.
-
-![image](https://github.com/user-attachments/assets/c487c1cb-898f-41a4-adc8-83316ca07ff1)
-
-#### Generating a custom apps list
-
-Any time you use the app selection interface, the script will generate a `CustomAppsList` file. Win11Debloat can use this file the next time you run the script to remove the same set of apps without needing to select them again. This makes it easy to apply your preferred app removals consistently across multiple machines. It’s also handy if you want to run the script regularly to keep your system clean.
-
-> [!NOTE]
-> The `CustomAppsList` file is saved to the root folder of the script. If you used the Quick method to launch the script, this file can be found at `%temp%\Win11Debloat`
-
-If you wish to generate your `CustomAppsList` file without actually removing any apps, you can simply launch the script with the `-RunAppsListGenerator` parameter.
-
-Example: 
-```Powershell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunAppsListGenerator
-```
-
-#### Using your custom apps list
-
-To remove your custom selection of apps (again) you can run the script with the `-RemoveAppsCustom` parameter. 
-
-Example:
-```Powershell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveAppsCustom
-```
-
-Please refer to the [section below](#parameters) for more information about using parameters.
-
-<h3 id="parameters">Parameters</h3>
+### App Removal Options
 
 You can quickly remove specific apps by using the `-RemoveApps` parameter and supplying a comma separated list of apps to remove with the `-Apps` parameter. The default selection of apps, as defined in the `Appslist.txt` file, will be removed if you omit the `-Apps` parameter entirely.
 
 > [!IMPORTANT]
-> Please note that the app names supplied with the `-Apps` have to match the name or ID of the app as it's written in the `Appslist.txt` file. Any apps that are not found in the `Appslist.txt` file will not be uninstalled, to prevent accidental removal of the wrong app.
+> Please note that the app names supplied with the `-Apps` have to match the `AppId` of the app as it's written in the `Apps.json` file. Any apps that are not found in the `Apps.json` file will not be uninstalled, to prevent accidental removal of the wrong app.
 
 Example of removing the `Phone Link` and `Cross Device Experience` apps: 
 ```Powershell
@@ -254,12 +217,37 @@ Below is a table with all parameters related to app removal that are supported b
 </blockquote>
 </details>
 
-
-### Editing the Apps.json file
-
-The `Apps.json` file, which can be found in the root directory of the script, is used by Win11Debloat to determine what apps it can remove and which of those apps are removed by default.
-
+### App removal mode
 > [!IMPORTANT]
-> Editing the `Apps.,json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
+> Due to recent changes with release 2026.02.01, some of the information on this page is outdated. This page will be updated as soon as possible.
 
-To change what apps are removed as part of the default selection simply open the `Apps.json` file in a program like Notepad or Notepad++. Then look for the app(s) that you wish to change. If you want the app to be removed as part of the default, ensure it that the `SelectedByDefault` field has a value of `true`. If you don't want the app to be removed by default, set the value of the `SelectedByDefault` field to `false`.
+The easiest way to customize what apps are removed by the script is to use the app removal mode. This can be opened by selecting option `3` in the script's main menu. Alternatively you can select option `2` to run the script in custom mode and next select option `3` when asked if you want to remove any pre-installed apps. 
+
+As shown below, you'll be greeted with an interface where you can select any apps that you want to remove. All apps that the script would normally remove are selected by default, but you can easily select/deselect all with the tickbox at the top. If you only want to see apps that are installed, you can tick the option `Only show installed apps` in the bottom right.
+
+![image](https://github.com/user-attachments/assets/c487c1cb-898f-41a4-adc8-83316ca07ff1)
+
+#### Generating a custom apps list
+
+Any time you use the app selection interface, the script will generate a `CustomAppsList` file. Win11Debloat can use this file the next time you run the script to remove the same set of apps without needing to select them again. This makes it easy to apply your preferred app removals consistently across multiple machines. It’s also handy if you want to run the script regularly to keep your system clean.
+
+> [!NOTE]
+> The `CustomAppsList` file is saved to the root folder of the script. If you used the Quick method to launch the script, this file can be found at `%temp%\Win11Debloat`
+
+If you wish to generate your `CustomAppsList` file without actually removing any apps, you can simply launch the script with the `-RunAppsListGenerator` parameter.
+
+Example: 
+```Powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunAppsListGenerator
+```
+
+#### Using your custom apps list
+
+To remove your custom selection of apps (again) you can run the script with the `-RemoveAppsCustom` parameter. 
+
+Example:
+```Powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveAppsCustom
+```
+
+Please refer to the [section below](#parameters) for more information about using parameters.
