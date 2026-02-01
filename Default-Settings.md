@@ -165,7 +165,7 @@ For a full list of all supported settings, please refer to the `Features.json` f
 ### Changing the default app selection
 
 > [!IMPORTANT]
-> Editing the `Apps.,json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
+> Editing the `Apps.json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
 
 The `Apps.json` file, which can be found in the root directory of the script, is used by Win11Debloat to determine what apps it can remove and which of those apps are removed by default.
 
