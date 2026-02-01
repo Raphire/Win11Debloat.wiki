@@ -63,7 +63,7 @@ For a full list of all supported settings, please refer to the `Features.json` f
 > [!TIP]
 > You can change Win11Debloat's default app selection by modifying the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#changing-the-default-app-selection) for more details.
 
-### Microsoft Apps
+#### Microsoft Apps
 
 | App Name | Description | App ID |
 | --- | --- | --- |
@@ -109,7 +109,7 @@ For a full list of all supported settings, please refer to the `Features.json` f
 | Windows Maps | Mapping and navigation app | Microsoft.WindowsMaps |
 | Xbox Console Companion | Old Xbox Console Companion App (Discontinued) | Microsoft.XboxApp |
 
-### Third-party Apps
+#### Third-party Apps
 
 | App Name | Description | App ID |
 | --- | --- | --- |
