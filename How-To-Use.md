@@ -54,7 +54,7 @@ This method supports command-line parameters to customize the behaviour of the s
 
 ## Usage
 
-Upon launching Win11Debloat, you will be guided through a setup wizard that allows you to customize what the script does. This process involves selecting the specific applications to remove and the settings you wish to change. Before applying the changes, you can review an overview of your selections, choose the target user account, and opt to create a system restore point for safety. Once confirmed, Win11Debloat automatically executes all requested changes.
+Upon launching Win11Debloat, you will be guided through a setup wizard that allows you to customize what the script does. This process involves selecting the specific applications to remove and the settings you wish to change. Before applying the changes, you can review the selected changes, choose the target user account, and opt to create a system restore point for safety. Once confirmed, Win11Debloat automatically executes all requested changes.
 
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/496dfc68-25f9-43c8-b219-842394fae196" />
 
