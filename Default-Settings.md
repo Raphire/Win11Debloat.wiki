@@ -32,7 +32,7 @@ To quickly apply the default settings, you can launch the script with either the
 
 ### Microsoft Apps
 
-| Name | Description | App ID |
+| App Name | Description | App ID |
 | --- | --- | --- |
 | 3D Builder | Basic 3D modeling software | Microsoft.3DBuilder |
 | 3D Viewer | Viewer for 3D models | Microsoft.Microsoft3DViewer |
@@ -78,7 +78,7 @@ To quickly apply the default settings, you can launch the script with either the
 
 ### Third-party Apps
 
-| Name | Description | App ID |
+| App Name | Description | App ID |
 | --- | --- | --- |
 | ACG Media Player | Media player app | ACGMediaPlayer |
 | Actipro Software | Potentially UI controls or software components, often bundled by OEMs | ActiproSoftwareLLC |
