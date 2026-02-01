@@ -136,12 +136,12 @@ These apps are uninstalled when you opt to remove the default selection of apps.
 > [!IMPORTANT]
 > Editing the `DefaultSettings.json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
 
+> [!NOTE]
+App removal settings are not defined in the `DefaultSettings.json` file, as the user can choose what apps to remove during runtime. You can change what apps are removed as part of the default by editing the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more information.
+
 The default settings used by the script are defined in the `DefaultSettings.json` file that is found in the root folder of the script. You can edit what features are included by editing the `Value` that corresponds with the setting you want to change. A value of `true` means the setting will be applied, a value of `false` ensures that setting will NOT be applied.
 
-> [!NOTE]
-App removal settings are not defined in the `DefaultSettings.json` file, as the user can choose what apps to remove during runtime. You can change what apps are removed as part of the default by editing the `Appslist.txt` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more information.
-
-To give an example, say you wish to also enable the dark mode and align the taskbar to the left as part of the default settings. You can do that by going into the `DefaultSettings.json` file, looking for the `EnableDarkMode` and `TaskbarAlignLeft` settings and setting their `Value` to `true`. If you would rather wish to disable a certain setting you can simply set the `Value` of that setting to `false` instead.
+For example, if you wish to add the settings for aligning the taskbar to the left and enable dark mode, you add the `TaskbarAlignLeft` and `EnableDarkMode` settings to the `DefaultSettings.json` file, with a value of `true`.
 
 This would look something like this:
 ```
@@ -162,3 +162,5 @@ This would look something like this:
 		]
 }
 ```
+
+For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Assets/Features.json). 
