@@ -2,171 +2,150 @@
 
 Win11Debloat can remove a wide variety of preinstalled applications from your PC, be it apps from Microsoft, OEMs such as HP, or third parties such as TikTok. The script uses Windows' built-in package management tools [Appx](https://learn.microsoft.com/en-us/powershell/module/appx/) and [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) to remove these apps.
 
-Below is a list of all apps that can be removed by Win11Debloat. Separated into apps that are removed by default, and apps that are not removed by default.
-
-<h3 id="default-apps">Apps that ARE removed by default</h3>
-
-These apps are uninstalled when you opt to remove the default selection of apps. For example, when running the script with the `-RemoveApps` parameter or  in custom mode by selecting option `1` when asked if you want to remove any apps.
-
-<details>
-    <summary>Click to expand</summary>
-    <blockquote>
-      
-      Microsoft apps:
-      - Clipchamp.Clipchamp (Video editor from Microsoft)
-      - Microsoft.3DBuilder (Basic 3D modeling software)
-      - Microsoft.549981C3F5F10 (Cortana app, discontinued)
-      - Microsoft.BingFinance (Finance news and tracking via Bing, discontinued)
-      - Microsoft.BingFoodAndDrink (Recipes and food news via Bing, discontinued)
-      - Microsoft.BingHealthAndFitness (Health and fitness tracking/news via Bing, discontinued)
-      - Microsoft.BingNews (News aggregator via Bing, replaced by Microsoft News/Start)
-      - Microsoft.BingSports (Sports news and scores via Bing, discontinued)
-      - Microsoft.BingTranslator (Translation service via Bing)
-      - Microsoft.BingTravel (Travel planning and news via Bing, discontinued)
-      - Microsoft.BingWeather (Weather forecast via Bing)
-      - Microsoft.Copilot (AI assistant integrated into Windows)
-      - Microsoft.Getstarted (Tips and introductory guide for Windows, cannot be uninstalled in Windows 11)
-      - Microsoft.Messaging (Messaging app, often integrates with Skype, largely deprecated) 
-      - Microsoft.Microsoft3DViewer (Viewer for 3D models)
-      - Microsoft.MicrosoftJournal (Digital note-taking app optimized for pen input)
-      - Microsoft.MicrosoftOfficeHub (Hub to access Microsoft Office apps and documents, precursor to Microsoft 365 app)
-      - Microsoft.MicrosoftPowerBIForWindows (Business analytics service client)
-      - Microsoft.MicrosoftSolitaireCollection (Collection of solitaire card games)
-      - Microsoft.MicrosoftStickyNotes (Digital sticky notes app, deprecated & replaced by OneNote)
-      - Microsoft.MixedReality.Portal (Portal for Windows Mixed Reality headsets)
-      - Microsoft.NetworkSpeedTest (Internet connection speed test utility)
-      - Microsoft.News (News aggregator. Replaced Bing News and now part of Microsoft Start)
-      - Microsoft.Office.OneNote (Digital note-taking app, Universal Windows Platform version)
-      - Microsoft.Office.Sway (Presentation and storytelling app)
-      - Microsoft.OneConnect (Mobile Operator management app, replaced by Mobile Plans)
-      - Microsoft.Print3D (3D printing preparation software)
-      - Microsoft.PowerAutomateDesktop (Desktop automation tool)
-      - Microsoft.SkypeApp (Skype communication app, Universal Windows Platform version)
-      - Microsoft.Todos (To-do list and task management app)
-      - Microsoft.Windows.DevHome (Developer dashboard and tool configuration utility, no longer supported)
-      - Microsoft.WindowsAlarms (Alarms & Clock app)
-      - Microsoft.WindowsFeedbackHub (App for providing feedback to Microsoft on Windows)
-      - Microsoft.WindowsMaps (Mapping and navigation app)
-      - Microsoft.WindowsSoundRecorder (Basic audio recording app)
-      - Microsoft.XboxApp (Old Xbox Console Companion App, no longer supported)
-      - Microsoft.ZuneVideo (Movies & TV app for renting/buying/playing video content. Rebranded as "Films & TV")
-      - MicrosoftCorporationII.MicrosoftFamily (Family Safety App for managing family accounts and settings)
-      - MicrosoftCorporationII.QuickAssist (Remote assistance tool)
-      - MicrosoftTeams (Old MS Teams personal, MS Store version)
-      - MSTeams (New MS Teams app. Work/School or Personal)
-  
-      Third party apps:    
-      - ACGMediaPlayer  
-      - ActiproSoftwareLLC  
-      - AdobeSystemsIncorporated.AdobePhotoshopExpress  
-      - Amazon.com.Amazon  
-      - AmazonVideo.PrimeVideo
-      - Asphalt8Airborne   
-      - AutodeskSketchBook  
-      - CaesarsSlotsFreeCasino  
-      - COOKINGFEVER  
-      - CyberLinkMediaSuiteEssentials  
-      - DisneyMagicKingdoms  
-      - Disney 
-      - DrawboardPDF  
-      - Duolingo-LearnLanguagesforFree  
-      - EclipseManager  
-      - Facebook  
-      - FarmVille2CountryEscape  
-      - fitbit  
-      - Flipboard  
-      - HiddenCity  
-      - HULULLC.HULUPLUS  
-      - iHeartRadio  
-      - Instagram
-      - king.com.BubbleWitch3Saga  
-      - king.com.CandyCrushSaga  
-      - king.com.CandyCrushSodaSaga  
-      - LinkedInforWindows  
-      - MarchofEmpires  
-      - Netflix  
-      - NYTCrossword  
-      - OneCalendar  
-      - PandoraMediaInc  
-      - PhototasticCollage  
-      - PicsArt-PhotoStudio  
-      - Plex  
-      - PolarrPhotoEditorAcademicEdition  
-      - Royal Revolt  
-      - Shazam  
-      - Sidia.LiveWallpaper  
-      - SlingTV  
-      - Spotify  
-      - TikTok
-      - TuneInRadio  
-      - Twitter  
-      - Viber  
-      - WinZipUniversal  
-      - Wunderlist  
-      - XING
-  </blockquote>
-  </details>
-
-### Apps that are NOT removed by default
-
-These apps will not be removed by Win11Debloat unless explicitly selected by the user. For example, when running the script in app removal mode, or in custom mode by selecting option `3` when asked if you want to remove any pre-installed apps.
+Below is a list of all apps that can be removed by Win11Debloat.
 
 <details>
     <summary>Click to expand</summary>
     <blockquote>
 
-      Miscellaneous apps:
-      - Microsoft.Edge (Edge browser, only removeable in the EEA)
-      - Microsoft.GetHelp (Required for some Windows 11 Troubleshooters)
-      - Microsoft.M365Companions (Microsoft 365 Business Calendar, Files and People mini-apps, these apps may be reinstalled if enabled by your Microsoft 365 admin)
-      - Microsoft.MSPaint (Paint 3D)
-      - Microsoft.OutlookForWindows (New mail app)
-      - Microsoft.OneDrive (OneDrive consumer)
-      - Microsoft.Paint (Classic Paint)
-      - Microsoft.People (Required for & included with Mail & Calendar)
-      - Microsoft.RemoteDesktop
-      - Microsoft.ScreenSketch (Snipping Tool)
-      - Microsoft.Whiteboard (Only preinstalled on devices with touchscreen and/or pen support)
-      - Microsoft.Windows.Photos
-      - Microsoft.WindowsCalculator
-      - Microsoft.WindowsCamera
-      - Microsoft.WindowsNotepad
-      - Microsoft.windowscommunicationsapps (Mail & Calendar)
-      - Microsoft.WindowsStore (Microsoft Store, NOTE: This app cannot be reinstalled!)
-      - Microsoft.WindowsTerminal (New default terminal app in Windows 11)
-      - Microsoft.YourPhone (Phone Link)
-      - Microsoft.Xbox.TCUI (UI framework, removing this may break MS store, photos and certain games)
-      - Microsoft.ZuneMusic (Modern Media Player)
-      - MicrosoftWindows.CrossDevice (Phone integration within File Explorer, Camera and more)
-  
-      Gaming related apps:
-      - Microsoft.GamingApp (Modern Xbox Gaming App, required for installing some games)
-      - Microsoft.XboxGameOverlay (Game overlay, required for some games)
-      - Microsoft.XboxGamingOverlay (Game overlay, required for some games)
-      - Microsoft.XboxIdentityProvider (Xbox sign-in framework, required for some games)
-      - Microsoft.XboxSpeechToTextOverlay (Might be required for some games, NOTE: This app cannot be reinstalled!)
-
-      HP apps:
-      - AD2F1837.HPAIExperienceCenter
-      - AD2F1837.HPConnectedMusic
-      - AD2F1837.HPConnectedPhotopoweredbySnapfish
-      - AD2F1837.HPDesktopSupportUtilities
-      - AD2F1837.HPEasyClean
-      - AD2F1837.HPFileViewer
-      - AD2F1837.HPJumpStarts
-      - AD2F1837.HPPCHardwareDiagnosticsWindows
-      - AD2F1837.HPPowerManager
-      - AD2F1837.HPPrinterControl
-      - AD2F1837.HPPrivacySettings
-      - AD2F1837.HPQuickDrop
-      - AD2F1837.HPQuickTouch
-      - AD2F1837.HPRegistration
-      - AD2F1837.HPSupportAssistant
-      - AD2F1837.HPSureShieldAI
-      - AD2F1837.HPSystemInformation
-      - AD2F1837.HPWelcome
-      - AD2F1837.HPWorkWell
-      - AD2F1837.myHP
+- 3D Builder (Microsoft.3DBuilder)
+- 3D Viewer (Microsoft.Microsoft3DViewer)
+- ACG Media Player (ACGMediaPlayer)
+- Actipro Software (ActiproSoftwareLLC)
+- Adobe Photoshop Express (AdobeSystemsIncorporated.AdobePhotoshopExpress)
+- Alarms & Clock (Microsoft.WindowsAlarms)
+- Amazon (Amazon.com.Amazon)
+- Asphalt 8 (Asphalt8Airborne)
+- Autodesk SketchBook (AutodeskSketchBook)
+- Bing Finance (Microsoft.BingFinance)
+- Bing Food And Drink (Microsoft.BingFoodAndDrink)
+- Bing Health And Fitness (Microsoft.BingHealthAndFitness)
+- Bing News (Microsoft.BingNews)
+- Bing Search (Microsoft.BingSearch)
+- Bing Sports (Microsoft.BingSports)
+- Bing Translator (Microsoft.BingTranslator)
+- Bing Travel (Microsoft.BingTravel)
+- Bing Weather (Microsoft.BingWeather)
+- Bubble Witch 3 (king.com.BubbleWitch3Saga)
+- Caesars Slots (CaesarsSlotsFreeCasino)
+- Calculator (Microsoft.WindowsCalculator)
+- Camera (Microsoft.WindowsCamera)
+- Candy Crush Saga (king.com.CandyCrushSaga)
+- Candy Crush Soda (king.com.CandyCrushSodaSaga)
+- Clipchamp (Clipchamp.Clipchamp)
+- Cooking Fever (COOKINGFEVER)
+- Copilot (Microsoft.Copilot)
+- Cortana (Microsoft.549981C3F5F10)
+- Cross Device Experience (MicrosoftWindows.CrossDevice)
+- CyberLink Media Suite (CyberLinkMediaSuiteEssentials)
+- Dev Home (Microsoft.Windows.DevHome)
+- Disney (Disney)
+- Disney Magic Kingdoms (DisneyMagicKingdoms)
+- Drawboard PDF (DrawboardPDF)
+- Duolingo (Duolingo-LearnLanguagesforFree)
+- Eclipse Manager (EclipseManager)
+- Facebook (Facebook)
+- Family Safety (MicrosoftCorporationII.MicrosoftFamily)
+- FarmVille 2 (FarmVille2CountryEscape)
+- Feedback Hub (Microsoft.WindowsFeedbackHub)
+- Fitbit (fitbit)
+- Flipboard (Flipboard)
+- Get Help (Microsoft.GetHelp)
+- Get Started (Microsoft.Getstarted)
+- Hidden City (HiddenCity)
+- HP AI Experience Center (AD2F1837.HPAIExperienceCenter)
+- HP Connected Music (AD2F1837.HPConnectedMusic)
+- HP Connected Photo (AD2F1837.HPConnectedPhotopoweredbySnapfish)
+- HP Desktop Support Utilities (AD2F1837.HPDesktopSupportUtilities)
+- HP Easy Clean (AD2F1837.HPEasyClean)
+- HP File Viewer (AD2F1837.HPFileViewer)
+- HP JumpStarts (AD2F1837.HPJumpStarts)
+- HP PC Hardware Diagnostics (AD2F1837.HPPCHardwareDiagnosticsWindows)
+- HP Power Manager (AD2F1837.HPPowerManager)
+- HP Printer Control (AD2F1837.HPPrinterControl)
+- HP Privacy Settings (AD2F1837.HPPrivacySettings)
+- HP QuickDrop (AD2F1837.HPQuickDrop)
+- HP QuickTouch (AD2F1837.HPQuickTouch)
+- HP Registration (AD2F1837.HPRegistration)
+- HP Support Assistant (AD2F1837.HPSupportAssistant)
+- HP Sure Shield AI (AD2F1837.HPSureShieldAI)
+- HP System Information (AD2F1837.HPSystemInformation)
+- HP Welcome (AD2F1837.HPWelcome)
+- HP WorkWell (AD2F1837.HPWorkWell)
+- Hulu (HULULLC.HULUPLUS)
+- iHeartRadio (iHeartRadio)
+- Instagram (Instagram)
+- LinkedIn (LinkedInforWindows)
+- Live Wallpaper (Sidia.LiveWallpaper)
+- Mail & Calendar (Microsoft.windowscommunicationsapps)
+- March of Empires (MarchofEmpires)
+- Media Player (Microsoft.ZuneMusic)
+- Messaging (Microsoft.Messaging)
+- Microsoft 365 Companions (Microsoft.M365Companions)
+- Microsoft Edge (Microsoft.Edge)
+- Microsoft Journal (Microsoft.MicrosoftJournal)
+- Microsoft News (Microsoft.News)
+- Microsoft Store (Microsoft.WindowsStore)
+- Microsoft To Do (Microsoft.Todos)
+- Mixed Reality Portal (Microsoft.MixedReality.Portal)
+- Movies & TV (Microsoft.ZuneVideo)
+- MS Teams (New) (MSTeams)
+- MS Teams (Old) (MicrosoftTeams)
+- myHP (AD2F1837.myHP)
+- Netflix (Netflix)
+- Network Speed Test (Microsoft.NetworkSpeedTest)
+- Notepad (Microsoft.WindowsNotepad)
+- NYT Crossword (NYTCrossword)
+- Office Hub (Microsoft.MicrosoftOfficeHub)
+- One Calendar (OneCalendar)
+- One Connect (Microsoft.OneConnect)
+- OneDrive (Microsoft.OneDrive)
+- OneNote (Microsoft.Office.OneNote)
+- Outlook for Windows (Microsoft.OutlookForWindows)
+- Paint (Microsoft.Paint)
+- Paint 3D (Microsoft.MSPaint)
+- Pandora (PandoraMediaInc)
+- People (Microsoft.People)
+- Phone Link (Microsoft.YourPhone)
+- Photos (Microsoft.Windows.Photos)
+- Phototastic Collage (PhototasticCollage)
+- PicsArt (PicsArt-PhotoStudio)
+- Plex (Plex)
+- Polarr Photo Editor (PolarrPhotoEditorAcademicEdition)
+- Power Automate (Microsoft.PowerAutomateDesktop)
+- Power BI (Microsoft.MicrosoftPowerBIForWindows)
+- Prime Video (AmazonVideo.PrimeVideo)
+- Print 3D (Microsoft.Print3D)
+- Quick Assist (MicrosoftCorporationII.QuickAssist)
+- Remote Desktop (Microsoft.RemoteDesktop)
+- Royal Revolt (Royal Revolt)
+- Shazam (Shazam)
+- Skype (UWP) (Microsoft.SkypeApp)
+- Sling TV (SlingTV)
+- Snipping Tool (Microsoft.ScreenSketch)
+- Solitaire Collection (Microsoft.MicrosoftSolitaireCollection)
+- Sound Recorder (Microsoft.WindowsSoundRecorder)
+- Spotify (Spotify)
+- Sticky Notes (Microsoft.MicrosoftStickyNotes)
+- Sway (Microsoft.Office.Sway)
+- TikTok (TikTok)
+- TuneIn Radio (TuneInRadio)
+- Twitter (Twitter)
+- Viber (Viber)
+- Whiteboard (Microsoft.Whiteboard)
+- Widgets Experience (Microsoft.StartExperiencesApp)
+- Windows Maps (Microsoft.WindowsMaps)
+- Windows Terminal (Microsoft.WindowsTerminal)
+- WinZip (WinZipUniversal)
+- Wunderlist (Wunderlist)
+- Xbox Console Companion (Microsoft.XboxApp)
+- Xbox Game Overlay (Microsoft.XboxGameOverlay)
+- Xbox Gaming App (Microsoft.GamingApp)
+- Xbox Gaming Overlay (Microsoft.XboxGamingOverlay)
+- Xbox Identity Provider (Microsoft.XboxIdentityProvider)
+- Xbox Speech To Text (Microsoft.XboxSpeechToTextOverlay)
+- Xbox TCUI Framework (Microsoft.Xbox.TCUI)
+- XING (XING)
   </blockquote>
   </details>
 
