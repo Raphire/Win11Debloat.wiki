@@ -1,19 +1,17 @@
-> [!IMPORTANT]
-> Due to recent changes with release 2026.02.01, some of the information on this page is outdated. This page will be updated as soon as possible.
+Win11Debloat's default settings allows you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling a wide range of apps.
 
-Win11Debloat's default mode allows you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling the default or your custom selection of apps. To apply the default settings, launch the script as you normally would and select option `1` in the script menu.
 
-Alternatively, you can launch the script with the `-RunDefaults` or `-RunDefaultsLite` parameters to immediately run the defaults without going through the menu or the app removal options. Using the `-RunDefaults` parameter will run the script in default mode and remove the default selection of apps. While using the `-RunDefaultsLite` parameter will run the script in default mode without removing any apps. Example:
+
+To quickly apply the default settings, you can launch the script with either the `-RunDefaults` or `-RunDefaultsLite` parameter. Using the `-RunDefaults` parameter will apply the default settings and remove the default selection of apps. While using the `-RunDefaultsLite` parameter will apply the default settings without removing any apps. Example:
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults
 ```
   
-## Changes included in the default mode
+## Changes included in the default settings
 
 > [!TIP]
-> You can easily modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here]() for more info.
+> You can easily modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#modifying-the-default-settings) for more info.
 
-- Remove the default or your custom selection of apps. (See below for the default selection of apps)
 - Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
 - Disable tips, tricks, suggestions & ads across Windows.
 - Disable ads, suggestions and the MSN news feed in Microsoft Edge.
@@ -21,19 +19,20 @@ Alternatively, you can launch the script with the `-RunDefaults` or `-RunDefault
 - Disable & remove Microsoft Copilot.
 - Disable Windows Recall. (W11 only)
 - Disable Click to Do, AI text & image analysis tool. (W11 only)
-- Disable Fast Start-up to ensure a full shutdown.
-- Disable network connectivity during Modern Standby to reduce battery drain. (W11 only)
-- Show file extensions for known file types.
-- Hide the 3D objects folder under 'This pc' from File Explorer. (W10 only)
 - Disable widgets on the taskbar & lockscreen.
 - Hide the Chat (meet now) icon from the taskbar. (W10 only)
+- Disable the Drag Tray for sharing & moving files. (W11 only)
+- Show file extensions for known file types.
+- Disable Fast Start-up to ensure a full shutdown.
+- Hide the 3D objects folder under 'This pc' from File Explorer. (W10 only)
+- Disable network connectivity during Modern Standby to reduce battery drain, if supported. (W11 only)
 
 ## Default selection of apps
 
-These apps are uninstalled when you opt to remove the default selection of apps. This list includes both apps from Microsoft themselves, aswell as third-party apps that commonly come pre-installed with Windows. 
+These apps are uninstalled when you opt to remove the default selection of apps. This list includes both apps from Microsoft, aswell as third-party apps that commonly come pre-installed with Windows.
 
 > [!TIP]
-> Did you know you can change Win11Debloat's default app selection by modifying the `Appslist.txt` file? Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more details.
+> You can change Win11Debloat's default app selection by modifying the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more details.
 
 ### Microsoft apps
 - Clipchamp.Clipchamp (Video editor from Microsoft)
