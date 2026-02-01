@@ -280,16 +280,11 @@ Below is a table with all parameters related to app removal that are supported b
 </details>
 
 
-### Editing the Appslist.txt file
+### Editing the Apps.json file
 
-The `Appslist.txt` file, which can be found in the root directory of the script, is used by Win11Debloat to determine what apps it can remove and which of those apps are removed by default. You can change the default app selection of the script by modifying this file, which is explained in more detail below. 
+The `Apps.json` file, which can be found in the root directory of the script, is used by Win11Debloat to determine what apps it can remove and which of those apps are removed by default.
 
 > [!IMPORTANT]
-> Editing the `Appslist.txt` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
+> Editing the `Apps.,json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
 
-To change what apps are removed as part of the default selection simply open the `Appslist.txt` file in a program like Notepad or Notepad++. Next, add a `#` character in front of the name of any app you want to keep and remove the `#` character in front of the name of any app you wish to remove. 
-
-For people with some programming knowledge this should be very familiar. For those that don't, I have attached a few images below that should give you a better idea of what this will look like.
-
-![image](https://github.com/user-attachments/assets/41cd70ce-056b-4c2e-82d2-93f985c76729)
-![image](https://github.com/user-attachments/assets/1be076f4-110e-44dc-8e42-216f9a7a52d1)
+To change what apps are removed as part of the default selection simply open the `Apps.json` file in a program like Notepad or Notepad++. Then look for the app(s) that you wish to change. If you want the app to be removed as part of the default, ensure it that the `SelectedByDefault` field has a value of `true`. If you don't want the app to be removed by default, set the value of the `SelectedByDefault` field to `false`.
