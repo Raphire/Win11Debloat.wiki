@@ -58,7 +58,7 @@ This would look something like this:
 
 For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Assets/Features.json). 
 
-## Default selection of apps
+## Default app selection
 
 > [!TIP]
 > You can change Win11Debloat's default app selection by modifying the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#changing-the-default-app-selection) for more details.
