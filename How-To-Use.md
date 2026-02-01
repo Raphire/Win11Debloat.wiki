@@ -52,6 +52,24 @@ Manually download the script & run the script via PowerShell. Recommended for ad
 
 This method supports command-line parameters to customize the behaviour of the script. Please click [here](#parameters) for more information.
 
+## Usage
+
+Upon launching Win11Debloat, you will be guided through a setup wizard that allows you to clean up and customize your system. This process involves selecting the specific applications to remove and the settings you wish to change. Before applying the changes, you can review an overview of your selections, choose the target user account, and opt to create a system restore point for safety. Once confirmed, Win11Debloat automatically executes all requested changes.
+
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/496dfc68-25f9-43c8-b219-842394fae196" />
+
+The script also includes a command-line interface (CLI). You can open Win11Debloat in CLI mode by launching the script with the `-CLI` parameter. Example:
+```PowerShell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -CLI
+``` 
+
+Win11Debloat will also launch in CLI mode when using other parameters. For example when running the script with the `-RunDefaults` parameter to quickly apply the recommended settings and remove the default selection of apps. Example:
+```PowerShell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults
+``` 
+
+Please refer to the section below for more information about the supported parameters.
+
 ## Parameters
 
 Both the quick and advanced launch methods support command-line parameters, these allow you to customize the behaviour of Win11Debloat to meet your needs. To use parameters, simply launch the script as you normally would, but add the parameters you want to use at the end with spaces in between. 
