@@ -8,7 +8,7 @@ To quickly apply the default settings, you can launch the script with either the
 ## Default settings
 
 > [!TIP]
-> You can easily modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#modifying-the-default-settings) for more info.
+> You can easily modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#changing-the-default-settings) for more info.
 
 - Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
 - Disable tips, tricks, suggestions & ads across Windows.
@@ -61,7 +61,7 @@ For a full list of all supported settings, please refer to the `Features.json` f
 ## Default selection of apps
 
 > [!TIP]
-> You can change Win11Debloat's default app selection by modifying the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings/_edit#modifying-the-default-app-selection) for more details.
+> You can change Win11Debloat's default app selection by modifying the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings/_edit#changing-the-default-app-selection) for more details.
 
 ### Microsoft Apps
 
