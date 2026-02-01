@@ -1,4 +1,4 @@
-Win11Debloat's default settings allows you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling a wide range of apps.
+Win11Debloat's default settings allow you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling a wide range of apps.
 
 To quickly apply the default settings, you can launch the script with either the `-RunDefaults` or `-RunDefaultsLite` parameter. Using the `-RunDefaults` parameter will apply the default settings and remove the default selection of apps. While using the `-RunDefaultsLite` parameter will apply the default settings without removing any apps. Example:
 ```Powershell
@@ -28,7 +28,7 @@ To quickly apply the default settings, you can launch the script with either the
 ## Default selection of apps
 
 > [!TIP]
-> You can change Win11Debloat's default app selection by modifying the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more details.
+> You can change Win11Debloat's default app selection by modifying the `Apps.json` file. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings/_edit#modifying-the-default-app-selection) for more details.
 
 ### Microsoft Apps
 
@@ -134,9 +134,6 @@ To quickly apply the default settings, you can launch the script with either the
 > [!IMPORTANT]
 > Editing the `DefaultSettings.json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
 
-> [!NOTE]
-App removal settings are not defined in the `DefaultSettings.json` file. You can change the default app selection by editing the `Apps.json` file instead. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#editing-the-appslisttxt-file) for more information.
-
 The default settings used by the script are defined in the `DefaultSettings.json` file that is found in the root folder of the script. You can edit what features are included by editing the `Value` that corresponds with the setting you want to change. A value of `true` means the setting will be applied, a value of `false` ensures that setting will NOT be applied.
 
 For example, if you wish to add the settings for aligning the taskbar to the left and enable dark mode, you add the `TaskbarAlignLeft` and `EnableDarkMode` settings to the `DefaultSettings.json` file, with a value of `true`.
@@ -162,3 +159,12 @@ This would look something like this:
 ```
 
 For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Assets/Features.json). 
+
+## Modifying the default app selection
+
+> [!IMPORTANT]
+> Editing the `Apps.,json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
+
+The `Apps.json` file, which can be found in the root directory of the script, is used by Win11Debloat to determine what apps it can remove and which of those apps are removed by default.
+
+To change what apps are removed as part of the default selection simply open the `Apps.json` file in a program like Notepad or Notepad++. Then look for the app(s) that you wish to change. If you want the app to be removed as part of the default, ensure it that the `SelectedByDefault` field has a value of `true`. If you don't want the app to be removed by default, set the value of the `SelectedByDefault` field to `false`.
