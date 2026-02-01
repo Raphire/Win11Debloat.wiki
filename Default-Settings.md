@@ -5,7 +5,7 @@ To quickly apply the default settings, you can launch the script with either the
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults
 ```
   
-## Changes included in the default settings
+## Default settings
 
 > [!TIP]
 > You can easily modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#modifying-the-default-settings) for more info.
@@ -24,6 +24,39 @@ To quickly apply the default settings, you can launch the script with either the
 - Disable Fast Start-up to ensure a full shutdown.
 - Hide the 3D objects folder under 'This pc' from File Explorer. (W10 only)
 - Disable network connectivity during Modern Standby to reduce battery drain, if supported. (W11 only)
+
+
+
+### Changing the default settings
+
+> [!IMPORTANT]
+> Editing the `DefaultSettings.json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
+
+The default settings used by the script are defined in the `DefaultSettings.json` file that is found in the root folder of the script. You can edit what features are included by editing the `Value` that corresponds with the setting you want to change. A value of `true` means the setting will be applied, a value of `false` ensures that setting will NOT be applied.
+
+For example, if you wish to add the settings for aligning the taskbar to the left and enable dark mode, you add the `TaskbarAlignLeft` and `EnableDarkMode` settings to the `DefaultSettings.json` file, with a value of `true`.
+
+This would look something like this:
+```
+{
+    "Version": "1.0",
+    "Settings": [
+			...
+			{
+				"Name": "TaskbarAlignLeft",
+				"Value": true
+			},
+			...
+			{
+				"Name": "EnableDarkMode",
+				"Value": true
+			}
+			...
+		]
+}
+```
+
+For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Assets/Features.json). 
 
 ## Default selection of apps
 
@@ -129,38 +162,7 @@ To quickly apply the default settings, you can launch the script with either the
 | Wunderlist | To-do list app (Acquired by Microsoft, functionality moved to Microsoft To Do) | Wunderlist |
 | XING | Professional networking platform popular in German-speaking countries | XING |
 
-## Modifying the default settings
-
-> [!IMPORTANT]
-> Editing the `DefaultSettings.json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
-
-The default settings used by the script are defined in the `DefaultSettings.json` file that is found in the root folder of the script. You can edit what features are included by editing the `Value` that corresponds with the setting you want to change. A value of `true` means the setting will be applied, a value of `false` ensures that setting will NOT be applied.
-
-For example, if you wish to add the settings for aligning the taskbar to the left and enable dark mode, you add the `TaskbarAlignLeft` and `EnableDarkMode` settings to the `DefaultSettings.json` file, with a value of `true`.
-
-This would look something like this:
-```
-{
-    "Version": "1.0",
-    "Settings": [
-			...
-			{
-				"Name": "TaskbarAlignLeft",
-				"Value": true
-			},
-			...
-			{
-				"Name": "EnableDarkMode",
-				"Value": true
-			}
-			...
-		]
-}
-```
-
-For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Assets/Features.json). 
-
-## Modifying the default app selection
+### Changing the default app selection
 
 > [!IMPORTANT]
 > Editing the `Apps.,json` file requires that you have the script downloaded locally. This method will not work if you use the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to automatically download & launch the script for you.
