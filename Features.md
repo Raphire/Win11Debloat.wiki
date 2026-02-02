@@ -4,7 +4,7 @@ This information was automatically generated from `Assets/Features.json` on 2026
 
 ### Remove a wide variety of preinstalled apps
 
-Win11Debloat can remove a wide variety of preinstalled applications from your PC, be it apps from Microsoft, OEMs such as HP, or third parties such as TikTok.
+Win11Debloat can remove a wide variety of applications from your PC.
 
 Find more information about app removal [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal).
 
