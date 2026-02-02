@@ -83,7 +83,7 @@ To launch the CLI menu, run the script with the `-CLI` parameter:
 
 #### Running Specific Commands
 
-Alternatively, you can skip the menu and apply specific changes directly by running the script with their respective command-line parameters. Multiple parameters can be used together in a single command. For example, the following command disables Windows telemetry, disables bing web search from the Windows search and removes tips, tricks, and other suggested content while skipping all interactive prompts:
+Alternatively, you can skip the menu and apply specific changes directly by running the script with their respective command-line parameters. Multiple parameters can be used together in a single command. For example, the following command disables Windows telemetry, removes bing web search from the Windows search and removes tips, tricks, and other suggested content while skipping all interactive prompts:
 
 ```PowerShell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -DisableTelemetry -DisableBing -DisableSuggestions -Silent
