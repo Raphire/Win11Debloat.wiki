@@ -221,7 +221,7 @@ Below is a table with all parameters related to app removal that are supported b
 
 When running the script in CLI mode (e.g. launching the script with `-CLI` parameter) you have the option to select what apps to remove via the app selection interface. As shown below, you'll be greeted with an interface where you can select any apps that you want to remove. All apps that the script would normally remove are selected by default, but you can easily select/deselect all with the tickbox at the top. If you only want to see apps that are installed, you can tick the option `Only show installed apps` in the bottom right.
 
-<img width="450" height="580" alt="image" src="https://github.com/user-attachments/assets/d14f073b-8966-47c6-a142-ec5ffe33d0d2" />
+<img alt="image" src="https://github.com/user-attachments/assets/d14f073b-8966-47c6-a142-ec5ffe33d0d2" />
 
 #### Generating a custom apps list
 
