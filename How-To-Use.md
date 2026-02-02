@@ -17,7 +17,7 @@ Download & run the script automatically via PowerShell. When using this method, 
 3. Wait for the script to automatically download Win11Debloat.
 4. Carefully read through and follow the on-screen instructions.
 
-This method supports command-line parameters to customize the behaviour of the script. Please click [here](#parameters) for more information.
+This method supports command-line parameters to customize the behaviour of the script. Please click [here](#command-line-interface) for more information.
 
 ### Traditional method
 
@@ -50,7 +50,7 @@ Manually download the script & run the script via PowerShell. Recommended for ad
 
 6. Carefully read through and follow the on-screen instructions.
 
-This method supports command-line parameters to customize the behaviour of the script. Please click [here](#parameters) for more information.
+This method supports command-line parameters to customize the behaviour of the script. Please click [here](#command-line-interface) for more information.
 
 ## Usage
 
@@ -83,25 +83,15 @@ To launch the CLI menu, run the script with the `-CLI` parameter:
 
 #### Running Specific Commands
 
-Alternatively, you can skip the menu and apply specific changes directly by running the script with their respective command-line parameters. Multiple parameters can be used together in a single command. For example, the following command disables Windows telemetry, disables bing web search from the Windows search and removes tips, tricks, and other suggested content:
+Alternatively, you can skip the menu and apply specific changes directly by running the script with their respective command-line parameters. Multiple parameters can be used together in a single command. For example, the following command disables Windows telemetry, disables bing web search from the Windows search and removes tips, tricks, and other suggested content while skipping all interactive prompts:
 
 ```PowerShell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -DisableTelemetry -DisableBing -DisableSuggestions
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -DisableTelemetry -DisableBing -DisableSuggestions -Silent
 ``` 
 
 For more information and a list of all available parameters, see the Parameters section below.
 
 ## Parameters
-
-Both the quick and advanced launch methods support command-line parameters, these allow you to customize the behaviour of Win11Debloat to meet your needs. To use parameters, simply add the desired parameters after the launch command, separated by spaces.
-
-For instance, you can run the script with the `-RunDefaults` and `-Silent` parameters to quickly apply the default settings of the script and skip all interactive prompts. Example:
-
-For example, to quickly apply the default settings without any user input, you can run:
-
-```PowerShell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults -Silent
-``` 
 
 A full list of all supported parameters and what they do can be found below.
 
