@@ -12,9 +12,9 @@ Win11Debloat is a lightweight, easy to use PowerShell script that allows you to 
 
 Win11Debloat works for both Windows 10 and Windows 11. However, some features may be limited to specific Windows versions.
 
-### What changes are included as part of the default mode?
+### What changes are included as part of the default settings?
 
-On [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) you can find a full list of all changes included in the default mode.
+On [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) you can find a full list of all changes included in the default settings.
 
 ### Can I undo changes made by Win11Debloat?
 
