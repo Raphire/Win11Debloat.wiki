@@ -54,33 +54,56 @@ This method supports command-line parameters to customize the behaviour of the s
 
 ## Usage
 
-Upon launching Win11Debloat, you will be guided through a setup wizard that allows you to customize what the script does. This process involves selecting the specific applications to remove and the settings you wish to change. Before applying the changes, you can review the selected changes, choose the target user account, and opt to create a system restore point for safety. Once confirmed, Win11Debloat automatically executes all requested changes.
+Win11Debloat provides a user-friendly graphical interface as well as a powerful command-line interface (CLI).
+
+### Graphical Interface
+
+By default, Win11Debloat launches an interactive setup wizard designed to walk you through the entire customization process step by step. Here you can select applications for removal, toggle system settings, and choose the user account that you want to apply the changes to. After selecting your desired changes you will be able review all pending changes and choose to create a system restore point. After confirmation, Win11Debloat will automatically apply your selected changes.
 
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/496dfc68-25f9-43c8-b219-842394fae196" />
 
-The script also includes a command-line interface (CLI). You can open Win11Debloat in CLI mode by launching the script with the `-CLI` parameter. Example:
+### Command-line Interface
+
+Win11Debloat also includes a powerful command-line interface (CLI) that allows you to apply changes directly from the terminal.
+
+#### CLI Menu
+
+The interactive CLI menu makes it easy to perform common actions such as:
+- Applying the default settings
+- Removing specific applications
+- Reapplying your last used settings
+
+<img width="1115" height="248" alt="wiki-cli" src="https://github.com/user-attachments/assets/21d663d0-965a-47ac-9848-3b2eefac0270" />
+
+To launch the CLI menu, run the script with the `-CLI` parameter:
+
 ```PowerShell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -CLI
 ``` 
 
-Win11Debloat will also launch in CLI mode when using other parameters. For example when running the script with the `-RunDefaults` parameter to quickly apply the recommended settings and remove the default selection of apps. Example:
+#### Running Specific Commands
+
+Alternatively, you can skip the menu and apply specific changes directly via command-line parameters. Multiple parameters can be used together in a single command. For example, the following command disables Windows telemetry, disables bing web search from the Windows search and removes tips, tricks, and other suggested content:
+
 ```PowerShell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -DisableTelemetry -DisableBing -DisableSuggestions
 ``` 
 
-Please refer to the section below for more information about the supported parameters.
+For more information and a list of all available parameters, see the Parameters section below.
 
 ## Parameters
 
-Both the quick and advanced launch methods support command-line parameters, these allow you to customize the behaviour of Win11Debloat to meet your needs. To use parameters, simply launch the script as you normally would, but add the parameters you want to use at the end with spaces in between. 
+Both the quick and advanced launch methods support command-line parameters, these allow you to customize the behaviour of Win11Debloat to meet your needs. To use parameters, simply add the desired parameters after the launch command, separated by spaces.
 
 For instance, you can run the script with the `-RunDefaults` and `-Silent` parameters to quickly apply the default settings of the script and skip all interactive prompts. Example:
+
+For example, to quickly apply the default settings without any user input, you can run:
 
 ```PowerShell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults -Silent
 ``` 
 
-A table of all the supported parameters and what they do can be found below.
+A full list of all supported parameters and what they do can be found below.
 
 |                 Parameter                  | Description                                                                                                                                                                                                                                                                                                                                  |
 | :----------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
