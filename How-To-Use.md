@@ -60,7 +60,7 @@ Win11Debloat provides a user-friendly graphical interface as well as a powerful 
 
 By default, Win11Debloat launches an interactive setup wizard designed to walk you through the entire customization process step by step. Here you can select applications for removal, toggle system settings, and choose the user account that you want to apply the changes to. After selecting your desired changes you will be able review all pending changes and choose to create a system restore point. After confirmation, Win11Debloat will automatically apply your selected changes.
 
-<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/496dfc68-25f9-43c8-b219-842394fae196" />
+<img alt="image" src="https://github.com/user-attachments/assets/496dfc68-25f9-43c8-b219-842394fae196" />
 
 ### Command-line Interface
 
@@ -73,7 +73,7 @@ The interactive CLI menu makes it easy to perform common actions such as:
 - Removing specific applications
 - Reapplying your last used settings
 
-<img width="1115" height="248" alt="wiki-cli" src="https://github.com/user-attachments/assets/21d663d0-965a-47ac-9848-3b2eefac0270" />
+<img alt="wiki-cli" src="https://github.com/user-attachments/assets/21d663d0-965a-47ac-9848-3b2eefac0270" />
 
 To launch the CLI menu, run the script with the `-CLI` parameter:
 
