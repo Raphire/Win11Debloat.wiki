@@ -64,7 +64,7 @@ By default, Win11Debloat launches an interactive setup wizard designed to walk y
 
 ### Command-line Interface
 
-Win11Debloat also includes a powerful command-line interface (CLI) that allows you to apply changes directly from the terminal.
+Win11Debloat includes a powerful command-line interface (CLI) that allows you to apply changes directly from the terminal.
 
 #### CLI Menu
 
