@@ -167,4 +167,4 @@ For a full list of all supported settings, please refer to the `Features.json` f
 
 The `Apps.json` file, which can be found in the root directory of the script, is used by Win11Debloat to determine what apps it can remove and which of those apps are removed by default.
 
-To change what apps are removed as part of the default selection simply open the `Apps.json` file in a program like Notepad or Notepad++. Then look for the app(s) that you wish to change. If you want the app to be removed as part of the default, ensure it that the `SelectedByDefault` field has a value of `true`. If you don't want the app to be removed by default, set the value of the `SelectedByDefault` field to `false`.
+To change what apps are removed as part of the default selection simply open the `Apps.json` file in a program like Notepad or Notepad++. Then look for the app(s) that you wish to change. If you want the app to be removed as part of the default, ensure that the `SelectedByDefault` field has a value of `true`. If you don't want the app to be removed by default, set the value of the `SelectedByDefault` field to `false` instead.
