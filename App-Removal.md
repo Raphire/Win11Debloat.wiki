@@ -217,7 +217,7 @@ Below is a table with all parameters related to app removal that are supported b
 </blockquote>
 </details>
 
-### App removal mode
+### App Selection Interface
 
 When running the script in CLI mode (e.g. launching the script with `-CLI` parameter) you have the option to select what apps to remove via the app selection interface. As shown below, you'll be greeted with an interface where you can select any apps that you want to remove. All apps that the script would normally remove are selected by default, but you can easily select/deselect all with the tickbox at the top. If you only want to see apps that are installed, you can tick the option `Only show installed apps` in the bottom right.
 
@@ -246,4 +246,4 @@ Example:
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveAppsCustom
 ```
 
-Please refer to the [section below](#parameters) for more information about using parameters.
+Please refer to the [section above](#app-removal-via-cli) for more information about using parameters.
