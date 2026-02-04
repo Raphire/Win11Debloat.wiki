@@ -1,12 +1,8 @@
-This information was automatically generated from `Assets/Features.json` on 2026-02-01.
+This information was automatically generated from `Assets/Features.json` on 2026-02-04.
 
 ## App Removal
 
-### Remove a wide variety of preinstalled apps
-
-Win11Debloat can remove a wide variety of applications from your PC.
-
-Find more information about app removal [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal).
+Win11Debloat can remove a wide variety of applications from your PC. You can find more information about app removal [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal).
 
 ## Privacy & Suggested Content
 
@@ -16,7 +12,7 @@ Find more information about app removal [here](https://github.com/Raphire/Win11D
 - **Undo:** [Enable_Telemetry.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Telemetry.reg)
 
 
-### Disable tips, tricks & suggested content
+### Disable tips, tricks & suggested content throughout Windows
 
 - **Apply:** [Disable_Windows_Suggestions.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Windows_Suggestions.reg)
 - **Undo:** [Enable_Windows_Suggestions.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Windows_Suggestions.reg)
@@ -140,12 +136,40 @@ Find more information about app removal [here](https://github.com/Raphire/Win11D
 - **Undo:** [Enable_Fast_Startup.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Fast_Startup.reg)
 
 
+### Disable BitLocker automatic device encryption
+
+- **Apply:** [Disable_Bitlocker_Auto_Encryption.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Bitlocker_Auto_Encryption.reg)
+- **Undo:** [Enable_Bitlocker_Auto_Encryption.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Bitlocker_Auto_Encryption.reg)
+
+*Requires Windows build >= 22000*
+
+
 ### Disable Modern Standby network connectivity
 
 - **Apply:** [Disable_Modern_Standby_Networking.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Modern_Standby_Networking.reg)
 - **Undo:** [Enable_Modern_Standby_Networking.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Modern_Standby_Networking.reg)
 
 *Requires Windows build >= 22000*
+
+
+## Windows Update
+
+### Prevent getting updates as soon as they're available
+
+- **Apply:** [Disable_Update_ASAP.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Update_ASAP.reg)
+- **Undo:** [Enable_Update_ASAP.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Update_ASAP.reg)
+
+
+### Prevent automatic restarts after updates while signed in
+
+- **Apply:** [Prevent_Auto_Reboot.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Prevent_Auto_Reboot.reg)
+- **Undo:** [Allow_Auto_Reboot.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Allow_Auto_Reboot.reg)
+
+
+### Disable sharing downloaded updates with other PCs
+
+- **Apply:** [Disable_Delivery_Optimization.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Delivery_Optimization.reg)
+- **Undo:** [Enable_Delivery_Optimization.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Delivery_Optimization.reg)
 
 
 ## Appearance
