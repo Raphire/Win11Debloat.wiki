@@ -60,7 +60,7 @@ Win11Debloat provides a user-friendly graphical interface as well as a powerful 
 
 By default, Win11Debloat launches an interactive setup wizard designed to walk you through the entire customization process step by step. Here you can select applications for removal, toggle system settings, and choose the user account that you want to apply the changes to. After selecting your desired changes you will be able review all pending changes and choose to create a system restore point. After confirmation, Win11Debloat will automatically apply your selected changes.
 
-<img alt="Win11Debloat Settings" src="https://github.com/user-attachments/assets/39fdb8c9-39b1-4a05-8abb-d04424f2976f" />
+<img alt="2008010274" src="https://github.com/user-attachments/assets/90d9a152-7620-498b-9e84-02e2476ae102" />
 
 ### Command-line Interface
 
