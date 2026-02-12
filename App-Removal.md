@@ -2,7 +2,7 @@ Win11Debloat can remove a wide variety of applications from your PC, be it apps 
 
 ## Supported apps
 
-Below is a list of all applications that can be removed by Win11Debloat. Please visit [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#default-app-selection) to see which of these apps are selected by default.
+Below is a list of all applications that can be removed by Win11Debloat. Please visit [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#default-app-selection) to see which of these apps are selected as part of the default.
 
 | Name | Description | App ID |
 | --- | --- | --- |
