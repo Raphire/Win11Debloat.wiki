@@ -1,6 +1,6 @@
 ## Introduction
 
-Win11Debloat offers a powerful command-line interface which allows you to access all of it's features right from the terminal. Basic operations like applying the defaults can be achieved through an interactive CLI menu, but it's also possible to apply changes directly.
+Win11Debloat offers a powerful command-line interface which allows you to access all of it's features right from the terminal. Basic operations like applying the defaults can be achieved through an interactive CLI menu, but it's also possible to apply changes directly without requiring any further user input.
 
 #### CLI Menu
 
