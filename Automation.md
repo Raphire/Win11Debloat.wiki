@@ -22,7 +22,7 @@ Start-Process powershell.exe -PassThru -ArgumentList "-executionpolicy bypass -W
 ```
 ### Example 3: Automate with Task Scheduler
 
-This example will use Task Scheduler to execute Win11Debloat. Task Scheduler is a built-in Windows utility that allows users to automate the execution of scripts, programs, or tasks at specified times or events. In the case of this example we'll create a basic task that runs when you sign in.
+This example will use [Task Scheduler](https://learn.microsoft.com/en-us/windows/win32/taskschd/about-the-task-scheduler) to execute Win11Debloat. Task Scheduler is a built-in Windows utility that allows users to automate the execution of scripts, programs, or tasks at specified times or events. In the case of this example we'll create a basic task that runs when you sign in.
 
 First, open Task Scheduler and create a basic task
 
