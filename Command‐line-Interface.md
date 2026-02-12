@@ -9,7 +9,7 @@ The interactive CLI menu makes it easy to perform common actions such as:
 - Removing specific applications
 - Reapplying your last used settings
 
-<img alt="Win11Debloat CLI Menu" src="https://github.com/user-attachments/assets/21d663d0-965a-47ac-9848-3b2eefac0270" />
+<img alt="Command-line interface" src="https://github.com/user-attachments/assets/21d663d0-965a-47ac-9848-3b2eefac0270" />
 
 To launch the CLI menu, run the script with the `-CLI` parameter:
 
