@@ -7,7 +7,7 @@ All of the functionality offered by Win11Debloat is available right from the com
 
 ### Example 1: Automatically download and run Win11Debloat
 
-This example will automatically download and run the latest version of Win11Debloat. 4 parameters are passed to the script in this example: `-Silent` to ensure the script runs without requiring any user input, `-CreateRestorePoint` ensures a restore point is created before execution, `-RemoveApps` removes the [default selection](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#default-apps) of bloatware apps, and `-DisableTelemetry` disables telemetry.
+This example will automatically download and run the latest version of Win11Debloat. 4 parameters are passed to the script in this example: `-Silent` to ensure the script runs without requiring any user input, `-CreateRestorePoint` ensures a restore point is created before execution, `-RemoveApps` removes the [default selection](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#default-app-selection) of bloatware apps, and `-DisableTelemetry` disables telemetry.
 
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -Silent -CreateRestorePoint -RemoveApps -DisableTelemetry
