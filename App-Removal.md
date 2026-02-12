@@ -164,7 +164,7 @@ Example of removing gaming-related apps:
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveGamingApps
 ```
 
-Below is a table with all parameters related to app removal that are supported by the script. On [this page](https://github.com/Raphire/Win11Debloat/wiki/How-To-Use#parameters) you can find a complete list of all supported parameters.
+Below is a table with all parameters related to app removal that are supported by the script. On [this page](https://github.com/Raphire/Win11Debloat/wiki/Command%E2%80%90line-Interface#parameters) you can find a complete list of all supported parameters.
 
 |          Parameter           | Description                                                                                                                                                                                                                                                                                                                                  |
 | :--------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
