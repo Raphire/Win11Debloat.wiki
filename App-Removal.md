@@ -164,6 +164,11 @@ Example of removing gaming-related apps:
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveGamingApps
 ```
 
+By default, Win11Debloat will remove apps for all users. It is however possible to only remove apps for a specific user by providing the username (or `CurrentUser`) with the `-AppRemovalTarget` parameter. Example:
+```Powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveApps -AppRemovalTarget "Raphire"
+```
+
 Below is a table with all parameters related to app removal that are supported by the script. On [this page](https://github.com/Raphire/Win11Debloat/wiki/Command%E2%80%90line-Interface#parameters) you can find a complete list of all supported parameters.
 
 |          Parameter           | Description                                                                                                                                                                                                                                                                                                                                  |
