@@ -21,7 +21,14 @@ To run Win11Debloat as another user, simply execute the script with the `-User` 
 
 Example:
 ```Powershell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -User jack
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -User "Jack"
+```
+
+Do note that apps, by default, are still uninstalled for all users, regardless of user selection. You can change this behaviour by specifying a user with the `-AppRemovalTarget` parameter. Simply specify the name of the user with the command, or use `CurrentUser` to remove apps for the currently logged in user.
+
+Example:
+```Powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveApps -AppRemovalTarget "Raphire"
 ```
 
 ## Sysprep Mode
