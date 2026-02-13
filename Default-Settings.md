@@ -8,7 +8,7 @@ To quickly apply the default settings, you can launch the script with either the
 ## Default settings
 
 > [!TIP]
-> You can easily modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#changing-the-default-settings) for more info.
+> You can modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#changing-the-default-settings) for more info.
 
 - Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
 - Disable tips, tricks, suggestions & ads across Windows.
