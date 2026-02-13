@@ -1,4 +1,4 @@
-This information was automatically generated from `Assets/Features.json` on 2026-02-12.
+This information was automatically generated from `Assets/Features.json` on 2026-02-13.
 
 ## App Removal
 
@@ -329,6 +329,8 @@ Registry files:
 Parameters: 
 `-ClearStart` `-ClearStartAllUsers`
 
+Registry files:
+
 - **Remove for the current user**
 - **Remove for all users**
 
@@ -388,6 +390,8 @@ Registry files:
 
 Parameters: 
 `-HideSearchTb` `-ShowSearchIconTb` `-ShowSearchLabelTb` `-ShowSearchBoxTb`
+
+Registry files:
 
 - **Hide**: [Hide_Search_Taskbar.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Search_Taskbar.reg)
 - **Show search icon only**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg)
@@ -462,6 +466,8 @@ Registry files:
 Parameters: 
 `-MMTaskbarModeAll` `-MMTaskbarModeMainActive` `-MMTaskbarModeActive`
 
+Registry files:
+
 - **All taskbars**: [MMTaskbarMode_All.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_All.reg)
 - **Main taskbar and taskbar where window is open**: [MMTaskbarMode_Main_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Main_Active.reg)
 - **Taskbar where window is open**: [MMTaskbarMode_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Active.reg)
@@ -471,6 +477,8 @@ Parameters:
 Parameters: 
 `-CombineTaskbarAlways` `-CombineTaskbarWhenFull` `-CombineTaskbarNever`
 
+Registry files:
+
 - **Always**: [Combine_Taskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Always.reg)
 - **When taskbar is full**: [Combine_Taskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_When_Full.reg)
 - **Never**: [Combine_Taskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Never.reg)
@@ -479,6 +487,8 @@ Parameters:
 
 Parameters: 
 `-CombineMMTaskbarAlways` `-CombineMMTaskbarWhenFull` `-CombineMMTaskbarNever`
+
+Registry files:
 
 - **Always**: [Combine_MMTaskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Always.reg)
 - **When taskbar is full**: [Combine_MMTaskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_When_Full.reg)
@@ -490,6 +500,8 @@ Parameters:
 
 Parameters: 
 `-ExplorerToHome` `-ExplorerToThisPC` `-ExplorerToDownloads` `-ExplorerToOneDrive`
+
+Registry files:
 
 - **Home**: [Launch_File_Explorer_To_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_Home.reg)
 - **This PC**: [Launch_File_Explorer_To_This_PC.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_This_PC.reg)
@@ -689,6 +701,8 @@ Registry files:
 
 Parameters: 
 `-HideTabsInAltTab` `-Show3TabsInAltTab` `-Show5TabsInAltTab` `-Show20TabsInAltTab`
+
+Registry files:
 
 - **Don't show tabs**: [Hide_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Tabs_In_Alt_Tab.reg)
 - **Show 3 most recent tabs**: [Show_3_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_3_Tabs_In_Alt_Tab.reg)
