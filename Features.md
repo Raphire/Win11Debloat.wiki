@@ -21,7 +21,7 @@ Registry files:
 
 ### Disable tips, tricks & suggested content throughout Windows
 
-Disabling this will disable various tips, tricks, suggestions and ads throughout Windows.
+This will disable various tips, tricks, suggestions and ads throughout Windows.
 
 Parameter: 
 `-DisableSuggestions`
@@ -34,7 +34,7 @@ Registry files:
 
 ### Disable tips & tricks on the lock screen
 
-Disabling this will turn off the tips, tricks and fun facts that appear on the lock screen.
+This will turn off the tips, tricks and fun facts that appear on the lock screen.
 
 Parameter: 
 `-DisableLockscreenTips`
@@ -47,7 +47,7 @@ Registry files:
 
 ### Disable Windows Spotlight for desktop
 
-Disabling this will turn off the 'Windows Spotlight' feature for the desktop background, which shows different background images and occasionally tips and fun facts on the desktop.
+This will turn off the 'Windows Spotlight' feature for the desktop background, which shows different background images and occasionally tips and fun facts on the desktop.
 
 Parameter: 
 `-DisableDesktopSpotlight`
@@ -60,7 +60,7 @@ Registry files:
 
 ### Disable ads, suggestions and newsfeed in Edge
 
-Disabling this will turn off various distractions from Microsoft Edge such as ads, suggestions and the MSN news feed. This setting uses policies, which means some settings will be locked.
+This will turn off various distractions from Microsoft Edge such as ads, suggestions and the MSN news feed. This setting uses policies, which means some settings will be locked.
 
 Parameter: 
 `-DisableEdgeAds`
@@ -73,7 +73,7 @@ Registry files:
 
 ### Hide Microsoft 365 Copilot ads in Settings Home
 
-Disabling this will turn off the Microsoft 365 Copilot ads that appear in the Settings Home page.
+This will turn off the Microsoft 365 Copilot ads that appear in the Settings Home page.
 
 Parameter: 
 `-DisableSettings365Ads`
@@ -88,7 +88,7 @@ Registry files:
 
 ### Disable Microsoft Copilot
 
-Disabling this will turn off and uninstall Microsoft Copilot, the AI assistant integrated throughout Windows.
+This will turn off and uninstall Microsoft Copilot, the AI assistant integrated throughout Windows.
 
 Parameter: 
 `-DisableCopilot`
@@ -103,7 +103,7 @@ Registry files:
 
 ### Disable Windows Recall
 
-Disabling this will turn off Windows Recall, an AI-powered feature that provides quick access to recently used files, apps and activities.
+This will turn off Windows Recall, an AI-powered feature that provides quick access to recently used files, apps and activities.
 
 Parameter: 
 `-DisableRecall`
@@ -118,7 +118,7 @@ Registry files:
 
 ### Disable Click To Do, AI text & image analysis
 
-Disabling this will turn off Click To Do, which provides AI-powered text and image analysis features in Windows.
+This will turn off Click To Do, which provides AI-powered text and image analysis features in Windows.
 
 Parameter: 
 `-DisableClickToDo`
@@ -133,7 +133,7 @@ Registry files:
 
 ### Disable AI features in Microsoft Edge
 
-Disabling this will turn off AI features in Microsoft Edge, such as the AI-powered sidebar and Copilot features. This setting uses policies, which means some settings will be locked.
+This will turn off AI features in Microsoft Edge, such as the AI-powered sidebar and Copilot features. This setting uses policies, which means some settings will be locked.
 
 Parameter: 
 `-DisableEdgeAI`
@@ -148,7 +148,7 @@ Registry files:
 
 ### Disable AI features in Paint
 
-Disabling this will turn off AI features in Paint, such as the AI-powered image generation and editing tools.
+This will turn off AI features in Paint, such as the AI-powered image generation and editing tools.
 
 Parameter: 
 `-DisablePaintAI`
@@ -163,7 +163,7 @@ Registry files:
 
 ### Disable AI features in Notepad
 
-Disabling this will turn off AI features in Notepad, such as the AI-powered writing suggestions.
+This will turn off AI features in Notepad, such as the AI-powered writing suggestions.
 
 Parameter: 
 `-DisableNotepadAI`
@@ -223,7 +223,7 @@ Registry files:
 
 ### Disable Sticky Keys keyboard shortcut (5x shift)
 
-Disabling this will prevent the Sticky Keys dialog from appearing when you press the Shift key 5 times in a row.
+This will prevent the Sticky Keys dialog from appearing when you press the Shift key 5 times in a row.
 
 Parameter: 
 `-DisableStickyKeys`
@@ -283,7 +283,7 @@ Registry files:
 
 ### Prevent getting updates as soon as they're available
 
-Disabling this will prevent your PC from being among the first to receive new non-security updates. Your PC will still receive these updates eventually.
+This will prevent your PC from being among the first to receive new non-security updates. Your PC will still receive these updates eventually.
 
 Parameter: 
 `-DisableUpdateASAP`
@@ -296,7 +296,7 @@ Registry files:
 
 ### Prevent automatic restarts after updates while signed in
 
-Disabling this will prevent your PC from automatically restarting after updates while any user is signed in.
+This will prevent your PC from automatically restarting after updates while any user is signed in.
 
 Parameter: 
 `-PreventUpdateAutoReboot`
@@ -309,7 +309,7 @@ Registry files:
 
 ### Disable sharing downloaded updates with other PCs
 
-Disabling this will prevent your PC from sharing downloaded updates with other PCs on the local network or on the internet. This also prevents your PC from downloading updates from other PCs.
+This will prevent your PC from sharing downloaded updates with other PCs on the local network or on the internet. This also prevents your PC from downloading updates from other PCs.
 
 Parameter: 
 `-DisableDeliveryOptimization`
@@ -324,7 +324,7 @@ Registry files:
 
 ### Enable dark theme for system and apps
 
-Enabling this will set the default app mode and system theme to dark mode, which changes the appearance of Windows and supported apps.
+This will set the default app mode and system theme to dark mode, which changes the appearance of Windows and supported apps.
 
 Parameter: 
 `-EnableDarkMode`
@@ -337,7 +337,7 @@ Registry files:
 
 ### Disable transparency effects
 
-Disabling this will turn off transparency effects on Windows and interfaces. Which can help improve performance on older hardware.
+This will disable transparency effects on Windows and interfaces. Which can help improve performance on older hardware.
 
 Parameter: 
 `-DisableTransparency`
@@ -350,7 +350,7 @@ Registry files:
 
 ### Disable animations and visual effects
 
-Disabling this will turn off animations and some visual effects in Windows, which can make the interface feel snappier and more responsive, especially on older hardware.
+This will disable animations and some visual effects in Windows, which can make the interface feel snappier and more responsive, especially on older hardware.
 
 Parameter: 
 `-DisableAnimations`
@@ -377,7 +377,7 @@ Registry files:
 
 ### Hide recommended section in the start menu
 
-Disabling this will hide the recommended section in the start menu, which shows recently added apps, recently opened files and app recommendations.
+This will hide the recommended section in the start menu, which shows recently added apps, recently opened files and app recommendations.
 
 Parameter: 
 `-DisableStartRecommended`
@@ -392,7 +392,7 @@ Registry files:
 
 ### Disable Bing web search & Copilot integration
 
-Disabling this will turn off Bing web search results and Copilot integration in the Windows search experience.
+This will turn off Bing web search results and Copilot integration in the Windows search experience.
 
 Parameter: 
 `-DisableBing`
@@ -405,7 +405,7 @@ Registry files:
 
 ### Disable Phone Link integration in the start menu
 
-Disabling this will remove the Phone Link integration that appears in the start menu when you have a mobile device linked to your PC.
+This will remove the Phone Link integration that appears in the start menu when you have a mobile device linked to your PC.
 
 Parameter: 
 `-DisableStartPhoneLink`
@@ -451,7 +451,7 @@ Registry files:
 
 ### Hide 'Task view' button on the taskbar
 
-Disabling this will turn off the 'Task view' button on the taskbar, which allows you to see all your open windows and virtual desktops.
+This will disable the 'Task view' button on the taskbar, which allows you to see all your open windows and virtual desktops.
 
 Parameter: 
 `-HideTaskview`
@@ -466,7 +466,7 @@ Registry files:
 
 ### Disable widgets on the taskbar & lock screen
 
-Disabling this will turn off the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen.
+This will disable the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen.
 
 Parameter: 
 `-DisableWidgets`
@@ -479,7 +479,7 @@ Registry files:
 
 ### Hide Chat (meet now) icon on the taskbar
 
-Disabling this will turn off the Chat (meet now) icon on the taskbar.
+This will disable the Chat (meet now) icon on the taskbar.
 
 Parameter: 
 `-HideChat`
@@ -579,7 +579,7 @@ Registry files:
 
 ### Show file extensions for known file types
 
-Enabling this will show file extensions for known file types. By default, Windows hides file extensions for known file types which can lead to confusion and security risks.
+This will show file extensions for known file types. By default, Windows hides file extensions for known file types which can lead to confusion and security risks.
 
 Parameter: 
 `-ShowKnownFileExt`
@@ -755,7 +755,7 @@ Registry files:
 
 ### Disable window snapping
 
-Disabling this will turn off the ability to snap windows to the sides or corners of the screen.
+This will turn off the ability to snap windows to the sides or corners of the screen.
 
 Parameter: 
 `-DisableWindowSnapping`
@@ -768,7 +768,7 @@ Registry files:
 
 ### Disable showing app suggestions when snapping windows
 
-Disabling this will turn off app suggestions when you snap windows to the sides or corners of the screen.
+This will turn off app suggestions when you snap windows to the sides or corners of the screen.
 
 Parameter: 
 `-DisableSnapAssist`
@@ -783,7 +783,7 @@ Registry files:
 
 ### Hide snap layout flyout at top of screen and on maximize button
 
-Disabling this will turn off the snap layout flyout that appears when you hover over the maximize button or drag windows to the top of the screen.
+This will turn off the snap layout flyout that appears when you hover over the maximize button or drag windows to the top of the screen.
 
 Parameter: 
 `-DisableSnapLayouts`
@@ -814,7 +814,7 @@ Registry files:
 
 ### Disable Xbox game/screen recording
 
-Disabling this will turn off the Xbox game/screen recording features included with the Game Bar app.
+This will turn off the Xbox game/screen recording features included with the Game Bar app.
 
 Parameter: 
 `-DisableDVR`
@@ -827,7 +827,7 @@ Registry files:
 
 ### Disable Game Bar integration
 
-Disabling this will turn off the Game Bar integration features such as the Game Bar overlay that appears when pressing Win+G.
+This will turn off the Game Bar integration features such as the Game Bar overlay that appears when pressing Win+G.
 
 Parameter: 
 `-DisableGameBarIntegration`
@@ -855,7 +855,7 @@ Registry files:
 
 ### Disable bloat in Brave browser (AI, Crypto, etc.)
 
-Disabling this will turn off Brave's built-in AI features, Crypto wallet, News, Rewards, Talk and VPN.
+This will turn off Brave's built-in AI features, Crypto wallet, News, Rewards, Talk and VPN.
 
 Parameter: 
 `-DisableBraveBloat`
