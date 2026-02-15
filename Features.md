@@ -1,4 +1,4 @@
-This information was automatically generated from `Assets/Features.json` on 2026-02-13.
+This information was automatically generated from `Assets/Features.json` on 2026-02-15.
 
 ## App Removal
 
@@ -7,6 +7,8 @@ Win11Debloat can remove a wide variety of applications from your PC. You can fin
 ## Privacy & Suggested Content
 
 ### Disable telemetry, tracking & targeted ads
+
+This settings disables telemetry, diagnostic data collection, activity history, app-launch tracking and targeted ads. This limits the data that is sent to Microsoft about your device and usage.
 
 Parameter: 
 `-DisableTelemetry`
@@ -19,6 +21,8 @@ Registry files:
 
 ### Disable tips, tricks & suggested content throughout Windows
 
+Disabling this will disable various tips, tricks, suggestions and ads throughout Windows.
+
 Parameter: 
 `-DisableSuggestions`
 
@@ -29,6 +33,8 @@ Registry files:
 
 
 ### Disable tips & tricks on the lock screen
+
+Disabling this will turn off the tips, tricks and fun facts that appear on the lock screen.
 
 Parameter: 
 `-DisableLockscreenTips`
@@ -41,6 +47,8 @@ Registry files:
 
 ### Disable Windows Spotlight for desktop
 
+Disabling this will turn off the 'Windows Spotlight' feature for the desktop background, which shows different background images and occasionally tips and fun facts on the desktop.
+
 Parameter: 
 `-DisableDesktopSpotlight`
 
@@ -52,6 +60,8 @@ Registry files:
 
 ### Disable ads, suggestions and newsfeed in Edge
 
+Disabling this will turn off various distractions from Microsoft Edge such as ads, suggestions and the MSN news feed. This setting uses policies, which means some settings will be locked.
+
 Parameter: 
 `-DisableEdgeAds`
 
@@ -61,7 +71,9 @@ Registry files:
 - **Undo:** [Enable_Edge_Ads_And_Suggestions.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Edge_Ads_And_Suggestions.reg)
 
 
-### Hide Microsoft 365 ads in Settings Home
+### Hide Microsoft 365 Copilot ads in Settings Home
+
+Disabling this will turn off the Microsoft 365 Copilot ads that appear in the Settings Home page.
 
 Parameter: 
 `-DisableSettings365Ads`
@@ -72,20 +84,11 @@ Registry files:
 - **Undo:** [Enable_Settings_365_Ads.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Settings_365_Ads.reg)
 
 
-### Hide Settings 'Home' page
-
-Parameter: 
-`-DisableSettingsHome`
-
-Registry files:
-
-- **Apply:** [Disable_Settings_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Settings_Home.reg)
-- **Undo:** [Enable_Settings_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Settings_Home.reg)
-
-
 ## AI
 
 ### Disable Microsoft Copilot
+
+Disabling this will turn off and uninstall Microsoft Copilot, the AI assistant integrated throughout Windows.
 
 Parameter: 
 `-DisableCopilot`
@@ -100,6 +103,8 @@ Registry files:
 
 ### Disable Windows Recall
 
+Disabling this will turn off Windows Recall, an AI-powered feature that provides quick access to recently used files, apps and activities.
+
 Parameter: 
 `-DisableRecall`
 
@@ -112,6 +117,8 @@ Registry files:
 
 
 ### Disable Click To Do, AI text & image analysis
+
+Disabling this will turn off Click To Do, which provides AI-powered text and image analysis features in Windows.
 
 Parameter: 
 `-DisableClickToDo`
@@ -126,6 +133,8 @@ Registry files:
 
 ### Disable AI features in Microsoft Edge
 
+Disabling this will turn off AI features in Microsoft Edge, such as the AI-powered sidebar and Copilot features. This setting uses policies, which means some settings will be locked.
+
 Parameter: 
 `-DisableEdgeAI`
 
@@ -139,6 +148,8 @@ Registry files:
 
 ### Disable AI features in Paint
 
+Disabling this will turn off AI features in Paint, such as the AI-powered image generation and editing tools.
+
 Parameter: 
 `-DisablePaintAI`
 
@@ -151,6 +162,8 @@ Registry files:
 
 
 ### Disable AI features in Notepad
+
+Disabling this will turn off AI features in Notepad, such as the AI-powered writing suggestions.
 
 Parameter: 
 `-DisableNotepadAI`
@@ -167,6 +180,8 @@ Registry files:
 
 ### Disable 'Drag Tray' for sharing & moving files
 
+The Drag Tray is a new feature for sharing & moving files in Windows 11, it appears at the top of the screen when dragging files.
+
 Parameter: 
 `-DisableDragTray`
 
@@ -179,6 +194,8 @@ Registry files:
 
 
 ### Use classic Windows 10 context menu style
+
+This will restore the classic Windows 10 style context menu instead of the modern Windows 11 style menu.
 
 Parameter: 
 `-RevertContextMenu`
@@ -193,6 +210,8 @@ Registry files:
 
 ### Disable Enhance Pointer Precision (mouse acceleration)
 
+By default, Windows has a mouse acceleration enabled, which can make the mouse movement less predictable, especially for gaming. Disabling this will make the mouse movement more consistent.
+
 Parameter: 
 `-DisableMouseAcceleration`
 
@@ -203,6 +222,8 @@ Registry files:
 
 
 ### Disable Sticky Keys keyboard shortcut (5x shift)
+
+Disabling this will prevent the Sticky Keys dialog from appearing when you press the Shift key 5 times in a row.
 
 Parameter: 
 `-DisableStickyKeys`
@@ -217,6 +238,8 @@ Registry files:
 
 ### Disable fast start-up
 
+Fast Start-up helps your PC start faster after shutdown by saving a system image to disk. Disabling Fast Start-up can help with certain issues, but may result in slightly longer boot times.
+
 Parameter: 
 `-DisableFastStartup`
 
@@ -227,6 +250,8 @@ Registry files:
 
 
 ### Disable BitLocker automatic device encryption
+
+For devices that support it, Windows 11 automatically enables BitLocker device encryption. Disabling this will turn off automatic encryption of the device, but you can still manually enable BitLocker encryption if desired.
 
 Parameter: 
 `-DisableBitlockerAutoEncryption`
@@ -240,6 +265,8 @@ Registry files:
 
 
 ### Disable Modern Standby network connectivity
+
+By default, devices that support Modern Standby maintain network connectivity while in sleep mode to allow for features like receiving calls or messages while asleep. Disabling network connectivity during Modern Standby can help save battery life.
 
 Parameter: 
 `-DisableModernStandbyNetworking`
@@ -256,6 +283,8 @@ Registry files:
 
 ### Prevent getting updates as soon as they're available
 
+Disabling this will prevent your PC from being among the first to receive new non-security updates. Your PC will still receive these updates eventually.
+
 Parameter: 
 `-DisableUpdateASAP`
 
@@ -267,6 +296,8 @@ Registry files:
 
 ### Prevent automatic restarts after updates while signed in
 
+Disabling this will prevent your PC from automatically restarting after updates while any user is signed in.
+
 Parameter: 
 `-PreventUpdateAutoReboot`
 
@@ -277,6 +308,8 @@ Registry files:
 
 
 ### Disable sharing downloaded updates with other PCs
+
+Disabling this will prevent your PC from sharing downloaded updates with other PCs on the local network or on the internet. This also prevents your PC from downloading updates from other PCs.
 
 Parameter: 
 `-DisableDeliveryOptimization`
@@ -291,6 +324,8 @@ Registry files:
 
 ### Enable dark theme for system and apps
 
+Enabling this will set the default app mode and system theme to dark mode, which changes the appearance of Windows and supported apps.
+
 Parameter: 
 `-EnableDarkMode`
 
@@ -302,6 +337,8 @@ Registry files:
 
 ### Disable transparency effects
 
+Disabling this will turn off transparency effects on Windows and interfaces. Which can help improve performance on older hardware.
+
 Parameter: 
 `-DisableTransparency`
 
@@ -312,6 +349,8 @@ Registry files:
 
 
 ### Disable animations and visual effects
+
+Disabling this will turn off animations and some visual effects in Windows, which can make the interface feel snappier and more responsive, especially on older hardware.
 
 Parameter: 
 `-DisableAnimations`
@@ -326,6 +365,8 @@ Registry files:
 
 ### Remove pinned apps from the start menu
 
+This setting allows you to quickly remove all pinned apps from the start menu.
+
 Parameters: 
 `-ClearStart` `-ClearStartAllUsers`
 
@@ -335,6 +376,8 @@ Registry files:
 - **Remove for all users**
 
 ### Hide recommended section in the start menu
+
+Disabling this will hide the recommended section in the start menu, which shows recently added apps, recently opened files and app recommendations.
 
 Parameter: 
 `-DisableStartRecommended`
@@ -349,6 +392,8 @@ Registry files:
 
 ### Disable Bing web search & Copilot integration
 
+Disabling this will turn off Bing web search results and Copilot integration in the Windows search experience.
+
 Parameter: 
 `-DisableBing`
 
@@ -359,6 +404,8 @@ Registry files:
 
 
 ### Disable Phone Link integration in the start menu
+
+Disabling this will remove the Phone Link integration that appears in the start menu when you have a mobile device linked to your PC.
 
 Parameter: 
 `-DisableStartPhoneLink`
@@ -375,6 +422,8 @@ Registry files:
 
 ### Left taskbar alignment
 
+By default, Windows 11 has the taskbar buttons centered. Enabling this will align the taskbar buttons to the left, similar to previous versions of Windows.
+
 Parameter: 
 `-TaskbarAlignLeft`
 
@@ -388,6 +437,8 @@ Registry files:
 
 ### Taskbar search style
 
+This setting allows you to customize the appearance of the search box on the taskbar.
+
 Parameters: 
 `-HideSearchTb` `-ShowSearchIconTb` `-ShowSearchLabelTb` `-ShowSearchBoxTb`
 
@@ -399,6 +450,8 @@ Registry files:
 - **Show search box**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg)
 
 ### Hide 'Task view' button on the taskbar
+
+Disabling this will turn off the 'Task view' button on the taskbar, which allows you to see all your open windows and virtual desktops.
 
 Parameter: 
 `-HideTaskview`
@@ -413,6 +466,8 @@ Registry files:
 
 ### Disable widgets on the taskbar & lock screen
 
+Disabling this will turn off the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen.
+
 Parameter: 
 `-DisableWidgets`
 
@@ -423,6 +478,8 @@ Registry files:
 
 
 ### Hide Chat (meet now) icon on the taskbar
+
+Disabling this will turn off the Chat (meet now) icon on the taskbar.
 
 Parameter: 
 `-HideChat`
@@ -437,6 +494,8 @@ Registry files:
 
 ### Show 'End Task' option in taskbar context menu
 
+When enabled, adds an 'End Task' option to the right-click context menu for apps in the taskbar, allowing you to quickly force close apps without opening Task Manager.
+
 Parameter: 
 `-EnableEndTask`
 
@@ -449,6 +508,8 @@ Registry files:
 
 
 ### Enable 'Last Active Click' behavior for taskbar apps
+
+When enabled, clicking on an app in the taskbar will switch to the last active window of that app, instead of showing the thumbnail preview.
 
 Parameter: 
 `-EnableLastActiveClick`
@@ -463,6 +524,8 @@ Registry files:
 
 ### Show taskbar apps on
 
+This setting allows you to choose where taskbar app buttons are shown when using multiple monitors.
+
 Parameters: 
 `-MMTaskbarModeAll` `-MMTaskbarModeMainActive` `-MMTaskbarModeActive`
 
@@ -474,6 +537,8 @@ Registry files:
 
 ### Combine taskbar buttons on the main display
 
+This setting allows you to choose how taskbar buttons are combined on the main display.
+
 Parameters: 
 `-CombineTaskbarAlways` `-CombineTaskbarWhenFull` `-CombineTaskbarNever`
 
@@ -484,6 +549,8 @@ Registry files:
 - **Never**: [Combine_Taskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Never.reg)
 
 ### Combine taskbar buttons on secondary displays
+
+This setting allows you to choose how taskbar buttons are combined on secondary displays.
 
 Parameters: 
 `-CombineMMTaskbarAlways` `-CombineMMTaskbarWhenFull` `-CombineMMTaskbarNever`
@@ -498,6 +565,8 @@ Registry files:
 
 ### Open File Explorer to
 
+This setting allows you to choose the default location that File Explorer opens to.
+
 Parameters: 
 `-ExplorerToHome` `-ExplorerToThisPC` `-ExplorerToDownloads` `-ExplorerToOneDrive`
 
@@ -510,6 +579,8 @@ Registry files:
 
 ### Show file extensions for known file types
 
+Enabling this will show file extensions for known file types. By default, Windows hides file extensions for known file types which can lead to confusion and security risks.
+
 Parameter: 
 `-ShowKnownFileExt`
 
@@ -521,6 +592,8 @@ Registry files:
 
 ### Show hidden files, folders and drives
 
+By default, Windows hides certain files, folders and drives to prevent accidental modification or deletion. Enabling this will show hidden files, folders and drives in File Explorer.
+
 Parameter: 
 `-ShowHiddenFolders`
 
@@ -531,6 +604,8 @@ Registry files:
 
 
 ### Hide 'Home' from navigation pane
+
+Hides the 'Home' section from the File Explorer navigation pane.
 
 Parameter: 
 `-HideHome`
@@ -545,6 +620,8 @@ Registry files:
 
 ### Hide 'Gallery' from navigation pane
 
+Hides the 'Gallery' section from the File Explorer navigation pane.
+
 Parameter: 
 `-HideGallery`
 
@@ -558,6 +635,8 @@ Registry files:
 
 ### Hide duplicate removable drive entries
 
+When you connect a removable drive, Windows shows the drive both under 'This PC' and in the navigation pane with its own entry. Hiding duplicate removable drive entries will only show the drive under 'This PC' and remove it from the navigation pane.
+
 Parameter: 
 `-HideDupliDrive`
 
@@ -568,6 +647,8 @@ Registry files:
 
 
 ### Add common folders back to 'This PC' page
+
+This setting will add common folders like Desktop, Documents, Downloads, Music, Pictures and Videos back to the 'This PC' page in File Explorer.
 
 Parameter: 
 `-AddFoldersToThisPC`
@@ -582,6 +663,8 @@ Registry files:
 
 ### Hide 'Include in library' option in the context menu
 
+Hides the 'Include in library' option from the File Explorer context menu.
+
 Parameter: 
 `-HideIncludeInLibrary`
 
@@ -594,6 +677,8 @@ Registry files:
 
 
 ### Hide 'Give access to' option in the context menu
+
+Hides the 'Give access to' option from the File Explorer context menu.
 
 Parameter: 
 `-HideGiveAccessTo`
@@ -608,6 +693,8 @@ Registry files:
 
 ### Hide 'Share' option in the context menu
 
+Hides the 'Share' option from the File Explorer context menu.
+
 Parameter: 
 `-HideShare`
 
@@ -620,6 +707,8 @@ Registry files:
 
 
 ### Hide 'OneDrive' folder from navigation pane
+
+Hides the 'OneDrive' folder from the File Explorer navigation pane.
 
 Parameter: 
 `-HideOnedrive`
@@ -634,6 +723,8 @@ Registry files:
 
 ### Hide '3D objects' folder under 'This PC'
 
+Hides the '3D objects' folder from the File Explorer navigation pane.
+
 Parameter: 
 `-Hide3dObjects`
 
@@ -646,6 +737,8 @@ Registry files:
 
 
 ### Hide 'Music' folder under 'This PC'
+
+Hides the 'Music' folder from the File Explorer navigation pane.
 
 Parameter: 
 `-HideMusic`
@@ -662,6 +755,8 @@ Registry files:
 
 ### Disable window snapping
 
+Disabling this will turn off the ability to snap windows to the sides or corners of the screen.
+
 Parameter: 
 `-DisableWindowSnapping`
 
@@ -672,6 +767,8 @@ Registry files:
 
 
 ### Disable showing app suggestions when snapping windows
+
+Disabling this will turn off app suggestions when you snap windows to the sides or corners of the screen.
 
 Parameter: 
 `-DisableSnapAssist`
@@ -686,6 +783,8 @@ Registry files:
 
 ### Hide snap layout flyout at top of screen and on maximize button
 
+Disabling this will turn off the snap layout flyout that appears when you hover over the maximize button or drag windows to the top of the screen.
+
 Parameter: 
 `-DisableSnapLayouts`
 
@@ -698,6 +797,8 @@ Registry files:
 
 
 ### Show tabs from apps when snapping or pressing Alt+Tab
+
+This setting allows you to choose whether to show tabs from apps (such as Edge browser tabs) when snapping windows or pressing Alt+Tab.
 
 Parameters: 
 `-HideTabsInAltTab` `-Show3TabsInAltTab` `-Show5TabsInAltTab` `-Show20TabsInAltTab`
@@ -713,6 +814,8 @@ Registry files:
 
 ### Disable Xbox game/screen recording
 
+Disabling this will turn off the Xbox game/screen recording features included with the Game Bar app.
+
 Parameter: 
 `-DisableDVR`
 
@@ -723,6 +826,8 @@ Registry files:
 
 
 ### Disable Game Bar integration
+
+Disabling this will turn off the Game Bar integration features such as the Game Bar overlay that appears when pressing Win+G.
 
 Parameter: 
 `-DisableGameBarIntegration`
@@ -735,7 +840,22 @@ Registry files:
 
 ## Other
 
+### Hide Settings 'Home' page
+
+Removes the 'Home' page from the Settings app.
+
+Parameter: 
+`-DisableSettingsHome`
+
+Registry files:
+
+- **Apply:** [Disable_Settings_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Settings_Home.reg)
+- **Undo:** [Enable_Settings_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Settings_Home.reg)
+
+
 ### Disable bloat in Brave browser (AI, Crypto, etc.)
+
+Disabling this will turn off Brave's built-in AI features, Crypto wallet, News, Rewards, Talk and VPN.
 
 Parameter: 
 `-DisableBraveBloat`
