@@ -1,4 +1,4 @@
-This information was automatically generated from `Assets/Features.json` on 2026-02-15.
+This information was automatically generated from `Assets/Features.json` on 2026-02-17.
 
 ## App Removal
 
@@ -8,7 +8,7 @@ Win11Debloat can remove a wide variety of applications from your PC. You can fin
 
 ### Disable telemetry, tracking & targeted ads
 
-This settings disables telemetry, diagnostic data collection, activity history, app-launch tracking and targeted ads. This limits the data that is sent to Microsoft about your device and usage.
+This setting disables telemetry, diagnostic data collection, activity history, app-launch tracking, targeted ads and more. It limits the data that is sent to Microsoft about your device and usage.
 
 Parameter: 
 `-DisableTelemetry`
@@ -21,7 +21,7 @@ Registry files:
 
 ### Disable tips, tricks & suggested content throughout Windows
 
-This will disable various tips, tricks, suggestions and ads throughout Windows.
+This setting removes many annoying distractions from Windows.
 
 Parameter: 
 `-DisableSuggestions`
@@ -88,7 +88,7 @@ Registry files:
 
 ### Disable Microsoft Copilot
 
-This will turn off and uninstall Microsoft Copilot, the AI assistant integrated throughout Windows.
+This will disable and uninstall Microsoft Copilot, Windows' built-in AI assistant.
 
 Parameter: 
 `-DisableCopilot`
@@ -103,7 +103,7 @@ Registry files:
 
 ### Disable Windows Recall
 
-This will turn off Windows Recall, an AI-powered feature that provides quick access to recently used files, apps and activities.
+This will disable Windows Recall, an AI-powered feature that provides quick access to recently used files, apps and activities.
 
 Parameter: 
 `-DisableRecall`
@@ -118,7 +118,7 @@ Registry files:
 
 ### Disable Click To Do, AI text & image analysis
 
-This will turn off Click To Do, which provides AI-powered text and image analysis features in Windows.
+This will disable Click To Do, which provides AI-powered text and image analysis features in Windows.
 
 Parameter: 
 `-DisableClickToDo`
@@ -210,7 +210,7 @@ Registry files:
 
 ### Disable Enhance Pointer Precision (mouse acceleration)
 
-By default, Windows has a mouse acceleration enabled, which can make the mouse movement less predictable, especially for gaming. Disabling this will make the mouse movement more consistent.
+This will disable mouse acceleration which is enabled by default in Windows. This makes mouse movement more consistent and predictable.
 
 Parameter: 
 `-DisableMouseAcceleration`
@@ -266,7 +266,7 @@ Registry files:
 
 ### Disable Modern Standby network connectivity
 
-By default, devices that support Modern Standby maintain network connectivity while in sleep mode to allow for features like receiving calls or messages while asleep. Disabling network connectivity during Modern Standby can help save battery life.
+By default, devices that support Modern Standby maintain network connectivity while in sleep mode. Disabling network connectivity during Modern Standby can help save battery life.
 
 Parameter: 
 `-DisableModernStandbyNetworking`
@@ -324,7 +324,7 @@ Registry files:
 
 ### Enable dark theme for system and apps
 
-This will set the default app mode and system theme to dark mode, which changes the appearance of Windows and supported apps.
+This will set the app and system theme to dark mode.
 
 Parameter: 
 `-EnableDarkMode`
@@ -350,7 +350,7 @@ Registry files:
 
 ### Disable animations and visual effects
 
-This will disable animations and some visual effects in Windows, which can make the interface feel snappier and more responsive, especially on older hardware.
+This will disable animations and some visual effects in Windows, which can make the interface feel snappier, especially on older hardware.
 
 Parameter: 
 `-DisableAnimations`
@@ -405,7 +405,7 @@ Registry files:
 
 ### Disable Phone Link integration in the start menu
 
-This will remove the Phone Link integration that appears in the start menu when you have a mobile device linked to your PC.
+This will remove the Phone Link integration in the start menu when you have a mobile device linked to your PC.
 
 Parameter: 
 `-DisableStartPhoneLink`
@@ -422,7 +422,7 @@ Registry files:
 
 ### Left taskbar alignment
 
-By default, Windows 11 has the taskbar buttons centered. Enabling this will align the taskbar buttons to the left, similar to previous versions of Windows.
+By default, Windows 11 has the taskbar buttons centered. Enabling this setting will move the taskbar buttons to the left, similar to previous versions of Windows.
 
 Parameter: 
 `-TaskbarAlignLeft`
@@ -494,7 +494,7 @@ Registry files:
 
 ### Show 'End Task' option in taskbar context menu
 
-When enabled, adds an 'End Task' option to the right-click context menu for apps in the taskbar, allowing you to quickly force close apps without opening Task Manager.
+When enabled, adds an 'End Task' option to the right-click context menu for apps in the taskbar, allowing you to quickly force close apps.
 
 Parameter: 
 `-EnableEndTask`
@@ -509,7 +509,7 @@ Registry files:
 
 ### Enable 'Last Active Click' behavior for taskbar apps
 
-When enabled, clicking on an app in the taskbar will switch to the last active window of that app, instead of showing the thumbnail preview.
+When enabled, clicking on an app in the taskbar will switch to the last active window of that app, instead of only showing the thumbnail preview.
 
 Parameter: 
 `-EnableLastActiveClick`
@@ -592,7 +592,7 @@ Registry files:
 
 ### Show hidden files, folders and drives
 
-By default, Windows hides certain files, folders and drives to prevent accidental modification or deletion. Enabling this will show hidden files, folders and drives in File Explorer.
+By default, Windows hides certain files, folders and drives to prevent accidental modification or deletion. Turn this on to show all files in File Explorer.
 
 Parameter: 
 `-ShowHiddenFolders`
@@ -635,7 +635,7 @@ Registry files:
 
 ### Hide duplicate removable drive entries
 
-When you connect a removable drive, Windows shows the drive both under 'This PC' and in the navigation pane with its own entry. Hiding duplicate removable drive entries will only show the drive under 'This PC' and remove it from the navigation pane.
+By default, Windows shows removable drives both under 'This PC' and in the navigation pane with its own entry. Enable this setting to only show removable drives under 'This PC'.
 
 Parameter: 
 `-HideDupliDrive`
@@ -814,7 +814,7 @@ Registry files:
 
 ### Disable Xbox game/screen recording
 
-This will turn off the Xbox game/screen recording features included with the Game Bar app.
+This will disable the Xbox game/screen recording features included with the Game Bar app.
 
 Parameter: 
 `-DisableDVR`
@@ -827,7 +827,7 @@ Registry files:
 
 ### Disable Game Bar integration
 
-This will turn off the Game Bar integration features such as the Game Bar overlay that appears when pressing Win+G.
+This will disable the Game Bar integration with games and controllers. This stops annoying ms-gamebar popups when launching games or connecting a controller.
 
 Parameter: 
 `-DisableGameBarIntegration`
@@ -855,7 +855,7 @@ Registry files:
 
 ### Disable bloat in Brave browser (AI, Crypto, etc.)
 
-This will turn off Brave's built-in AI features, Crypto wallet, News, Rewards, Talk and VPN.
+This will disable Brave's built-in AI features, Crypto wallet, News, Rewards, Talk and VPN.
 
 Parameter: 
 `-DisableBraveBloat`
