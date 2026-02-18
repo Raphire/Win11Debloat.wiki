@@ -892,3 +892,27 @@ Registry files:
 - **Undo:** [Enable_Brave_Bloat.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Brave_Bloat.reg)
 
 
+## Optional Windows Features
+
+### Enable Windows Sandbox
+
+Windows Sandbox is a lightweight desktop environment for safely running applications in isolation. Software installed inside the Windows Sandbox environment remains 'sandboxed' and runs separately from the host machine. Only supported on Windows 11 Pro, Workstation, and Enterprise editions.
+
+Parameter: 
+`-EnableWindowsSandbox`
+
+
+*Requires Windows build >= 22483*
+
+
+### Enable Windows Subsystem for Linux
+
+Windows Subsystem for Linux allows you to run a Linux environment directly on Windows without the need for a virtual machine.
+
+Parameter: 
+`-EnableWindowsSubsystemForLinux`
+
+
+*Requires Windows build >= 22000*
+
+
