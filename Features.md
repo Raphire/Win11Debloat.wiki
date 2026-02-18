@@ -1,4 +1,4 @@
-This information was automatically generated from `Assets/Features.json` on 2026-02-17.
+This information was automatically generated from `Assets/Features.json` on 2026-02-18.
 
 ## App Removal
 
@@ -32,6 +32,32 @@ Registry files:
 - **Undo:** [Enable_Windows_Suggestions.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Windows_Suggestions.reg)
 
 
+### Disable Windows location services & app location access
+
+This will turn off Windows Location Services and deny apps access to your location. This feature uses policies, some settings will be locked.
+
+Parameter: 
+`-DisableLocationServices`
+
+Registry files:
+
+- **Apply:** [Disable_Location_Services.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Location_Services.reg)
+- **Undo:** [Enable_Location_Services.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Location_Services.reg)
+
+
+### Disable local Windows Search history
+
+This setting disables local search history in Windows Search. This does not affect web search history or the search history saved in Microsoft Edge.
+
+Parameter: 
+`-DisableSearchHistory`
+
+Registry files:
+
+- **Apply:** [Disable_Search_History.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Search_History.reg)
+- **Undo:** [Enable_Search_History.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Search_History.reg)
+
+
 ### Disable tips & tricks on the lock screen
 
 This will turn off the tips, tricks and fun facts that appear on the lock screen.
@@ -60,7 +86,7 @@ Registry files:
 
 ### Disable ads, suggestions and newsfeed in Edge
 
-This will turn off various distractions from Microsoft Edge such as ads, suggestions and the MSN news feed. This setting uses policies, which means some settings will be locked.
+This will turn off various distractions from Microsoft Edge such as ads, suggestions and the MSN news feed. This feature uses policies, some settings will be locked.
 
 Parameter: 
 `-DisableEdgeAds`
@@ -133,7 +159,7 @@ Registry files:
 
 ### Disable AI features in Microsoft Edge
 
-This will turn off AI features in Microsoft Edge, such as the AI-powered sidebar and Copilot features. This setting uses policies, which means some settings will be locked.
+This will turn off AI features in Microsoft Edge, such as the AI-powered sidebar and Copilot features. This feature uses policies, some settings will be locked.
 
 Parameter: 
 `-DisableEdgeAI`
@@ -466,7 +492,7 @@ Registry files:
 
 ### Disable widgets on the taskbar & lock screen
 
-This will disable the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen.
+This will disable the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen. This feature uses policies, some settings will be locked.
 
 Parameter: 
 `-DisableWidgets`
