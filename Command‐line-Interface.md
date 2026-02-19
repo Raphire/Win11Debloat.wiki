@@ -62,7 +62,7 @@ Please refer to [this](https://github.com/Raphire/Win11Debloat/wiki/App-Removal)
 
 ### Feature parameters
 
-Please refer to the [this](https://github.com/Raphire/Win11Debloat/wiki/Features) page for more information on individual features.
+Please refer to the [this](https://github.com/Raphire/Win11Debloat/wiki/Features) page for more detailed information on individual features.
 
 |                 Parameter                  | Description                                                                                                                                                                                                                                                                                                                                  |
 | :----------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
