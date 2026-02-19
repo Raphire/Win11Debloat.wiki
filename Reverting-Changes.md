@@ -58,7 +58,7 @@ Please note that you may need to sign out of your user account or restart your P
 
 Win11Debloat may have disabled/locked certain settings in Microsoft Edge, this depends on the settings you used when executing the script. 
 
-You can unlock these settings by using the registry files: `Allow_Edge_Telemetry.reg`, `Enable_Edge_Ads_And_Suggestions.reg` and `Enable_Edge_AI_Features.reg` respectively. You can find these files by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download the registry files individually [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Allow_Edge_Telemetry.reg), [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Edge_Ads_And_Suggestions.reg) and [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Edge_AI_Features.reg).
+You can unlock these settings by using the registry files: `Enable_Edge_Ads_And_Suggestions.reg` and `Enable_Edge_AI_Features.reg`. You can find these files by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download the registry files individually [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Edge_Ads_And_Suggestions.reg) and [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Edge_AI_Features.reg).
 
 You will need to fully restart Microsoft Edge to apply the changes.
 
