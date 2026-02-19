@@ -45,7 +45,7 @@ Both the quick and advanced launch methods support command-line parameters. A fu
 
 ### App Removal Parameters
 
-Please refer to the [App Removal](https://github.com/Raphire/Win11Debloat/wiki/App-Removal) page for more information.
+Please refer to [this](https://github.com/Raphire/Win11Debloat/wiki/App-Removal) page for more information on app removal.
 
 |                 Parameter                  | Description                                                                                                                                                                                                                                                                                                                                  |
 | :----------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
