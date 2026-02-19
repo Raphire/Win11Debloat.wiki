@@ -45,6 +45,8 @@ Both the quick and advanced launch methods support command-line parameters. A fu
 
 ### App Removal Parameters
 
+Please refer to the [App Removal](https://github.com/Raphire/Win11Debloat/wiki/App-Removal) page for more information.
+
 |                 Parameter                  | Description                                                                                                                                                                                                                                                                                                                                  |
 | :----------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |       -AppRemovalTarget `<USERNAME>`       | This allows you specify for which user(s) apps are removed. It's also possible to enter `AllUsers` or `CurrentUser` to remove apps for all users or the current user respectively. If this parameter is omitted, apps will be removed for all users. If you specify a specific user, the user must have logged on at least once.                                   |
@@ -60,7 +62,7 @@ Both the quick and advanced launch methods support command-line parameters. A fu
 
 ### Feature parameters
 
-For more information about individual features, please check out the [Features](https://github.com/Raphire/Win11Debloat/wiki/Features) page.
+Please refer to the [Features](https://github.com/Raphire/Win11Debloat/wiki/Features) page for more information on individual features.
 
 |                 Parameter                  | Description                                                                                                                                                                                                                                                                                                                                  |
 | :----------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
