@@ -60,6 +60,8 @@ Both the quick and advanced launch methods support command-line parameters. A fu
 
 ### Feature parameters
 
+For more information about individual features, please check out the [Features](https://github.com/Raphire/Win11Debloat/wiki/Features) page.
+
 |                 Parameter                  | Description                                                                                                                                                                                                                                                                                                                                  |
 | :----------------------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |                -RunDefaults                | Run the script with the [default settings](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings), including removing the default selection of apps.                                                                                                                                                                                 |
