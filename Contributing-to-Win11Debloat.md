@@ -106,7 +106,7 @@ Win11Debloat/
 ### Adding Support for a New App
 
 > [!NOTE]
-> The script automatically generates the app options for the GUI from the Apps.json file.
+> The script automatically generates the app options for the GUI from the app information in the Apps.json file.
 
 To add a new app that can be removed via Win11Debloat:
 
