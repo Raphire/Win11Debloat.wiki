@@ -1,4 +1,4 @@
-This information was automatically generated from `Assets/Features.json` on 2026-02-18.
+This information was automatically generated from `Assets/Features.json` on 2026-03-07.
 
 ## App Removal
 
@@ -21,7 +21,7 @@ Registry files:
 
 ### Disable tips, tricks & suggested content throughout Windows
 
-This setting removes many annoying distractions from Windows.
+This setting removes many annoying distractions from Windows. This includes things like notifications, reminders and sync provider ads. It also prevents automated installation of suggested apps.
 
 Parameter: 
 `-DisableSuggestions`
@@ -34,7 +34,7 @@ Registry files:
 
 ### Disable Windows location services & app location access
 
-This will turn off Windows Location Services and deny apps access to your location. This feature uses policies, some settings will be locked.
+This will turn off Windows Location Services and deny apps access to your location. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableLocationServices`
@@ -86,7 +86,7 @@ Registry files:
 
 ### Disable ads, suggestions and newsfeed in Edge
 
-This will turn off various distractions from Microsoft Edge such as ads, suggestions and the MSN news feed. This feature uses policies, some settings will be locked.
+This will turn off various distractions from Microsoft Edge such as ads, suggestions and the MSN news feed. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableEdgeAds`
@@ -129,7 +129,7 @@ Registry files:
 
 ### Disable Windows Recall
 
-This will disable Windows Recall, an AI-powered feature that provides quick access to recently used files, apps and activities.
+This will disable Windows Recall, an AI-powered feature that provides quick access to recently used files, apps and activities. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableRecall`
@@ -144,7 +144,7 @@ Registry files:
 
 ### Disable Click To Do, AI text & image analysis
 
-This will disable Click To Do, which provides AI-powered text and image analysis features in Windows.
+This will disable Click To Do, which provides AI-powered text and image analysis features in Windows. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableClickToDo`
@@ -159,7 +159,7 @@ Registry files:
 
 ### Disable AI features in Microsoft Edge
 
-This will turn off AI features in Microsoft Edge, such as the AI-powered sidebar and Copilot features. This feature uses policies, some settings will be locked.
+This will turn off AI features in Microsoft Edge, such as the AI-powered sidebar and Copilot features. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableEdgeAI`
@@ -174,7 +174,7 @@ Registry files:
 
 ### Disable AI features in Paint
 
-This will turn off AI features in Paint, such as the AI-powered image generation and editing tools.
+This will turn off AI features in Paint, such as the AI-powered image generation and editing tools. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisablePaintAI`
@@ -189,7 +189,7 @@ Registry files:
 
 ### Disable AI features in Notepad
 
-This will turn off AI features in Notepad, such as the AI-powered writing suggestions.
+This will turn off AI features in Notepad, such as the AI-powered writing suggestions. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableNotepadAI`
@@ -221,7 +221,7 @@ Registry files:
 
 ### Use classic Windows 10 context menu style
 
-This will restore the classic Windows 10 style context menu instead of the modern Windows 11 style menu.
+This will restore the classic Windows 10 style context menu, which is normally hidden behind the 'Show more options' entry in the new Windows 11 context menu.
 
 Parameter: 
 `-RevertContextMenu`
@@ -403,7 +403,7 @@ Registry files:
 
 ### Hide recommended section in the start menu
 
-This will hide the recommended section in the start menu, which shows recently added apps, recently opened files and app recommendations.
+This will hide the recommended section in the start menu, which shows recently added apps, recently opened files and app recommendations. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableStartRecommended`
@@ -416,9 +416,9 @@ Registry files:
 *Requires Windows build >= 22621*
 
 
-### Disable Bing web search & Copilot integration
+### Disable Bing web search & Copilot integration in search
 
-This will turn off Bing web search results and Copilot integration in the Windows search experience.
+This will turn off Bing web search results and Copilot integration in the Windows search experience. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableBing`
@@ -471,8 +471,8 @@ Parameters:
 Registry files:
 
 - **Hide**: [Hide_Search_Taskbar.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Search_Taskbar.reg)
-- **Show search icon only**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg)
-- **Show search icon and label**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg)
+- **Show search icon only**: [Show_Search_Icon.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon.reg)
+- **Show search icon and label**: [Show_Search_Icon_And_Label.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon_And_Label.reg)
 - **Show search box**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg)
 
 ### Hide 'Task view' button on the taskbar
@@ -492,7 +492,7 @@ Registry files:
 
 ### Disable widgets on the taskbar & lock screen
 
-This will disable the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen. This feature uses policies, some settings will be locked.
+This will disable the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableWidgets`
@@ -840,7 +840,7 @@ Registry files:
 
 ### Disable Xbox game/screen recording
 
-This will disable the Xbox game/screen recording features included with the Game Bar app.
+This will disable the Xbox game/screen recording features included with the Game Bar app. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableDVR`
@@ -881,7 +881,7 @@ Registry files:
 
 ### Disable bloat in Brave browser (AI, Crypto, etc.)
 
-This will disable Brave's built-in AI features, Crypto wallet, News, Rewards, Talk and VPN.
+This will disable Brave's built-in AI features, Crypto wallet, News, Rewards, Talk and VPN. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableBraveBloat`
