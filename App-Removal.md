@@ -33,9 +33,13 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Clipchamp | Video editor from Microsoft | Clipchamp.Clipchamp |
 | Cooking Fever | Restaurant simulation game | COOKINGFEVER |
 | Copilot | AI assistant integrated into Windows | Microsoft.Copilot |
+| Copilot+ AI Hub | Copilot+ AI Hub app (Windows 11 24H2+) | Microsoft.Windows.AIHub |
 | Cortana | Microsoft Cortana voice assistant (Discontinued) | Microsoft.549981C3F5F10 |
 | Cross Device Experience | Phone integration within File Explorer, Camera and more (Part of Phone Link features) | MicrosoftWindows.CrossDevice |
 | CyberLink Media Suite | Multimedia software suite (often preinstalled by OEMs) | CyberLinkMediaSuiteEssentials |
+| Dell Digital Delivery Services | Dell OEM software for delivering pre-purchased software | DellInc.DellDigitalDelivery |
+| Dell Mobile Connect | Dell OEM app for linking Android/iOS phone to PC (superseded by Phone Link) | DellInc.DellMobileConnect |
+| Dell SupportAssist | Dell OEM support, diagnostic, and update tool | DellInc.DellSupportAssistforPCs |
 | Dev Home | Developer dashboard and tool configuration utility (Discontinued) | Microsoft.Windows.DevHome |
 | Disney | General Disney content app (may vary by region/OEM, often Disney+) | Disney |
 | Disney Magic Kingdoms | Disney theme park building game | DisneyMagicKingdoms |
@@ -73,6 +77,8 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Hulu | Hulu streaming service app | HULULLC.HULUPLUS |
 | iHeartRadio | Internet radio streaming app | iHeartRadio |
 | Instagram | Instagram social media app | Instagram |
+| Lenovo Vantage | Lenovo OEM hub app for device settings, updates, and support | E046963F.LenovoCompanion |
+| Lenovo Vantage Service | Background service component for Lenovo Vantage | LenovoCompanyLimited.LenovoVantageService |
 | LinkedIn | LinkedIn professional networking app | LinkedInforWindows |
 | Live Wallpaper | Live wallpaper app | Sidia.LiveWallpaper |
 | Mail & Calendar | Mail & Calendar app suite (Discontinued) | Microsoft.windowscommunicationsapps |
@@ -80,15 +86,16 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Media Player | Modern Media Player (Replaced Groove Music, plays local audio/video) | Microsoft.ZuneMusic |
 | Messaging | Messaging app, often integrates with Skype (Largely deprecated) | Microsoft.Messaging |
 | Microsoft 365 Companions | Microsoft 365 (Business) Calendar, Files and People mini-apps, these apps may be reinstalled if enabled by your Microsoft 365 admin | Microsoft.M365Companions |
-| Microsoft Edge | Edge browser (Can only be uninstalled in European Economic Area) | Microsoft.Edge |
+| Microsoft Edge | Windows' default browser. WARNING: Removing this app also removes the only browser from Windows Sandbox and could affect other apps. | Microsoft.Edge |
 | Microsoft Journal | Digital note-taking app optimized for pen input | Microsoft.MicrosoftJournal |
 | Microsoft News | News aggregator (Replaced Bing News, now part of Microsoft Start) | Microsoft.News |
+| Microsoft PC Manager | Microsoft PC Manager system cleanup and optimization tool (often preinstalled) | Microsoft.PCManager |
 | Microsoft Store | Microsoft Store, WARNING: This app cannot be reinstalled easily if removed! | Microsoft.WindowsStore |
+| Microsoft Teams (New) | New Microsoft Teams app (Work/School or Personal) | MSTeams |
+| Microsoft Teams (Old) | Old Microsoft Teams personal (MS Store version) | MicrosoftTeams |
 | Microsoft To Do | To-do list and task management app | Microsoft.Todos |
 | Mixed Reality Portal | Portal for Windows Mixed Reality headsets | Microsoft.MixedReality.Portal |
 | Movies & TV | Movies & TV app for renting/buying/playing video content (Rebranded as "Films & TV") | Microsoft.ZuneVideo |
-| MS Teams (New) | New MS Teams app (Work/School or Personal) | MSTeams |
-| MS Teams (Old) | Old MS Teams personal (MS Store version) | MicrosoftTeams |
 | myHP | HP OEM central hub app for device info, support, and services | AD2F1837.myHP |
 | Netflix | Netflix streaming service app | Netflix |
 | Network Speed Test | Internet connection speed test utility | Microsoft.NetworkSpeedTest |
@@ -142,7 +149,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Xbox Gaming Overlay | Game overlay, required/useful for some games (Part of Xbox Game Bar) | Microsoft.XboxGamingOverlay |
 | Xbox Identity Provider | Xbox sign-in framework, required for some games and Xbox services | Microsoft.XboxIdentityProvider |
 | Xbox Speech To Text | Accessibility feature required for some games, WARNING: This app cannot be reinstalled easily! | Microsoft.XboxSpeechToTextOverlay |
-| Xbox TCUI Framework | UI framework, seems to be required for MS store, photos and certain games | Microsoft.Xbox.TCUI |
+| Xbox TCUI Framework | UI framework, seems to be required for Microsoft Store, photos and certain games | Microsoft.Xbox.TCUI |
 | XING | Professional networking platform popular in German-speaking countries | XING |
 
 ## App Removal via CLI
