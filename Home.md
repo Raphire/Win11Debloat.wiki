@@ -4,7 +4,7 @@ Welcome to the Win11Debloat wiki. Please choose your topic from the sidebar on t
 
 Win11Debloat is a lightweight, easy to use PowerShell script that allows you to quickly declutter and improve your Windows experience. It can remove pre-installed bloatware apps, disable telemetry, remove intrusive interface elements and much more. The script also includes many features that system administrators and power users will enjoy. Such as support for Windows Audit mode, the option to make changes to other Windows users and the ability to access all of Win11Debloat's features right from the command-line.
 
-<img alt="Screenshot 2026-02-18 214939" src="https://github.com/user-attachments/assets/3d62aa00-4f5f-4774-9c48-d2233cf35b65" />
+<img alt="win11debloat-tweaks" src="https://github.com/user-attachments/assets/9d677ff7-7e54-407c-9c17-3ce6e5ff6af9" />
 
 ## Frequently Asked Questions
 
