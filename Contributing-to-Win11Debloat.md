@@ -1,8 +1,6 @@
 # How to Contribute?
 
-Thank you for considering contributing to Win11Debloat! We welcome contributions from the community.
-
-You can contribute to Win11Debloat by:
+We welcome contributions from the community. You can contribute to Win11Debloat by:
 - Reporting issues and bugs [here](https://github.com/Raphire/Win11Debloat/issues/new?template=bug_report.yml).
 - Submitting feature requests [here](https://github.com/Raphire/Win11Debloat/issues/new?template=feature_request.yml)
 - Testing Win11Debloat
