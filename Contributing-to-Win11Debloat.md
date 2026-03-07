@@ -135,7 +135,7 @@ To add a new app that can be removed via Win11Debloat:
 Features are defined in `Assets/Features.json` and can modify Windows settings via registry files or PowerShell commands.
 
 > [!NOTE]
-> For simple features that just include a registry file, no actual coding is required in the main script except for adding the corresponding command-line parameters. The GUI is automatically built using the information in the Features.json file.
+> For simple features that just include a registry change, no actual coding is required in the main script except for adding the corresponding command-line parameters. The GUI is automatically built using the information in the Features.json file.
 
 #### 1a. Create the Registry File(s)
 
