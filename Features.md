@@ -45,17 +45,17 @@ Registry files:
 - **Undo:** [Enable_Location_Services.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Location_Services.reg)
 
 
-### Disable local Windows Search history
+### Disable Find My Device location tracking
 
-This setting disables local search history in Windows Search. This does not affect web search history or the search history saved in Microsoft Edge.
+This will turn off the 'Find My Device' feature, which periodically sends your device's location to Microsoft. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
-`-DisableSearchHistory`
+`-DisableFindMyDevice`
 
 Registry files:
 
-- **Apply:** [Disable_Search_History.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Search_History.reg)
-- **Undo:** [Enable_Search_History.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Search_History.reg)
+- **Apply:** [Disable_Find_My_Device.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Find_My_Device.reg)
+- **Undo:** [Enable_Find_My_Device.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Find_My_Device.reg)
 
 
 ### Disable tips & tricks on the lock screen
@@ -153,6 +153,21 @@ Registry files:
 
 - **Apply:** [Disable_Click_to_Do.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Click_to_Do.reg)
 - **Undo:** [Enable_Click_to_Do.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Click_to_Do.reg)
+
+*Requires Windows build >= 22621*
+
+
+### Prevent AI service from starting automatically
+
+This will set the WSAIFabricSvc service to manual startup, preventing the service from starting automatically with Windows.
+
+Parameter: 
+`-DisableAISvcAutoStart`
+
+Registry files:
+
+- **Apply:** [Disable_AI_Service_Auto_Start.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_AI_Service_Auto_Start.reg)
+- **Undo:** [Enable_AI_Service_Auto_Start.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_AI_Service_Auto_Start.reg)
 
 *Requires Windows build >= 22621*
 
@@ -260,6 +275,21 @@ Registry files:
 - **Undo:** [Enable_Sticky_Keys_Shortcut.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Sticky_Keys_Shortcut.reg)
 
 *Requires Windows build >= 26100*
+
+
+### Disable Storage Sense automatic disk cleanup
+
+This will disable Storage Sense, which automatically frees up disk space by deleting temporary files, emptying the recycle bin and cleaning up files in the Downloads folder.
+
+Parameter: 
+`-DisableStorageSense`
+
+Registry files:
+
+- **Apply:** [Disable_Storage_Sense.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Storage_Sense.reg)
+- **Undo:** [Enable_Storage_Sense.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Storage_Sense.reg)
+
+*Requires Windows build >= 22000*
 
 
 ### Disable fast start-up
@@ -387,7 +417,7 @@ Registry files:
 - **Undo:** [Enable_Animations.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Animations.reg)
 
 
-## Start Menu
+## Start Menu & Search
 
 ### Remove pinned apps from the start menu
 
@@ -398,7 +428,7 @@ Parameters:
 
 Registry files:
 
-- **Remove for the current user**
+- **Remove for the selected user**
 - **Remove for all users**
 
 ### Hide recommended section in the start menu
@@ -416,19 +446,6 @@ Registry files:
 *Requires Windows build >= 22621*
 
 
-### Disable Bing web search & Copilot integration in search
-
-This will turn off Bing web search results and Copilot integration in the Windows search experience. This feature uses policies, which will lock down certain settings.
-
-Parameter: 
-`-DisableBing`
-
-Registry files:
-
-- **Apply:** [Disable_Bing_Cortana_In_Search.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Bing_Cortana_In_Search.reg)
-- **Undo:** [Enable_Bing_Cortana_In_Search.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Bing_Cortana_In_Search.reg)
-
-
 ### Disable Phone Link integration in the start menu
 
 This will remove the Phone Link integration in the start menu when you have a mobile device linked to your PC.
@@ -442,6 +459,58 @@ Registry files:
 - **Undo:** [Enable_Phone_Link_In_Start.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Phone_Link_In_Start.reg)
 
 *Requires Windows build >= 22621*
+
+
+### Disable Bing web search & Copilot integration in search
+
+This will turn off Bing web search results and Copilot integration in the Windows search experience. This feature uses policies, which will lock down certain settings.
+
+Parameter: 
+`-DisableBing`
+
+Registry files:
+
+- **Apply:** [Disable_Bing_Cortana_In_Search.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Bing_Cortana_In_Search.reg)
+- **Undo:** [Enable_Bing_Cortana_In_Search.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Bing_Cortana_In_Search.reg)
+
+
+### Disable Microsoft Store app suggestions in search
+
+This will disable the Microsoft Store app suggestions in Windows search.
+
+Parameter: 
+`-DisableStoreSearchSuggestions`
+
+
+*Requires Windows build >= 22621*
+
+
+### Disable Search Highlights in the taskbar search box
+
+This will turn off Search Highlights, which shows dynamically curated branded content and trending topics in the Windows search box on the taskbar.
+
+Parameter: 
+`-DisableSearchHighlights`
+
+Registry files:
+
+- **Apply:** [Disable_Search_Highlights.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Search_Highlights.reg)
+- **Undo:** [Enable_Search_Highlights.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Search_Highlights.reg)
+
+*Requires Windows build >= 22621*
+
+
+### Disable local Windows Search history
+
+This setting disables local search history in Windows Search. This does not affect web search history or the search history saved in Microsoft Edge.
+
+Parameter: 
+`-DisableSearchHistory`
+
+Registry files:
+
+- **Apply:** [Disable_Search_History.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Search_History.reg)
+- **Undo:** [Enable_Search_History.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Search_History.reg)
 
 
 ## Taskbar
