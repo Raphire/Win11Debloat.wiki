@@ -32,7 +32,7 @@ To quickly apply the default settings, you can launch the script with either the
 
 ### Microsoft Apps
 
-| App Name | Description | App ID |
+| Name | Description | App ID |
 | --- | --- | --- |
 | 3D Builder | Basic 3D modeling software | Microsoft.3DBuilder |
 | 3D Viewer | Viewer for 3D models | Microsoft.Microsoft3DViewer |
@@ -47,6 +47,7 @@ To quickly apply the default settings, you can launch the script with either the
 | Bing Weather | Weather forecast via Bing | Microsoft.BingWeather |
 | Clipchamp | Video editor from Microsoft | Clipchamp.Clipchamp |
 | Copilot | AI assistant integrated into Windows | Microsoft.Copilot |
+| Copilot+ AI Hub | Copilot+ AI Hub app (Windows 11 24H2+) | Microsoft.Windows.AIHub |
 | Cortana | Microsoft Cortana voice assistant (Discontinued) | Microsoft.549981C3F5F10 |
 | Dev Home | Developer dashboard and tool configuration utility (Discontinued) | Microsoft.Windows.DevHome |
 | Family Safety | Family Safety App for managing family accounts and settings | MicrosoftCorporationII.MicrosoftFamily |
@@ -55,11 +56,12 @@ To quickly apply the default settings, you can launch the script with either the
 | Messaging | Messaging app, often integrates with Skype (Largely deprecated) | Microsoft.Messaging |
 | Microsoft Journal | Digital note-taking app optimized for pen input | Microsoft.MicrosoftJournal |
 | Microsoft News | News aggregator (Replaced Bing News, now part of Microsoft Start) | Microsoft.News |
+| Microsoft PC Manager | Microsoft PC Manager system cleanup and optimization tool (often preinstalled) | Microsoft.PCManager |
+| Microsoft Teams (New) | New Microsoft Teams app (Work/School or Personal) | MSTeams |
+| Microsoft Teams (Old) | Old Microsoft Teams personal (MS Store version) | MicrosoftTeams |
 | Microsoft To Do | To-do list and task management app | Microsoft.Todos |
 | Mixed Reality Portal | Portal for Windows Mixed Reality headsets | Microsoft.MixedReality.Portal |
 | Movies & TV | Movies & TV app for renting/buying/playing video content (Rebranded as "Films & TV") | Microsoft.ZuneVideo |
-| MS Teams (New) | New MS Teams app (Work/School or Personal) | MSTeams |
-| MS Teams (Old) | Old MS Teams personal (MS Store version) | MicrosoftTeams |
 | Network Speed Test | Internet connection speed test utility | Microsoft.NetworkSpeedTest |
 | Office Hub | Hub to access Microsoft Office apps and documents (Precursor to Microsoft 365 app) | Microsoft.MicrosoftOfficeHub |
 | One Connect | Mobile Operator management app (Replaced by Mobile Plans) | Microsoft.OneConnect |
@@ -78,7 +80,7 @@ To quickly apply the default settings, you can launch the script with either the
 
 ### Third-party Apps
 
-| App Name | Description | App ID |
+| Name | Description | App ID |
 | --- | --- | --- |
 | ACG Media Player | Media player app | ACGMediaPlayer |
 | Actipro Software | Potentially UI controls or software components, often bundled by OEMs | ActiproSoftwareLLC |
