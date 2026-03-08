@@ -5,7 +5,7 @@ To quickly apply the default settings, you can launch the script with either the
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults
 ```
   
-## Default settings
+## Default tweaks
 
 > [!TIP]
 > You can modify the default settings by editing the `DefaultSettings.json` in the script root folder. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#changing-the-default-settings) for more info.
