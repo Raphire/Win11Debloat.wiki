@@ -61,7 +61,7 @@ Understanding the project structure is essential for contributing effectively:
 Win11Debloat/
 ├── Win11Debloat.ps1             # Main PowerShell script
 ├── Scripts/                     # Additional PowerShell scripts and functions
-│    └── Get.ps1                 # Script used for the quick launch method to automatically download and run Win11debloat
+│    └── Get.ps1                 # Script to automatically download and run Win11debloat (quick launch method)
 ├── Config/
 │   ├── Apps.json                # List of supported apps for removal
 │   ├── DefaultSettings.json     # Default configuration preset
