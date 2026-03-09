@@ -241,7 +241,7 @@ When running the script in CLI mode (e.g. launching the script with `-CLI` param
 Any time you use the app selection interface, the script will generate a `CustomAppsList` file. Win11Debloat can use this file the next time you run the script to remove the same set of apps without needing to select them again. This makes it easy to apply your preferred app removals consistently across multiple machines. It’s also handy if you want to run the script regularly to keep your system clean.
 
 > [!NOTE]
-> The `CustomAppsList` file is saved to the `Config` folder. If you used the Quick method to launch the script, this file can be found at `%temp%\Win11Debloat`\Config`
+> The `CustomAppsList` file is saved to the `Config` folder. If you used the Quick method to launch the script, this file can be found at `%temp%\Win11Debloat\Config`
 
 If you wish to generate your `CustomAppsList` file without actually removing any apps, you can simply launch the script with the `-RunAppsListGenerator` parameter.
 
