@@ -24,3 +24,6 @@ All of the changes made by Win11Debloat can easily be reverted and almost all of
 
 Unlike what the message may suggest, your machine/browser is not actually managed by any organization. This message shows up because Win11Debloat uses local machine policies to change certain settings in Windows and Microsoft Edge. Policies are normally used by organisations to change and lock certain settings, which is why the message shows up. We try to avoid using policies as much as possible, but for some settings it's the only way to apply the respective changes. If you wish, you can remove the message by [reverting the changes](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes) made by the script.
 
+### Why are some Windows troubleshooters no longer work?
+
+Microsoft has removed some of the previously built-in troubleshooters to a separate `Get Help` app. If you removed this application you can reinstall it [here](https://apps.microsoft.com/detail/9pkdzbmv1h3t)
