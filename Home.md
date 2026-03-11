@@ -26,4 +26,4 @@ Unlike what the message may suggest, your machine/browser is not actually manage
 
 ### Why are some Windows troubleshooters no longer work?
 
-Microsoft has removed some of the previously built-in troubleshooters to a separate `Get Help` app. If you removed this application you can reinstall it [here](https://apps.microsoft.com/detail/9pkdzbmv1h3t)
+Microsoft has removed some of the previously built-in troubleshooters to a separate `Get Help` app. If you removed this application you can reinstall it [here](https://apps.microsoft.com/detail/9pkdzbmv1h3t).
