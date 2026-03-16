@@ -1,4 +1,4 @@
-This information was automatically generated from `Assets/Features.json` on 2026-03-07.
+This information was automatically generated from `Config/Features.json` on 2026-03-16.
 
 ## App Removal
 
@@ -444,6 +444,21 @@ Registry files:
 - **Undo:** [Enable_Start_Recommended.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Start_Recommended.reg)
 
 *Requires Windows build >= 22621*
+
+
+### Hide 'All Apps' section in the start menu
+
+This will hide the 'All Apps' section in the start menu, which shows all installed apps. WARNING: Hiding this section may make it harder to find installed apps on your system. This feature uses policies, which will lock down certain settings.
+
+Parameter: 
+`-DisableStartAllApps`
+
+Registry files:
+
+- **Apply:** [Disable_Start_All_Apps.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Start_All_Apps.reg)
+- **Undo:** [Enable_Start_All_Apps.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Start_All_Apps.reg)
+
+*Requires Windows build >= 26200*
 
 
 ### Disable Phone Link integration in the start menu
