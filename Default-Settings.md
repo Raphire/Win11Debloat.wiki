@@ -56,7 +56,7 @@ To quickly apply the default settings, you can launch the script with either the
 | Family Safety | Family Safety App for managing family accounts and settings | MicrosoftCorporationII.MicrosoftFamily |
 | Feedback Hub | App for providing feedback to Microsoft on Windows | Microsoft.WindowsFeedbackHub |
 | Get Started | Tips and introductory guide for Windows (Cannot be uninstalled in Windows 11) | Microsoft.Getstarted |
-| Messaging | Messaging app, often integrates with Skype (Largely deprecated) | Microsoft.Messaging |
+| Messaging | Messaging app, often integrates with Skype (Largely discontinued) | Microsoft.Messaging |
 | Microsoft Journal | Digital note-taking app optimized for pen input | Microsoft.MicrosoftJournal |
 | Microsoft News | News aggregator (Replaced Bing News, now part of Microsoft Start) | Microsoft.News |
 | Microsoft PC Manager | Microsoft PC Manager system cleanup and optimization tool (often preinstalled) | Microsoft.PCManager |
@@ -76,7 +76,7 @@ To quickly apply the default settings, you can launch the script with either the
 | Skype (UWP) | Skype communication app, Universal Windows Platform version (Discontinued) | Microsoft.SkypeApp |
 | Solitaire Collection | Collection of solitaire card games | Microsoft.MicrosoftSolitaireCollection |
 | Sound Recorder | Basic audio recording app | Microsoft.WindowsSoundRecorder |
-| Sticky Notes | Digital sticky notes app (Deprecated & replaced by OneNote) | Microsoft.MicrosoftStickyNotes |
+| Sticky Notes | Digital sticky notes app (Discontinued & replaced by OneNote) | Microsoft.MicrosoftStickyNotes |
 | Sway | Presentation and storytelling app | Microsoft.Office.Sway |
 | Windows Maps | Mapping and navigation app | Microsoft.WindowsMaps |
 | Xbox Console Companion | Old Xbox Console Companion App (Discontinued) | Microsoft.XboxApp |
@@ -101,7 +101,7 @@ To quickly apply the default settings, you can launch the script with either the
 | Disney Magic Kingdoms | Disney theme park building game | DisneyMagicKingdoms |
 | Drawboard PDF | PDF viewing and annotation app, often focused on pen input | DrawboardPDF |
 | Duolingo | Language learning app | Duolingo-LearnLanguagesforFree |
-| Eclipse Manager | Often related to specific OEM software or utilities (e.g., for managing screen settings) | EclipseManager |
+| Eclipse Manager | Often related to specific OEM software or utilities (e.g. for managing screen settings) | EclipseManager |
 | Facebook | Facebook social media app | Facebook |
 | FarmVille 2 | Farming simulation game | FarmVille2CountryEscape |
 | Fitbit | Fitbit activity tracker companion app | fitbit |
