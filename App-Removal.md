@@ -45,7 +45,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Disney Magic Kingdoms | Disney theme park building game | DisneyMagicKingdoms |
 | Drawboard PDF | PDF viewing and annotation app, often focused on pen input | DrawboardPDF |
 | Duolingo | Language learning app | Duolingo-LearnLanguagesforFree |
-| Eclipse Manager | Often related to specific OEM software or utilities (e.g., for managing screen settings) | EclipseManager |
+| Eclipse Manager | Often related to specific OEM software or utilities (e.g. for managing screen settings) | EclipseManager |
 | Facebook | Facebook social media app | Facebook |
 | Family Safety | Family Safety App for managing family accounts and settings | MicrosoftCorporationII.MicrosoftFamily |
 | FarmVille 2 | Farming simulation game | FarmVille2CountryEscape |
@@ -84,9 +84,9 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Mail & Calendar | Mail & Calendar app suite (Discontinued) | Microsoft.windowscommunicationsapps |
 | March of Empires | Strategy game | MarchofEmpires |
 | Media Player | Modern Media Player (Replaced Groove Music, plays local audio/video) | Microsoft.ZuneMusic |
-| Messaging | Messaging app, often integrates with Skype (Largely deprecated) | Microsoft.Messaging |
+| Messaging | Messaging app, often integrates with Skype (Largely discontinued) | Microsoft.Messaging |
 | Microsoft 365 Companions | Microsoft 365 (Business) Calendar, Files and People mini-apps, these apps may be reinstalled if enabled by your Microsoft 365 admin | Microsoft.M365Companions |
-| Microsoft Edge | Windows' default browser. WARNING: Removing this app also removes the only browser from Windows Sandbox and could affect other apps. | Microsoft.Edge |
+| Microsoft Edge | Windows' default browser, WARNING: Removing this app also removes the only browser from Windows Sandbox and could affect other apps | Microsoft.Edge |
 | Microsoft Journal | Digital note-taking app optimized for pen input | Microsoft.MicrosoftJournal |
 | Microsoft News | News aggregator (Replaced Bing News, now part of Microsoft Start) | Microsoft.News |
 | Microsoft PC Manager | Microsoft PC Manager system cleanup and optimization tool (often preinstalled) | Microsoft.PCManager |
@@ -110,7 +110,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Paint | Classic Paint (Traditional 2D paint application) | Microsoft.Paint |
 | Paint 3D | Paint 3D (Modern paint application with 3D features) | Microsoft.MSPaint |
 | Pandora | Pandora music streaming app | PandoraMediaInc |
-| People | Required for & included with Mail & Calendar (Contacts management) | Microsoft.People |
+| People | Required for & included with Mail & Calendar (discontinued) | Microsoft.People |
 | Phone Link | Phone link (Connects Android/iOS phone to PC) | Microsoft.YourPhone |
 | Photos | Default photo viewing and basic editing app | Microsoft.Windows.Photos |
 | Phototastic Collage | Photo collage creation app | PhototasticCollage |
@@ -131,7 +131,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Solitaire Collection | Collection of solitaire card games | Microsoft.MicrosoftSolitaireCollection |
 | Sound Recorder | Basic audio recording app | Microsoft.WindowsSoundRecorder |
 | Spotify | Spotify music streaming app | Spotify |
-| Sticky Notes | Digital sticky notes app (Deprecated & replaced by OneNote) | Microsoft.MicrosoftStickyNotes |
+| Sticky Notes | Digital sticky notes app (Discontinued & replaced by OneNote) | Microsoft.MicrosoftStickyNotes |
 | Sway | Presentation and storytelling app | Microsoft.Office.Sway |
 | TikTok | TikTok short-form video app | TikTok |
 | TuneIn Radio | Internet radio streaming app | TuneInRadio |
