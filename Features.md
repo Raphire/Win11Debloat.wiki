@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-03-16.
+This information was automatically generated from `Config/Features.json` on 2026-04-04.
 
 ## App Removal
 
@@ -860,6 +860,20 @@ Registry files:
 
 *Requires Windows build <= 21999*
 
+
+### Drive letter position
+
+This setting allows you to choose where drive letters are shown in File Explorer.
+
+Parameters: 
+`-ShowDriveLettersLast` `-ShowDriveLettersFirst` `-ShowNetworkDriveLettersFirst` `-HideDriveLetters`
+
+Registry files:
+
+- **Show drive letters after drive label (Default)**: [Show_Drive_Letters_Last.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Drive_Letters_Last.reg)
+- **Show drive letters before drive label**: [Show_Drive_Letters_First.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Drive_Letters_First.reg)
+- **Show network drive letters before drive label**: [Show_Network_Drive_Letters_First.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Network_Drive_Letters_First.reg)
+- **Hide all drive letters**: [Hide_Drive_Letters.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Drive_Letters.reg)
 
 ## Multi-tasking
 
