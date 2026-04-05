@@ -15,7 +15,6 @@ To quickly apply the default settings, you can launch the script with either the
 - Disable ads, suggestions and the MSN news feed in Microsoft Edge.
 - Disable & remove Bing web search, Bing AI and Cortana from Windows search.
 - Disable Microsoft Store app suggestions in Windows search. (W11 only)
-- Disable Search Highlights (dynamic/branded content) in the taskbar search box. (W11 only)
 - Disable & remove Microsoft Copilot.
 - Disable Windows Recall. (W11 only)
 - Disable Click to Do, AI text & image analysis tool. (W11 only)
