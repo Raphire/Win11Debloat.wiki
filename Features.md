@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-04-04.
+This information was automatically generated from `Config/Features.json` on 2026-04-27.
 
 ## App Removal
 
@@ -307,7 +307,7 @@ Registry files:
 
 ### Disable BitLocker automatic device encryption
 
-For devices that support it, Windows 11 automatically enables BitLocker device encryption. Disabling this will turn off automatic encryption of the device, but you can still manually enable BitLocker encryption if desired.
+For devices that support it, Windows 11 automatically enables BitLocker device encryption. Disabling this will turn off automatic encryption of the device, but you can still manually enable BitLocker encryption if desired. Drives that are already encrypted with BitLocker will remain encrypted when this setting is applied.
 
 Parameter: 
 `-DisableBitlockerAutoEncryption`
@@ -713,6 +713,19 @@ Registry files:
 - **Undo:** [Hide_Hidden_Folders.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Hide_Hidden_Folders.reg)
 
 
+### Hide duplicate removable drive entries
+
+By default, Windows shows removable drives both under 'This PC' and in the navigation pane with its own entry. Enable this setting to only show removable drives under 'This PC'.
+
+Parameter: 
+`-HideDupliDrive`
+
+Registry files:
+
+- **Apply:** [Hide_duplicate_removable_drives_from_navigation_pane_of_File_Explorer.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_duplicate_removable_drives_from_navigation_pane_of_File_Explorer.reg)
+- **Undo:** [Show_duplicate_removable_drives_in_navigation_pane_of_File_Explorer.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Show_duplicate_removable_drives_in_navigation_pane_of_File_Explorer.reg)
+
+
 ### Hide 'Home' from navigation pane
 
 Hides the 'Home' section from the File Explorer navigation pane.
@@ -743,17 +756,47 @@ Registry files:
 *Requires Windows build >= 22000*
 
 
-### Hide duplicate removable drive entries
+### Hide 'OneDrive' from navigation pane
 
-By default, Windows shows removable drives both under 'This PC' and in the navigation pane with its own entry. Enable this setting to only show removable drives under 'This PC'.
+Hides the 'OneDrive' section from the File Explorer navigation pane.
 
 Parameter: 
-`-HideDupliDrive`
+`-HideOnedrive`
 
 Registry files:
 
-- **Apply:** [Hide_duplicate_removable_drives_from_navigation_pane_of_File_Explorer.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_duplicate_removable_drives_from_navigation_pane_of_File_Explorer.reg)
-- **Undo:** [Show_duplicate_removable_drives_in_navigation_pane_of_File_Explorer.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Show_duplicate_removable_drives_in_navigation_pane_of_File_Explorer.reg)
+- **Apply:** [Hide_Onedrive_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Onedrive_Folder.reg)
+- **Undo:** [Show_Onedrive_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Show_Onedrive_Folder.reg)
+
+
+### Hide '3D objects' folder under 'This PC'
+
+Hides the '3D objects' folder from the File Explorer navigation pane.
+
+Parameter: 
+`-Hide3dObjects`
+
+Registry files:
+
+- **Apply:** [Hide_3D_Objects_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_3D_Objects_Folder.reg)
+- **Undo:** [Show_3D_Objects_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Show_3D_Objects_Folder.reg)
+
+*Requires Windows build <= 21999*
+
+
+### Hide 'Music' folder under 'This PC'
+
+Hides the 'Music' folder from the File Explorer navigation pane.
+
+Parameter: 
+`-HideMusic`
+
+Registry files:
+
+- **Apply:** [Hide_Music_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Music_Folder.reg)
+- **Undo:** [Show_Music_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Show_Music_Folder.reg)
+
+*Requires Windows build <= 21999*
 
 
 ### Add common folders back to 'This PC' page
@@ -812,51 +855,6 @@ Registry files:
 
 - **Apply:** [Disable_Share_from_context_menu.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Share_from_context_menu.reg)
 - **Undo:** [Enable_Share_in_context_menu.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Share_in_context_menu.reg)
-
-*Requires Windows build <= 21999*
-
-
-### Hide 'OneDrive' folder from navigation pane
-
-Hides the 'OneDrive' folder from the File Explorer navigation pane.
-
-Parameter: 
-`-HideOnedrive`
-
-Registry files:
-
-- **Apply:** [Hide_Onedrive_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Onedrive_Folder.reg)
-- **Undo:** [Show_Onedrive_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Show_Onedrive_Folder.reg)
-
-*Requires Windows build <= 21999*
-
-
-### Hide '3D objects' folder under 'This PC'
-
-Hides the '3D objects' folder from the File Explorer navigation pane.
-
-Parameter: 
-`-Hide3dObjects`
-
-Registry files:
-
-- **Apply:** [Hide_3D_Objects_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_3D_Objects_Folder.reg)
-- **Undo:** [Show_3D_Objects_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Show_3D_Objects_Folder.reg)
-
-*Requires Windows build <= 21999*
-
-
-### Hide 'Music' folder under 'This PC'
-
-Hides the 'Music' folder from the File Explorer navigation pane.
-
-Parameter: 
-`-HideMusic`
-
-Registry files:
-
-- **Apply:** [Hide_Music_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Music_Folder.reg)
-- **Undo:** [Show_Music_Folder.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Show_Music_Folder.reg)
 
 *Requires Windows build <= 21999*
 
