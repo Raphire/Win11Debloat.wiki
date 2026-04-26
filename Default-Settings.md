@@ -23,7 +23,6 @@ To quickly apply the default settings, you can launch the script with either the
 - Hide the Chat (meet now) icon from the taskbar. (W10 only)
 - Disable the Drag Tray for sharing & moving files. (W11 only)
 - Show file extensions for known file types.
-- Disable Fast Start-up to ensure a full shutdown.
 - Hide the 3D objects folder under 'This pc' from File Explorer. (W10 only)
 - Disable network connectivity during Modern Standby to reduce battery drain, if supported. (W11 only)
 
