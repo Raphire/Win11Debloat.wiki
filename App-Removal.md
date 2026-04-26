@@ -86,7 +86,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Media Player | Modern Media Player (Replaced Groove Music, plays local audio/video) | Microsoft.ZuneMusic |
 | Messaging | Messaging app, often integrates with Skype (Largely discontinued) | Microsoft.Messaging |
 | Microsoft 365 Companions | Microsoft 365 (Business) Calendar, Files and People mini-apps, these apps may be reinstalled if enabled by your Microsoft 365 admin | Microsoft.M365Companions |
-| Microsoft Edge | Windows' default browser, WARNING: Removing this app also removes the only browser from Windows Sandbox and could affect other apps | Microsoft.Edge |
+| Microsoft Edge | Windows' default browser, WARNING: Removing this app also removes the only browser from Windows Sandbox and could affect other apps | Microsoft.Edge, XPFFTQ037JWMHS |
 | Microsoft Journal | Digital note-taking app optimized for pen input | Microsoft.MicrosoftJournal |
 | Microsoft News | News aggregator (Replaced Bing News, now part of Microsoft Start) | Microsoft.News |
 | Microsoft PC Manager | Microsoft PC Manager system cleanup and optimization tool (often preinstalled) | Microsoft.PCManager |
@@ -139,8 +139,10 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Viber | Messaging and calling app | Viber |
 | Whiteboard | Digital collaborative whiteboard app | Microsoft.Whiteboard |
 | Widgets Experience | This app powers Windows Widgets My Feed | Microsoft.StartExperiencesApp |
+| Widgets Platform Runtime | Runtime required for Windows Widgets to function | Microsoft.WidgetsPlatformRuntime |
 | Windows Maps | Mapping and navigation app | Microsoft.WindowsMaps |
 | Windows Terminal | Default terminal app in windows 11 (Command Prompt, PowerShell, WSL) | Microsoft.WindowsTerminal |
+| Windows Web Experience Pack | Helps deliver and update certain features, like Widgets, through the Microsoft Store | MicrosoftWindows.Client.WebExperience |
 | WinZip | File compression and extraction utility (Universal Windows Platform version) | WinZipUniversal |
 | Wunderlist | To-do list app (Acquired by Microsoft, functionality moved to Microsoft To Do) | Wunderlist |
 | Xbox Console Companion | Old Xbox Console Companion App (Discontinued) | Microsoft.XboxApp |
