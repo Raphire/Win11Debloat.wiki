@@ -47,7 +47,7 @@ Please note that you may need to sign out of your user account or restart your P
 
 Win11Debloat adds an option that allows you to show/hide the Home, Gallery and OneDrive sections easily via the File Explorer folder options. These can be found by simply searching for `File Explorer Options` in Windows Search. You can also access them within File Explorer by clicking the three dots in the top bar.
 
-Once opened, navigate to the view tab and scroll all the way down. Here you can find the toggles to show/hide the Home, Gallery and OneDrive sections. If you don't see these options, please use the method described [here](#reverting-other-changes).
+Once opened, navigate to the view tab and scroll all the way down. Here you can find the toggles to show/hide the Home, Gallery and OneDrive sections. If you don't see these options, please use the method described [below](#reverting-other-changes).
 
 ![image](https://github.com/user-attachments/assets/3f38371a-6793-446e-b699-7d7793b204af)
 
