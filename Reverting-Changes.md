@@ -11,7 +11,7 @@ If you uninstalled any Xbox-related services, I advise using the official Micros
 
 ## Restoring system registry backup
 
-Starting with release 2026.05.10, Win11Debloat creates a backup of your registry before applying any changes. You can use this registry backup to easily restore all of the system settings that were modified by the script.
+Starting with release 2026.05.10, Win11Debloat creates a backup of your system registry settings before applying any changes. You can use this registry backup to easily restore all of the system settings that were modified by the script.
 
 <details>
 
