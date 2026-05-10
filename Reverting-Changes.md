@@ -32,7 +32,7 @@ Starting with release 2026.05.10, Win11Debloat creates a backup of your registry
 
 <img alt="Restore Registry 3" src="https://github.com/user-attachments/assets/3152a53f-fa89-4803-ae87-aabd54679e69" />
 
-5. Restart your PC and confirm that the changes have been reverted. Some features, like [Widgets](#re-enable-widgets) and [Bing Web Search](#re-enable-bing-web-search) also require their respective apps to be reinstalled.
+5. Restart your PC and confirm that the changes have been reverted. Some features, like [Widgets](#re-enable-widgets) and [Bing Web Search](#re-enable-bing-web-search) also require their respective apps to be reinstalled from the [Microsoft Store](https://apps.microsoft.com/).
 
 </details>
 
