@@ -56,7 +56,7 @@ Your old Start Menu pinned apps layout can be easily restored by using Win11Debl
 
 <img alt="Restore Start 2" src="https://github.com/user-attachments/assets/5acb2b7e-641c-4a83-bd64-deb52cb37dc0" />
 
-4. Click `Restore backup`, or `Select backup file` and choose a backup file if you opted to manually select the backup file. 
+4. Click `Restore backup`, or if you opted to manually select a backup click `Select backup file` and choose your desired backup file. 
 
 </details>
 
