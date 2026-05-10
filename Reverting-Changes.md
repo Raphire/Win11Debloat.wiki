@@ -21,7 +21,7 @@ Starting with release 2026.05.10, Win11Debloat creates a backup of your registry
 
 <img alt="Restore" src="https://github.com/user-attachments/assets/e1d7fb50-6daf-4c96-8b7f-f4425dd7aa92" />
 
-2. Next, select `Restore Registry Backup`
+2. Next, select `Restore Registry Backup`.
 <img alt="Restore Registry" src="https://github.com/user-attachments/assets/b300aca1-70ef-4548-be85-94a5d7501ee3" />
 
 3. Click `Select backup file` and select your desired registry backup file.
@@ -48,7 +48,7 @@ Your old Start Menu pinned apps layout can be easily restored by using Win11Debl
 
 <img alt="Restore" src="https://github.com/user-attachments/assets/e1d7fb50-6daf-4c96-8b7f-f4425dd7aa92" />
 
-2. Next, select `Restore Start Menu Backup`
+2. Next, select `Restore Start Menu Backup`.
 
 <img alt="Restore Start" src="https://github.com/user-attachments/assets/74eb3ec2-1ac6-4780-a1f1-b51563a8c47b" />
 
