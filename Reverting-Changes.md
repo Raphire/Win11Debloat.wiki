@@ -9,12 +9,65 @@ If you removed the Microsoft Store itself please refer to [this guide](https://w
 
 If you uninstalled any Xbox-related services, I advise using the official Microsoft [Gaming Service Repair Tool](https://support.xbox.com/en-US/help/games-apps/troubleshooting/gaming-services-repair-tool) to reinstall all required services for games.
 
+## Restoring system registry backup
 
-## Restoring start menu pinned apps layout
+Starting with release 2026.05.10, Win11Debloat creates a backup of your registry before applying any changes. You can use this registry backup to easily restore all of the system settings that were modified by the script.
 
-You can manually restore the pinned apps in your start menu using the backup created by the script.
+<details>
 
-**To do this, please follow these steps:**
+<summary>Click here for instructions</summary>
+
+1. Open the Options menu in the top right, and select the `Restore backup` option.
+
+<img alt="Restore" src="https://github.com/user-attachments/assets/e1d7fb50-6daf-4c96-8b7f-f4425dd7aa92" />
+
+2. Next, select `Restore Registry Backup`
+<img alt="Restore Registry" src="https://github.com/user-attachments/assets/b300aca1-70ef-4548-be85-94a5d7501ee3" />
+
+3. Click `Select backup file` and select your desired registry backup file.
+
+<img alt="Restore Registry 2" src="https://github.com/user-attachments/assets/19ef976e-426e-4717-9dd8-a6e2bcf98941" />
+
+4. Carefully read through the changes summary and click `Restore from backup`.
+
+<img alt="Restore Registry 3" src="https://github.com/user-attachments/assets/3152a53f-fa89-4803-ae87-aabd54679e69" />
+
+5. Restart your PC and confirm that the changes have been reverted. Some features, like [Widgets](#re-enable-widgets) and [Bing Web Search](#re-enable-bing-web-search) also require their respective apps to be reinstalled.
+
+</details>
+
+## Restoring Start Menu pinned apps layout
+
+Your old Start Menu pinned apps layout can be easily restored by using Win11Debloat's Restore Backup feature.
+
+<details>
+
+<summary>Click here for instructions</summary>
+
+1. Open the Options menu in the top right, and select the `Restore backup` option.
+
+<img alt="Restore" src="https://github.com/user-attachments/assets/e1d7fb50-6daf-4c96-8b7f-f4425dd7aa92" />
+
+2. Next, select `Restore Start Menu Backup`
+
+<img alt="Restore Start" src="https://github.com/user-attachments/assets/74eb3ec2-1ac6-4780-a1f1-b51563a8c47b" />
+
+3. Choose for which user(s) you want to restore the Start Menu pinned apps layout. Optionally uncheck the `Automatically find Start Menu backup` if you want to manually select a backup.
+
+<img alt="Restore Start 2" src="https://github.com/user-attachments/assets/5acb2b7e-641c-4a83-bd64-deb52cb37dc0" />
+
+4. Select `Restore backup`. Or `Select backup file` and choose a file if you opted to manually select the backup file. 
+
+</details>
+
+### Manual Method
+
+You can also manually restore the pinned apps in your Start Menu using the backup created by the script.
+
+<details>
+
+<summary>Click here for instructions</summary>
+
 1. Open Windows Explorer
 2. Copy and paste the path below into the addressbar to navigate to the correct folder: 
 ```
@@ -24,8 +77,11 @@ You can manually restore the pinned apps in your start menu using the backup cre
 4. Next, copy and paste the `start2.bin.bak` file inside the folder to duplicate it and name the copy `start2.bin`
 5. Lastly sign out of your user account or restart your PC. After logging back in your old start menu layout should be back!
 
+</details>
 
-## Re-enable Bing Web Search
+## Manually reverting changes
+
+### Re-enable Bing Web Search
 
 Bing Web Search in Windows Search can be restored by running the `Enable_Bing_Cortana_In_Search.reg` file that is provided by the script. You can find it by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download this registry file [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Bing_Cortana_In_Search.reg).
 
@@ -34,7 +90,7 @@ If your Windows Region is set to a country within the EEA (European Economic Are
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
 
 
-## Re-enable Widgets
+### Re-enable Widgets
 
 Win11Debloat completely disables the Widget service from running and locks the setting for all users on the machine using a local machine policy. To re-enable the option you can run the `Enable_Widgets_Service.reg` file that is provided by the script. You can find it by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download this registry file [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Widgets_Service.reg).
 
@@ -43,7 +99,7 @@ You may also need to reinstall the [Start Experiences App](https://apps.microsof
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
 
 
-## Re-enable the Home, Gallery and OneDrive sections in File Explorer
+### Re-enable the Home, Gallery and OneDrive sections in File Explorer
 
 Win11Debloat adds an option that allows you to show/hide the Home, Gallery and OneDrive sections easily via the File Explorer folder options. These can be found by simply searching for `File Explorer Options` in Windows Search. You can also access them within File Explorer by clicking the three dots in the top bar.
 
@@ -54,7 +110,7 @@ Once opened, navigate to the view tab and scroll all the way down. Here you can 
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
 
 
-## Re-enable settings in Microsoft Edge
+### Re-enable settings in Microsoft Edge
 
 Win11Debloat may have disabled/locked certain settings in Microsoft Edge, this depends on the settings you used when executing the script. 
 
@@ -63,14 +119,13 @@ You can unlock these settings by using the registry files: `Enable_Edge_Ads_And_
 You will need to fully restart Microsoft Edge to apply the changes.
 
 
-## Reverting other changes
+### Reverting other changes
 
 All of the other changes can be reverted by using the registry files that are provided with the script, these registry files can be found by navigating to `Win11Debloat` > `Regfiles` > `Undo`. Alternatively these registry files can be individually viewed and downloaded [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo). 
 
 Simply run the registry file that applies to the setting you want to revert, and you're done! You can find an overview of all features and the related registry files [here](https://github.com/Raphire/Win11Debloat/wiki/Features).
 
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
-
 
 ## System restore
 
