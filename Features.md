@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-04-27.
+This information was automatically generated from `Config/Features.json` on 2026-05-20.
 
 ## App Removal
 
@@ -8,7 +8,7 @@ Win11Debloat can remove a wide variety of applications from your PC. You can fin
 
 ### Disable telemetry, tracking & targeted ads
 
-This setting disables telemetry, diagnostic data collection, activity history, app-launch tracking, targeted ads and more. It limits the data that is sent to Microsoft about your device and usage.
+This setting disables telemetry, diagnostic data collection, activity history, app-launch tracking, targeted ads and more. It limits the data that is sent to Microsoft about your device and usage. If you are a Windows Insider, updates may be blocked until optional diagnostic data collection is turned back on.
 
 Parameter: 
 `-DisableTelemetry`
@@ -73,7 +73,7 @@ Registry files:
 
 ### Disable Windows Spotlight for desktop
 
-This will turn off the 'Windows Spotlight' feature for the desktop background, which shows different background images and occasionally tips and fun facts on the desktop.
+This will turn off the 'Windows Spotlight' feature for the desktop background, which shows different background images and occasionally tips and fun facts on the desktop. This feature uses policies, which will lock down certain settings.
 
 Parameter: 
 `-DisableDesktopSpotlight`
@@ -500,37 +500,9 @@ Parameter:
 *Requires Windows build >= 22621*
 
 
-### Disable Search Highlights in the taskbar search box
-
-This will turn off Search Highlights, which shows dynamically curated branded content and trending topics in the Windows search box on the taskbar.
-
-Parameter: 
-`-DisableSearchHighlights`
-
-Registry files:
-
-- **Apply:** [Disable_Search_Highlights.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Search_Highlights.reg)
-- **Undo:** [Enable_Search_Highlights.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Search_Highlights.reg)
-
-*Requires Windows build >= 22621*
-
-
-### Disable local Windows Search history
-
-This setting disables local search history in Windows Search. This does not affect web search history or the search history saved in Microsoft Edge.
-
-Parameter: 
-`-DisableSearchHistory`
-
-Registry files:
-
-- **Apply:** [Disable_Search_History.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Search_History.reg)
-- **Undo:** [Enable_Search_History.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Search_History.reg)
-
-
 ## Taskbar
 
-### Left taskbar alignment
+### Align taskbar to the left
 
 By default, Windows 11 has the taskbar buttons centered. Enabling this setting will move the taskbar buttons to the left, similar to previous versions of Windows.
 
@@ -550,14 +522,14 @@ Registry files:
 This setting allows you to customize the appearance of the search box on the taskbar.
 
 Parameters: 
-`-HideSearchTb` `-ShowSearchIconTb` `-ShowSearchLabelTb` `-ShowSearchBoxTb`
+`-ShowSearchBoxTb` `-ShowSearchLabelTb` `-ShowSearchIconTb` `-HideSearchTb`
 
 Registry files:
 
-- **Hide**: [Hide_Search_Taskbar.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Search_Taskbar.reg)
-- **Show search icon only**: [Show_Search_Icon.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon.reg)
+- **Show search box (Default)**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg)
 - **Show search icon and label**: [Show_Search_Icon_And_Label.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon_And_Label.reg)
-- **Show search box**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg)
+- **Show search icon only**: [Show_Search_Icon.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon.reg)
+- **Hide**: [Hide_Search_Taskbar.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Search_Taskbar.reg)
 
 ### Hide 'Task view' button on the taskbar
 
@@ -576,15 +548,11 @@ Registry files:
 
 ### Disable widgets on the taskbar & lock screen
 
-This will disable the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen. This feature uses policies, which will lock down certain settings.
+This will disable the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen.
 
 Parameter: 
 `-DisableWidgets`
 
-Registry files:
-
-- **Apply:** [Disable_Widgets_Service.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Widgets_Service.reg)
-- **Undo:** [Enable_Widgets_Service.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Widgets_Service.reg)
 
 
 ### Hide Chat (meet now) icon on the taskbar
@@ -641,7 +609,7 @@ Parameters:
 
 Registry files:
 
-- **All taskbars**: [MMTaskbarMode_All.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_All.reg)
+- **All taskbars (Default)**: [MMTaskbarMode_All.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_All.reg)
 - **Main taskbar and taskbar where window is open**: [MMTaskbarMode_Main_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Main_Active.reg)
 - **Taskbar where window is open**: [MMTaskbarMode_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Active.reg)
 
@@ -654,7 +622,7 @@ Parameters:
 
 Registry files:
 
-- **Always**: [Combine_Taskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Always.reg)
+- **Always (Default)**: [Combine_Taskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Always.reg)
 - **When taskbar is full**: [Combine_Taskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_When_Full.reg)
 - **Never**: [Combine_Taskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Never.reg)
 
@@ -667,7 +635,7 @@ Parameters:
 
 Registry files:
 
-- **Always**: [Combine_MMTaskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Always.reg)
+- **Always (Default)**: [Combine_MMTaskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Always.reg)
 - **When taskbar is full**: [Combine_MMTaskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_When_Full.reg)
 - **Never**: [Combine_MMTaskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Never.reg)
 
@@ -682,7 +650,7 @@ Parameters:
 
 Registry files:
 
-- **Home**: [Launch_File_Explorer_To_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_Home.reg)
+- **Home (Default)**: [Launch_File_Explorer_To_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_Home.reg)
 - **This PC**: [Launch_File_Explorer_To_This_PC.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_This_PC.reg)
 - **Downloads**: [Launch_File_Explorer_To_Downloads.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_Downloads.reg)
 - **OneDrive**: [Launch_File_Explorer_To_OneDrive.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_OneDrive.reg)
@@ -928,7 +896,7 @@ Parameters:
 Registry files:
 
 - **Don't show tabs**: [Hide_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Tabs_In_Alt_Tab.reg)
-- **Show 3 most recent tabs**: [Show_3_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_3_Tabs_In_Alt_Tab.reg)
+- **Show 3 most recent tabs (Default)**: [Show_3_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_3_Tabs_In_Alt_Tab.reg)
 - **Show 5 most recent tabs**: [Show_5_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_5_Tabs_In_Alt_Tab.reg)
 - **Show 20 most recent tabs**: [Show_20_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_20_Tabs_In_Alt_Tab.reg)
 
