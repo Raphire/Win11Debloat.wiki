@@ -92,9 +92,9 @@ Please note that you may need to sign out of your user account or restart your P
 
 ### Re-enable Widgets
 
-Win11Debloat completely disables the Widget service from running and locks the setting for all users on the machine using a local machine policy. To re-enable the option you can run the `Enable_Widgets_Service.reg` file that is provided by the script. You can find it by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download this registry file [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Widgets_Service.reg).
+Win11Debloat completely disables the Widget by removing the associated apps. To re-enable widgets simply reinstall the [Start Experiences App](https://apps.microsoft.com/detail/9pc1h9vn18cm), [Widgets Platform Runtime](https://apps.microsoft.com/detail/9n3rk8zv2zr8) and [Windows Web Experience Pack](https://apps.microsoft.com/detail/9MSSGKG348SP).
 
-You may also need to reinstall the [Start Experiences App](https://apps.microsoft.com/detail/9pc1h9vn18cm), [Widgets Platform Runtime](https://apps.microsoft.com/detail/9n3rk8zv2zr8) and [Windows Web Experience Pack](https://apps.microsoft.com/detail/9MSSGKG348SP) to return the full functionality of the Widgets panel.
+If you used older versions of Win11Debloat to disable widgets you may also need to revert the registry changes made by the script. You can do that by running the registry file found [here](https://github.com/Raphire/Win11Debloat/blob/2a5cb986c963ae4c4229f3bf898999631d02c970/Regfiles/Undo/Enable_Widgets_Service.reg).
 
 Please note that you may need to sign out of your user account or restart your PC to apply the changes.
 
