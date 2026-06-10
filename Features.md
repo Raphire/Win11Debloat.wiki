@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-05-20.
+This information was automatically generated from `Config/Features.json` on 2026-06-10.
 
 ## App Removal
 
@@ -431,6 +431,20 @@ Registry files:
 - **Remove for the selected user**
 - **Remove for all users**
 
+### Start menu 'All Apps' view
+
+This setting allows you to change the layout of the 'All Apps' section in the start menu, or hide it entirely. Hiding this section may make it harder to find installed apps on your system. This feature uses policies, which will lock down certain settings.
+
+Parameters: 
+`-DisableStartAllApps` `-StartAllAppsCategory` `-StartAllAppsGrid` `-StartAllAppsList`
+
+Registry files:
+
+- **Hide**: [Disable_Start_All_Apps.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Start_All_Apps.reg)
+- **Category (Default)**: [Start_AllApps_Category.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_Category.reg)
+- **Grid**: [Start_AllApps_Grid.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_Grid.reg)
+- **List**: [Start_AllApps_List.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_List.reg)
+
 ### Hide recommended section in the start menu
 
 This will hide the recommended section in the start menu, which shows recently added apps, recently opened files and app recommendations. This feature uses policies, which will lock down certain settings.
@@ -444,21 +458,6 @@ Registry files:
 - **Undo:** [Enable_Start_Recommended.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Start_Recommended.reg)
 
 *Requires Windows build >= 22621*
-
-
-### Hide 'All Apps' section in the start menu
-
-This will hide the 'All Apps' section in the start menu, which shows all installed apps. WARNING: Hiding this section may make it harder to find installed apps on your system. This feature uses policies, which will lock down certain settings.
-
-Parameter: 
-`-DisableStartAllApps`
-
-Registry files:
-
-- **Apply:** [Disable_Start_All_Apps.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Start_All_Apps.reg)
-- **Undo:** [Enable_Start_All_Apps.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Start_All_Apps.reg)
-
-*Requires Windows build >= 26200*
 
 
 ### Disable Phone Link integration in the start menu
