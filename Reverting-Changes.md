@@ -38,7 +38,7 @@ Starting with release 2026.05.10, Win11Debloat creates a backup of your system r
 
 ## Restoring Start Menu pinned apps layout
 
-Your old Start Menu pinned apps layout can be easily restored by using Win11Debloat's Restore Backup feature.
+If you used Win11Debloat to clear your Start Menu pinned apps layout, you can easily restore it by using Win11Debloat's Restore Backup feature.
 
 <details>
 
