@@ -18,7 +18,7 @@ On [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) yo
 
 ### Can I undo changes made by Win11Debloat?
 
-All of the changes made by Win11Debloat can easily be reverted and almost all of the apps can be reinstalled through the Microsoft Store. A full guide on how to revert changes can be found [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes).
+All of the changes made by Win11Debloat can easily be reverted and almost all of the apps can be reinstalled through the Microsoft Store. Most changes can be reverted by running the script again and unchecking the tweak you want to undo. It is also possible to restore a registry backup to undo all of the system registry settings that were changed by the script. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes) for more information on reverting changes.
 
 ### Why do some settings say "managed by your organization"?
 
