@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-06-10.
+This information was automatically generated from `Config/Features.json` on 2026-06-13.
 
 ## App Removal
 
@@ -60,7 +60,7 @@ Registry files:
 
 ### Disable tips & tricks on the lock screen
 
-This will turn off the tips, tricks and fun facts that appear on the lock screen.
+This will turn off the lockscreen spotlight option and disable the tips, tricks and fun facts that appear on the lock screen.
 
 Parameter: 
 `-DisableLockscreenTips`
