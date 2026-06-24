@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-06-24.
+This information was automatically generated from `Config/Features.json` on 2026-06-25.
 
 ## App Removal
 
@@ -431,6 +431,9 @@ Registry files:
 - **Remove for the selected user**
 - **Remove for all users**
 
+*Requires Windows build >= 22621*
+
+
 ### Start menu 'All Apps' view
 
 This setting allows you to change the layout of the 'All Apps' section in the start menu, or hide it entirely. Hiding this section may make it harder to find installed apps on your system. This feature uses policies, which will lock down certain settings.
@@ -444,6 +447,9 @@ Registry files:
 - **Category (Default)**: [Start_AllApps_Category.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_Category.reg)
 - **Grid**: [Start_AllApps_Grid.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_Grid.reg)
 - **List**: [Start_AllApps_List.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_List.reg)
+
+*Requires Windows build >= 26200*
+
 
 ### Hide recommended section in the start menu
 
@@ -530,6 +536,9 @@ Registry files:
 - **Show search icon only**: [Show_Search_Icon.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon.reg)
 - **Hide**: [Hide_Search_Taskbar.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Search_Taskbar.reg)
 
+*Requires Windows build >= 22000*
+
+
 ### Hide 'Task view' button on the taskbar
 
 This will disable the 'Task view' button on the taskbar, which allows you to see all your open windows and virtual desktops.
@@ -612,6 +621,9 @@ Registry files:
 - **Main taskbar and taskbar where window is open**: [MMTaskbarMode_Main_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Main_Active.reg)
 - **Taskbar where window is open**: [MMTaskbarMode_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Active.reg)
 
+*Requires Windows build >= 22000*
+
+
 ### Combine taskbar buttons on the main display
 
 This setting allows you to choose how taskbar buttons are combined on the main display.
@@ -625,6 +637,9 @@ Registry files:
 - **When taskbar is full**: [Combine_Taskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_When_Full.reg)
 - **Never**: [Combine_Taskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Never.reg)
 
+*Requires Windows build >= 22000*
+
+
 ### Combine taskbar buttons on secondary displays
 
 This setting allows you to choose how taskbar buttons are combined on secondary displays.
@@ -637,6 +652,9 @@ Registry files:
 - **Always (Default)**: [Combine_MMTaskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Always.reg)
 - **When taskbar is full**: [Combine_MMTaskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_When_Full.reg)
 - **Never**: [Combine_MMTaskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Never.reg)
+
+*Requires Windows build >= 22000*
+
 
 ## File Explorer
 
@@ -653,6 +671,7 @@ Registry files:
 - **This PC**: [Launch_File_Explorer_To_This_PC.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_This_PC.reg)
 - **Downloads**: [Launch_File_Explorer_To_Downloads.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_Downloads.reg)
 - **OneDrive**: [Launch_File_Explorer_To_OneDrive.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_OneDrive.reg)
+
 
 ### Show file extensions for known file types
 
@@ -840,6 +859,7 @@ Registry files:
 - **Show network drive letters before drive label**: [Show_Network_Drive_Letters_First.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Network_Drive_Letters_First.reg)
 - **Hide all drive letters**: [Hide_Drive_Letters.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Drive_Letters.reg)
 
+
 ## Multi-tasking
 
 ### Disable window snapping
@@ -898,6 +918,9 @@ Registry files:
 - **Show 3 most recent tabs (Default)**: [Show_3_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_3_Tabs_In_Alt_Tab.reg)
 - **Show 5 most recent tabs**: [Show_5_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_5_Tabs_In_Alt_Tab.reg)
 - **Show 20 most recent tabs**: [Show_20_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_20_Tabs_In_Alt_Tab.reg)
+
+*Requires Windows build >= 22000*
+
 
 ## Gaming
 
