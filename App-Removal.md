@@ -32,7 +32,6 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Candy Crush Soda | Puzzle game from King | king.com.CandyCrushSodaSaga |
 | Clipchamp | Video editor from Microsoft | Clipchamp.Clipchamp |
 | Cooking Fever | Restaurant simulation game | COOKINGFEVER |
-| Copilot | AI assistant integrated into Windows | Microsoft.Copilot |
 | Copilot+ AI Hub | Copilot+ AI Hub app (Windows 11 24H2+) | Microsoft.Windows.AIHub |
 | Cortana | Microsoft Cortana voice assistant (Discontinued) | Microsoft.549981C3F5F10 |
 | Cross Device Experience | Phone integration within File Explorer, Camera and more (Part of Phone Link features) | MicrosoftWindows.CrossDevice |
@@ -41,16 +40,15 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Dell Mobile Connect | Dell OEM app for linking Android/iOS phone to PC (superseded by Phone Link) | DellInc.DellMobileConnect |
 | Dell SupportAssist | Dell OEM support, diagnostic, and update tool | DellInc.DellSupportAssistforPCs |
 | Dev Home | Developer dashboard and tool configuration utility (Discontinued) | Microsoft.Windows.DevHome |
-| Disney | General Disney content app (may vary by region/OEM, often Disney+) | Disney |
 | Disney Magic Kingdoms | Disney theme park building game | DisneyMagicKingdoms |
+| Disney+ | Disney+ streaming service app | Disney.37853FC22B2CE |
 | Drawboard PDF | PDF viewing and annotation app, often focused on pen input | DrawboardPDF |
 | Duolingo | Language learning app | Duolingo-LearnLanguagesforFree |
 | Eclipse Manager | Often related to specific OEM software or utilities (e.g. for managing screen settings) | EclipseManager |
-| Facebook | Facebook social media app | Facebook |
+| Facebook | Facebook social media app | FACEBOOK.FACEBOOK |
 | Family Safety | Family Safety App for managing family accounts and settings | MicrosoftCorporationII.MicrosoftFamily |
 | FarmVille 2 | Farming simulation game | FarmVille2CountryEscape |
 | Feedback Hub | App for providing feedback to Microsoft on Windows | Microsoft.WindowsFeedbackHub |
-| Fitbit | Fitbit activity tracker companion app | fitbit |
 | Flipboard | News and social network aggregator styled as a magazine | Flipboard |
 | Get Help | Required for some Windows 11 Troubleshooters and support interactions | Microsoft.GetHelp |
 | Get Started | Tips and introductory guide for Windows (Cannot be uninstalled in Windows 11) | Microsoft.Getstarted |
@@ -76,7 +74,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | HP WorkWell | HP OEM software focused on well-being, possibly with break reminders or ergonomic tips | AD2F1837.HPWorkWell |
 | Hulu | Hulu streaming service app | HULULLC.HULUPLUS |
 | iHeartRadio | Internet radio streaming app | iHeartRadio |
-| Instagram | Instagram social media app | Instagram |
+| Instagram | Instagram social media app | Facebook.Instagram |
 | Lenovo Vantage | Lenovo OEM hub app for device settings, updates, and support | E046963F.LenovoCompanion |
 | Lenovo Vantage Service | Background service component for Lenovo Vantage | LenovoCompanyLimited.LenovoVantageService |
 | LinkedIn | LinkedIn professional networking app | LinkedInforWindows |
@@ -86,6 +84,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Media Player | Modern Media Player (Replaced Groove Music, plays local audio/video) | Microsoft.ZuneMusic |
 | Messaging | Messaging app, often integrates with Skype (Largely discontinued) | Microsoft.Messaging |
 | Microsoft 365 Companions | Microsoft 365 (Business) Calendar, Files and People mini-apps, these apps may be reinstalled if enabled by your Microsoft 365 admin | Microsoft.M365Companions |
+| Microsoft Copilot | AI assistant integrated into Windows | XP9CXNGPPJ97XX |
 | Microsoft Edge | Windows' default browser, WARNING: Removing this app also removes the only browser from Windows Sandbox and could affect other apps | Microsoft.Edge, XPFFTQ037JWMHS |
 | Microsoft Journal | Digital note-taking app optimized for pen input | Microsoft.MicrosoftJournal |
 | Microsoft News | News aggregator (Replaced Bing News, now part of Microsoft Start) | Microsoft.News |
@@ -97,7 +96,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Mixed Reality Portal | Portal for Windows Mixed Reality headsets | Microsoft.MixedReality.Portal |
 | Movies & TV | Movies & TV app for renting/buying/playing video content (Rebranded as "Films & TV") | Microsoft.ZuneVideo |
 | myHP | HP OEM central hub app for device info, support, and services | AD2F1837.myHP |
-| Netflix | Netflix streaming service app | Netflix |
+| Netflix | Netflix streaming service app | 4DF9E0F8.Netflix |
 | Network Speed Test | Internet connection speed test utility | Microsoft.NetworkSpeedTest |
 | Notepad | Notepad text editor app | Microsoft.WindowsNotepad |
 | NYT Crossword | New York Times crossword puzzle app | NYTCrossword |
@@ -115,7 +114,6 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Photos | Default photo viewing and basic editing app | Microsoft.Windows.Photos |
 | Phototastic Collage | Photo collage creation app | PhototasticCollage |
 | PicsArt | Photo editing and creative app | PicsArt-PhotoStudio |
-| Plex | Media server and player app | Plex |
 | Polarr Photo Editor | Photo editing app (Academic Edition) | PolarrPhotoEditorAcademicEdition |
 | Power Automate | Desktop automation tool (RPA) | Microsoft.PowerAutomateDesktop |
 | Power BI | Business analytics service client | Microsoft.MicrosoftPowerBIForWindows |
@@ -123,28 +121,24 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Print 3D | 3D printing preparation software | Microsoft.Print3D |
 | Quick Assist | Remote assistance tool | MicrosoftCorporationII.QuickAssist |
 | Remote Desktop | Remote Desktop client app | Microsoft.RemoteDesktop |
-| Royal Revolt | Tower defense / strategy game | Royal Revolt |
-| Shazam | Music identification app | Shazam |
+| Royal Revolt | Tower defense / strategy game | flaregamesGmbH.RoyalRevolt |
 | Skype (UWP) | Skype communication app, Universal Windows Platform version (Discontinued) | Microsoft.SkypeApp |
 | Sling TV | Live TV streaming service app | SlingTV |
 | Snipping Tool | Snipping Tool (Screenshot and annotation tool) | Microsoft.ScreenSketch |
 | Solitaire Collection | Collection of solitaire card games | Microsoft.MicrosoftSolitaireCollection |
 | Sound Recorder | Basic audio recording app | Microsoft.WindowsSoundRecorder |
-| Spotify | Spotify music streaming app | Spotify |
+| Spotify | Spotify music streaming app | SpotifyAB.SpotifyMusic |
 | Sticky Notes | Digital sticky notes app (Discontinued & replaced by OneNote) | Microsoft.MicrosoftStickyNotes |
 | Sway | Presentation and storytelling app | Microsoft.Office.Sway |
-| TikTok | TikTok short-form video app | TikTok |
+| TikTok | TikTok short-form video app | BytedancePte.Ltd.TikTok |
 | TuneIn Radio | Internet radio streaming app | TuneInRadio |
-| Twitter | Twitter (now X) social media app | Twitter |
-| Viber | Messaging and calling app | Viber |
 | Whiteboard | Digital collaborative whiteboard app | Microsoft.Whiteboard |
 | Widgets Experience | This app powers Windows Widgets My Feed | Microsoft.StartExperiencesApp |
 | Widgets Platform Runtime | Runtime required for Windows Widgets to function | Microsoft.WidgetsPlatformRuntime |
 | Windows Maps | Mapping and navigation app | Microsoft.WindowsMaps |
-| Windows Terminal | Default terminal app in windows 11 (Command Prompt, PowerShell, WSL) | Microsoft.WindowsTerminal |
+| Windows Terminal | Default terminal app in windows 11 (Command Prompt, PowerShell, WSL), WARNING: Do not remove if you launched Win11Debloat from Windows Terminal, as this will cause the script to fail. | Microsoft.WindowsTerminal |
 | Windows Web Experience Pack | Helps deliver and update certain features, like Widgets, through the Microsoft Store | MicrosoftWindows.Client.WebExperience |
 | WinZip | File compression and extraction utility (Universal Windows Platform version) | WinZipUniversal |
-| Wunderlist | To-do list app (Acquired by Microsoft, functionality moved to Microsoft To Do) | Wunderlist |
 | Xbox Console Companion | Old Xbox Console Companion App (Discontinued) | Microsoft.XboxApp |
 | Xbox Game Overlay | Game overlay, required/useful for some games (Part of Xbox Game Bar) | Microsoft.XboxGameOverlay |
 | Xbox Gaming App | Modern Xbox Gaming App, required for installing some PC games | Microsoft.GamingApp |
@@ -152,7 +146,6 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Xbox Identity Provider | Xbox sign-in framework, required for some games and Xbox services | Microsoft.XboxIdentityProvider |
 | Xbox Speech To Text | Accessibility feature required for some games, WARNING: This app cannot be reinstalled easily! | Microsoft.XboxSpeechToTextOverlay |
 | Xbox TCUI Framework | UI framework, seems to be required for Microsoft Store, photos and certain games | Microsoft.Xbox.TCUI |
-| XING | Professional networking platform popular in German-speaking countries | XING |
 
 ## App Removal via CLI
 
@@ -185,7 +178,6 @@ Below is a table with all parameters related to app removal that are supported b
 |       -AppRemovalTarget `<USERNAME>`       | This allows you specify for which user(s) apps are removed. It's also possible to enter `AllUsers` or `CurrentUser` to remove apps for all users or the current user respectively. If this parameter is omitted, apps will be removed for all users. If you specify a specific user, the user must have logged on at least once.                                   |
 |         -RemoveApps          | Remove the apps specified with the `-Apps` parameter. If the `-Apps` parameter is omitted the default selection of apps is removed.                                                                                                                                                                                                          |
 |        -Apps `<APPS>`        | The selection of apps to remove, specified as a comma separated list. If the `-Apps` parameter is omitted the default selection of apps is removed. Example usage: `-RemoveApps -Apps "Microsoft.OneDrive,Microsoft.Whiteboard"`                                                                                                             |
-| <pre>-RemoveAppsCustom</pre> | Remove all apps specified in the `CustomAppsList` file. No apps will be removed if this file does not exist. IMPORTANT: You can generate your custom apps list by running the script with the `-RunAppsListGenerator` parameter as explained [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#generating-a-custom-apps-list). |
 |      -RemoveGamingApps       | Remove the Xbox App and Xbox Gamebar.                                                                                                                                                                                                                                                                                                        |
 |        -RemoveHPApps         | Remove preinstalled HP apps.                                                                                                                                                                                                                                                                                                                 |
 
@@ -235,28 +227,3 @@ Below is a table with all parameters related to app removal that are supported b
 When running the script in CLI mode (e.g. launching the script with `-CLI` parameter) you have the option to select what apps to remove via the app selection interface. As shown below, you'll be greeted with an interface where you can select any apps that you want to remove. All apps that the script would normally remove are selected by default, but you can easily select/deselect all with the tickbox at the top. If you only want to see apps that are installed, you can tick the option `Only show installed apps` in the bottom right.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d14f073b-8966-47c6-a142-ec5ffe33d0d2" />
-
-#### Generating a custom apps list
-
-Any time you use the app selection interface, the script will generate a `CustomAppsList` file. Win11Debloat can use this file the next time you run the script to remove the same set of apps without needing to select them again. This makes it easy to apply your preferred app removals consistently across multiple machines. It’s also handy if you want to run the script regularly to keep your system clean.
-
-> [!NOTE]
-> The `CustomAppsList` file is saved to the `Config` folder. If you used the Quick method to launch the script, this file can be found at `%temp%\Win11Debloat\Config`
-
-If you wish to generate your `CustomAppsList` file without actually removing any apps, you can simply launch the script with the `-RunAppsListGenerator` parameter.
-
-Example: 
-```Powershell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunAppsListGenerator
-```
-
-#### Using your custom apps list
-
-To remove your custom selection of apps (again) you can run the script with the `-RemoveAppsCustom` parameter. 
-
-Example:
-```Powershell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveAppsCustom
-```
-
-Please refer to the [section above](#app-removal-via-cli) for more information about using parameters.
