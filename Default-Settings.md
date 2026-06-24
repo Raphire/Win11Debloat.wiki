@@ -47,7 +47,6 @@ To quickly apply the default settings, you can launch the script with either the
 | Bing Travel | Travel planning and news via Bing (Discontinued) | Microsoft.BingTravel |
 | Bing Weather | Weather forecast via Bing | Microsoft.BingWeather |
 | Clipchamp | Video editor from Microsoft | Clipchamp.Clipchamp |
-| Copilot | AI assistant integrated into Windows | Microsoft.Copilot |
 | Copilot+ AI Hub | Copilot+ AI Hub app (Windows 11 24H2+) | Microsoft.Windows.AIHub |
 | Cortana | Microsoft Cortana voice assistant (Discontinued) | Microsoft.549981C3F5F10 |
 | Dev Home | Developer dashboard and tool configuration utility (Discontinued) | Microsoft.Windows.DevHome |
@@ -95,42 +94,36 @@ To quickly apply the default settings, you can launch the script with either the
 | Candy Crush Soda | Puzzle game from King | king.com.CandyCrushSodaSaga |
 | Cooking Fever | Restaurant simulation game | COOKINGFEVER |
 | CyberLink Media Suite | Multimedia software suite (often preinstalled by OEMs) | CyberLinkMediaSuiteEssentials |
-| Disney | General Disney content app (may vary by region/OEM, often Disney+) | Disney |
 | Disney Magic Kingdoms | Disney theme park building game | DisneyMagicKingdoms |
+| Disney+ | Disney+ streaming service app | Disney.37853FC22B2CE |
 | Drawboard PDF | PDF viewing and annotation app, often focused on pen input | DrawboardPDF |
 | Duolingo | Language learning app | Duolingo-LearnLanguagesforFree |
 | Eclipse Manager | Often related to specific OEM software or utilities (e.g. for managing screen settings) | EclipseManager |
-| Facebook | Facebook social media app | Facebook |
+| Facebook | Facebook social media app | FACEBOOK.FACEBOOK |
 | FarmVille 2 | Farming simulation game | FarmVille2CountryEscape |
-| Fitbit | Fitbit activity tracker companion app | fitbit |
 | Flipboard | News and social network aggregator styled as a magazine | Flipboard |
 | Hidden City | Hidden object puzzle adventure game | HiddenCity |
 | Hulu | Hulu streaming service app | HULULLC.HULUPLUS |
 | iHeartRadio | Internet radio streaming app | iHeartRadio |
-| Instagram | Instagram social media app | Instagram |
+| Instagram | Instagram social media app | Facebook.Instagram |
 | LinkedIn | LinkedIn professional networking app | LinkedInforWindows |
 | Live Wallpaper | Live wallpaper app | Sidia.LiveWallpaper |
 | March of Empires | Strategy game | MarchofEmpires |
-| Netflix | Netflix streaming service app | Netflix |
+| Microsoft Copilot | AI assistant integrated into Windows | XP9CXNGPPJ97XX |
+| Netflix | Netflix streaming service app | 4DF9E0F8.Netflix |
 | NYT Crossword | New York Times crossword puzzle app | NYTCrossword |
 | One Calendar | Calendar aggregation app | OneCalendar |
 | Pandora | Pandora music streaming app | PandoraMediaInc |
 | Phototastic Collage | Photo collage creation app | PhototasticCollage |
 | PicsArt | Photo editing and creative app | PicsArt-PhotoStudio |
-| Plex | Media server and player app | Plex |
 | Polarr Photo Editor | Photo editing app (Academic Edition) | PolarrPhotoEditorAcademicEdition |
 | Prime Video | Amazon Prime Video streaming service app | AmazonVideo.PrimeVideo |
-| Royal Revolt | Tower defense / strategy game | Royal Revolt |
-| Shazam | Music identification app | Shazam |
+| Royal Revolt | Tower defense / strategy game | flaregamesGmbH.RoyalRevolt |
 | Sling TV | Live TV streaming service app | SlingTV |
-| Spotify | Spotify music streaming app | Spotify |
-| TikTok | TikTok short-form video app | TikTok |
+| Spotify | Spotify music streaming app | SpotifyAB.SpotifyMusic |
+| TikTok | TikTok short-form video app | BytedancePte.Ltd.TikTok |
 | TuneIn Radio | Internet radio streaming app | TuneInRadio |
-| Twitter | Twitter (now X) social media app | Twitter |
-| Viber | Messaging and calling app | Viber |
 | WinZip | File compression and extraction utility (Universal Windows Platform version) | WinZipUniversal |
-| Wunderlist | To-do list app (Acquired by Microsoft, functionality moved to Microsoft To Do) | Wunderlist |
-| XING | Professional networking platform popular in German-speaking countries | XING |
 
 ## Changing the default settings
 
