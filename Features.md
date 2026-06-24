@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-06-13.
+This information was automatically generated from `Config/Features.json` on 2026-06-24.
 
 ## App Removal
 
