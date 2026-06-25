@@ -15,7 +15,7 @@ To replace the start menu, launch the script with the `-ReplaceStart` or `-Repla
 Win11Debloat can apply changes to a different user profile instead of the currently logged-in user. This allows you to quickly apply changes to multiple users, without having the switch accounts. It also makes it possible to run the script for users that do not have administrator rights.
 
 > [!IMPORTANT]
-> The specified user must have logged on at least once.
+> The specified user must have logged on at least once before Win11Debloat can make any changes to it.
 
 To run Win11Debloat as another user, simply execute the script with the `-User` parameter, followed by the name of the user account. 
 
