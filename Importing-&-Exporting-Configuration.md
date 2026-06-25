@@ -51,7 +51,7 @@ The script will show you an overview of the settings imported from the config fi
 
 Every time you run Win11Debloat, the script automatically saves the selected apps, tweaks and deployment options to the `LastUsedSettings.json` file in the `Config` folder. This happens in the background, without you needing to export a config file yourself. The next time you run the script, you can quickly re-apply that exact same selection.
 
-> [!NOTE]
+> [!TIP]
 > If you used the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to launch the script, this file can be found in `%temp%\Win11Debloat\Config`.
 
 #### Through the graphical interface
@@ -60,7 +60,7 @@ Launch the script and choose **Custom Setup**. On the **App Removal** and **Syst
 
 #### Through the command-line
 
-There are two ways to re-apply your previously selected settings from the command-line:
+There are two ways to re-apply your previously selected settings from the command-line. In both cases you will be able to review the pending changes before they are applied.
 
 Use the `-RunSavedSettings` parameter to skip the menu and apply your last used settings directly:
 
