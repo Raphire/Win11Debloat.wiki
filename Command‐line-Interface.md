@@ -25,7 +25,8 @@ Alternatively, you can skip the menu and apply specific changes directly by runn
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -DisableTelemetry -DisableBing -DisableSuggestions -Silent
 ``` 
 
-See the Parameters section below for more details on the supported parameters.
+> [!TIP]
+> See the Parameters section below for more details on the supported parameters.
 
 ## Parameters
 
