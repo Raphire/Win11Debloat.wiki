@@ -65,7 +65,7 @@ There are two ways to re-apply your previously selected settings from the comman
 Use the `-RunSavedSettings` parameter to skip the menu and apply your last used settings directly:
 
 ```powershell
-& ([scriptblock]::Create((irm "https://debloat.raphi.re/")))
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunSavedSettings
 ```
 
 Or launch the interactive CLI menu with the `-CLI` parameter and choose option **(3) Quickly apply your last used settings**. This option only appears if the `LastUsedSettings.json` file exists:
