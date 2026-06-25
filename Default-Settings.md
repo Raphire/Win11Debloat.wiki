@@ -1,4 +1,4 @@
-Win11Debloat's default settings preset allows you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling a wide range of apps.
+Win11Debloat's **Default Mode** allows you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling a wide range of apps.
 
 To quickly apply the default settings, you can launch the script with either the `-RunDefaults` or `-RunDefaultsLite` parameter. Using the `-RunDefaults` parameter will apply the default settings and remove the default selection of apps. While using the `-RunDefaultsLite` parameter will apply the default settings without removing any apps. Example:
 ```Powershell
