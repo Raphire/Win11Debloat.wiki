@@ -14,7 +14,7 @@ Win11Debloat allows you to easily export your selected apps, tweaks and deployme
 5. Tick the categories you wish to include in the export and click **Export Settings**.
 6. A save dialog appears, pick a location and hit **Save**.
 
-#### Through the command line
+#### Through the command-line
 
 It is not currently possible to export a configuration via the command-line interface.
 
@@ -49,4 +49,27 @@ The script will show you an overview of the settings imported from the config fi
 
 ## Previously Applied Settings
 
-The script automatically saves your last used settings to the `LastUsedSettings.json` file. 
+Every time you run Win11Debloat, the script automatically saves your current selection of apps, tweaks and deployment options to the `LastUsedSettings.json` file in the `Config` folder. This happens in the background, without you needing to export a config file yourself. The next time you run the script, you can quickly re-apply that exact same selection.
+
+> [!NOTE]
+> If you used the [quick method](https://github.com/Raphire/Win11Debloat#quick-method) to launch the script, this file can be found in `%temp%\Win11Debloat\Config`.
+
+#### Through the graphical interface
+
+Launch the script and choose **Custom Setup**. On the **App Removal** and **System Tweaks** pages, you should see the `Previously selected apps` and `Previously selected settings` options in the `Quick Select` menu. Tick these to quickly select your previously used settings.
+
+#### Through the command-line
+
+There are two ways to re-apply your previously selected settings from the command-line:
+
+Use the `-RunSavedSettings` parameter to skip the menu and apply your last used settings directly:
+
+```powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/")))
+```
+
+Or launch the interactive CLI menu with the `-CLI` parameter and choose option **(3) Quickly apply your last used settings**. This option only appears if the `LastUsedSettings.json` file exists:
+
+```powershell
+& ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -CLI
+```
