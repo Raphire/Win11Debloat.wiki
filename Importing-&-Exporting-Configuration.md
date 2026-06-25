@@ -43,3 +43,6 @@ Example:
 ```
 
 The script will show you an overview of the settings imported from the config file. Simply press any key to continue and apply the changes.
+
+> [!TIP]
+> A full overview of all supported command-line parameters can be found [here](https://github.com/Raphire/Win11Debloat/wiki/Command%E2%80%90line-Interface#parameters).
