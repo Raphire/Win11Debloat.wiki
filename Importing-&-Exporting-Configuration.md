@@ -4,6 +4,9 @@ Win11Debloat allows you to easily export your selected apps, tweaks and deployme
 
 #### Through the graphical interface
 
+> [!IMPORTANT]
+> The selected changes won't be applied when you export your configuration. If you wish to apply them, ensure you also apply the changes in the main window of the script.
+
 1. Launch Win11Debloat.
 2. In the main window, select the apps, tweaks and deployment options you wish to save, just like you would normally.
 3. Open the script menu in the top left and click **Export config**.
@@ -19,7 +22,7 @@ It is not currently possible to export a configuration via the command-line inte
 
 #### Through the graphical interface
 
-> [!IMPORTANT]
+> [!NOTE]
 > Importing a configuration does not immediately apply any changes. It only updates the selection in the interface, so you can review and adjust it before applying the changes.
 
 1. Launch Win11Debloat.
