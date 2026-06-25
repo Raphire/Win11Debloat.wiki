@@ -28,7 +28,7 @@ It is not currently possible to export a configuration via the command-line inte
 1. Launch Win11Debloat.
 2. Open the script menu in the top left and click **Import config**.
 3. An open dialog appears. Browse to the config file you wish to import.
-4. The **Import Configuration** window appears, listing the same three categories as the export window. Each category shows how many items of that type are in the config. Any category that isn't present in the file is greyed out.
+4. The **Import Configuration** window appears, listing the same three categories as the export window. Each category shows a summary of the settings included in the config. Any category that isn't present in the file is greyed out.
 5. Tick the categories you wish to import and click **Import Settings**.
 6. You'll be taken to the **Review Changes** tab where you can review the imported changes and apply them.
 
@@ -46,3 +46,7 @@ The script will show you an overview of the settings imported from the config fi
 
 > [!TIP]
 > A full overview of all supported command-line parameters can be found [here](https://github.com/Raphire/Win11Debloat/wiki/Command%E2%80%90line-Interface#parameters).
+
+## Previously Applied Settings
+
+The script automatically saves your last used settings to the `LastUsedSettings.json` file. 
