@@ -17,7 +17,7 @@ Win11Debloat can apply changes to a different user profile instead of the curren
 > [!IMPORTANT]
 > The specified user must have logged on at least once before Win11Debloat can make any changes to the account.
 
-To run Win11Debloat as another user, simply select the `Other user` in the graphical interface and enter the username. You can also run as another user via the command-line interface. To do this, simply execute the script with the `-User` parameter, followed by the name of the user account. 
+To run Win11Debloat as another user, simply select the `Other user` option when asked what user you want to apply changes to in the graphical interface and enter the username of the account. You can also run as another user via the command-line interface. To do this, simply execute the script with the `-User` parameter, followed by the name of the user account. 
 
 Example:
 ```Powershell
