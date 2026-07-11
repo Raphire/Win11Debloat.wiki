@@ -77,6 +77,7 @@ Below is a list of all applications that can be removed by Win11Debloat. Please 
 | Instagram | Instagram social media app | Facebook.Instagram |
 | Lenovo Vantage | Lenovo OEM hub app for device settings, updates, and support | E046963F.LenovoCompanion |
 | Lenovo Vantage Service | Background service component for Lenovo Vantage | LenovoCompanyLimited.LenovoVantageService |
+| LG Monitor App | LG OEM software for controlling your LG monitor, Windows Update may silently reinstall this app if you have an LG monitor connected | LGElectronics.LGMonitorApp |
 | LinkedIn | LinkedIn professional networking app | LinkedInforWindows |
 | Live Wallpaper | Live wallpaper app | Sidia.LiveWallpaper |
 | Mail & Calendar | Mail & Calendar app suite (Discontinued) | Microsoft.windowscommunicationsapps |
