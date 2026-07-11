@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-06-25.
+This information was automatically generated from `Config/Features.json` on 2026-07-11.
 
 ## App Removal
 
@@ -30,6 +30,19 @@ Registry files:
 
 - **Apply:** [Disable_Windows_Suggestions.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Windows_Suggestions.reg)
 - **Undo:** [Enable_Windows_Suggestions.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Windows_Suggestions.reg)
+
+
+### Disable Windows Notifications (From apps and other senders)
+
+Disables native Windows notifications from apps and other senders, this includes notifications from apps like Discord, WhatsApp, Teams, and Slack.
+
+Parameter: 
+`-DisableNotifications`
+
+Registry files:
+
+- **Apply:** [Disable_Notifications.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Notifications.reg)
+- **Undo:** [Enable_Notifications.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Notifications.reg)
 
 
 ### Disable Windows location services & app location access
@@ -108,6 +121,8 @@ Registry files:
 
 - **Apply:** [Disable_Settings_365_Ads.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Settings_365_Ads.reg)
 - **Undo:** [Enable_Settings_365_Ads.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Settings_365_Ads.reg)
+
+*Requires Windows build >= 22000*
 
 
 ## AI
@@ -374,6 +389,19 @@ Registry files:
 
 - **Apply:** [Disable_Delivery_Optimization.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Delivery_Optimization.reg)
 - **Undo:** [Enable_Delivery_Optimization.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Delivery_Optimization.reg)
+
+
+### Prevent Windows from auto-installing device companion apps
+
+Stops Windows from silently installing device companion apps via Windows Update when you connect certain devices, like monitors from LG and Alienware. These devices will still work as expected, this only stops Windows Update from automatically installing additional apps without consent.
+
+Parameter: 
+`-DisableDeviceAutoAppDownload`
+
+Registry files:
+
+- **Apply:** [Disable_Device_Auto_App_Download.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Device_Auto_App_Download.reg)
+- **Undo:** [Enable_Device_Auto_App_Download.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Device_Auto_App_Download.reg)
 
 
 ## Appearance
@@ -963,6 +991,8 @@ Registry files:
 
 - **Apply:** [Disable_Settings_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Settings_Home.reg)
 - **Undo:** [Enable_Settings_Home.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Settings_Home.reg)
+
+*Requires Windows build >= 22000*
 
 
 ### Disable bloat in Brave browser (AI, Crypto, etc.)
