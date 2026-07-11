@@ -81,6 +81,11 @@ You can also manually restore the pinned apps in your Start Menu using the backu
 
 ## Manually reverting changes
 
+> [!IMPORTANT]
+> The instructions for manually reverting changes are meant for reverting changes on your own user account. Ensure you log in to the user you want to restore changes for, or use the registry backup feature instead.
+
+Almost all changes can be reverted simply by running the script again and unchecking any tweaks you want to undo. Ensure you have the `Detect applied tweaks` checkbox checked on the System Tweaks page to do this.
+
 ### Re-enable Bing Web Search
 
 Bing Web Search in Windows Search can be restored by running the `Enable_Bing_Cortana_In_Search.reg` file that is provided by the script. You can find it by navigating to `Win11Debloat` > `Regfiles` > `Undo`. You can alternatively download this registry file [here](https://github.com/Raphire/Win11Debloat/tree/master/Regfiles/Undo/Enable_Bing_Cortana_In_Search.reg).
