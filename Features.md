@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-07-11.
+This information was automatically generated from `Config/Features.json` on 2026-08-24.
 
 ## App Removal
 
@@ -82,19 +82,6 @@ Registry files:
 
 - **Apply:** [Disable_Lockscreen_Tips.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Lockscreen_Tips.reg)
 - **Undo:** [Enable_Lockscreen_Tips.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Lockscreen_Tips.reg)
-
-
-### Disable Windows Spotlight for desktop
-
-This will turn off the 'Windows Spotlight' feature for the desktop background, which shows different background images and occasionally tips and fun facts on the desktop. This feature uses policies, which will lock down certain settings.
-
-Parameter: 
-`-DisableDesktopSpotlight`
-
-Registry files:
-
-- **Apply:** [Disable_Desktop_Spotlight.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Desktop_Spotlight.reg)
-- **Undo:** [Enable_Desktop_Spotlight.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Desktop_Spotlight.reg)
 
 
 ### Disable ads, suggestions and newsfeed in Edge
@@ -443,6 +430,20 @@ Registry files:
 
 - **Apply:** [Disable_Animations.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Animations.reg)
 - **Undo:** [Enable_Animations.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Animations.reg)
+
+
+### Windows spotlight on the desktop
+
+This setting controls the Windows spotlight desktop background option. Keep the rotating wallpaper with or without the 'Learn about this picture' shortcut, or disable Windows spotlight entirely.
+
+Parameters: 
+`-EnableDesktopSpotlight` `-HideDesktopSpotlightIcon` `-DisableDesktopSpotlight`
+
+Registry files:
+
+- **Show 'Learn about this picture' shortcut (Default)**: [Enable_Desktop_Spotlight.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Enable_Desktop_Spotlight.reg)
+- **Hide 'Learn about this picture' shortcut**: [Hide_Desktop_Spotlight_Icon.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Desktop_Spotlight_Icon.reg)
+- **Disable Windows spotlight desktop background**: [Disable_Desktop_Spotlight.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Desktop_Spotlight.reg)
 
 
 ## Start Menu & Search
