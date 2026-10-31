@@ -68,14 +68,16 @@ You can also manually restore the pinned apps in your Start Menu using the backu
 
 <summary>Click here for instructions</summary>
 
-1. Open Windows Explorer
-2. Copy and paste the path below into the addressbar to navigate to the correct folder: 
+1. Open File Explorer and navigate to:
 ```
 %localappdata%\Packages\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\LocalState\
 ```
-3. In this folder you should see at least 2 files: `start2.bin` and `start2.bin.bak`. Rename the `start2.bin` file to something else, like `start2.bin.old`
-4. Next, copy and paste the `start2.bin.bak` file inside the folder to duplicate it and name the copy `start2.bin`
-5. Lastly sign out of your user account or restart your PC. After logging back in your old start menu layout should be back!
+2. Find the backup you want to restore. Backups are named `Win11Debloat-StartBackup-yyyyMMdd_HHmmss.bak`, where the timestamp indicates when the backup was created. For example: `Win11Debloat-StartBackup-20261031_143000.bak`.
+3. If `start2.bin` exists, rename it to an unused name, such as `start2.bin.old`.
+4. Copy your chosen backup within the same folder and rename the copy to `start2.bin`. Keep the original backup intact.
+5. Sign out and back in, or restart your PC, to load the restored layout.
+
+</details>
 
 </details>
 
