@@ -152,7 +152,7 @@ This would look something like this:
 }
 ```
 
-For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Assets/Features.json). 
+For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Config/Features.json). 
 
 ## Changing the default app selection
 
