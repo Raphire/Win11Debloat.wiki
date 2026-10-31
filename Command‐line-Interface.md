@@ -1,3 +1,7 @@
+This information was automatically generated from `Win11Debloat.ps1` and `Config/Features.json` on 2026-10-31.
+
+## Introduction
+
 Win11Debloat offers a powerful command-line interface which allows you to access all of it's features right from the terminal. Basic operations like applying the defaults can be achieved through an interactive CLI menu, but it's also possible to apply changes directly without requiring any further user input. This opens up a lot of automation opportunities, which is explored in more detail [here](https://github.com/Raphire/Win11Debloat/wiki/Automation).
 #### CLI Menu
 
@@ -36,7 +40,7 @@ Both the quick and advanced launch methods support command-line parameters. A fu
 | -Silent | Suppresses all interactive prompts, so the script will run without requiring any user input. |
 | -SkipExplorerRestart | This prevents the script from restarting the Windows Explorer process after applying changes like it would normally do. This means that most of the changes made by Win11Debloat will not be applied until you manually restart or sign-out. |
 | -SkipRegistryBackup | Skip the automatic registry backup before applying changes. |
-| -Sysprep | Run the script in Sysprep mode. All changes will be applied to the Windows default user profile and will only affect new user accounts. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#sysprep-mode) for more details. |
+| -Sysprep | Run the script in Sysprep mode. User-specific changes will be applied to the Windows default user profile for new accounts. Machine-wide changes affect all users. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#sysprep-mode) for more details. |
 | -User `<USERNAME>` | This allows you to specify what user the script should apply changes to, instead of the currently logged in user. This user must have logged on at least once, and cannot be logged in at the time the script is run. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#running-as-another-user) for more details. |
 
 ### Preset and configuration parameters
