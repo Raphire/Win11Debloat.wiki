@@ -35,93 +35,93 @@ You can apply the default settings quickly by selecting **Default Mode** in the 
 
 | Name | Description | App ID |
 | --- | --- | --- |
-| Clipchamp.Clipchamp |  | Clipchamp.Clipchamp |
-| Microsoft.3DBuilder |  | Microsoft.3DBuilder |
-| Microsoft.549981C3F5F10 |  | Microsoft.549981C3F5F10 |
-| Microsoft.BingFinance |  | Microsoft.BingFinance |
-| Microsoft.BingFoodAndDrink |  | Microsoft.BingFoodAndDrink |
-| Microsoft.BingHealthAndFitness |  | Microsoft.BingHealthAndFitness |
-| Microsoft.BingNews |  | Microsoft.BingNews |
-| Microsoft.BingSports |  | Microsoft.BingSports |
-| Microsoft.BingTranslator |  | Microsoft.BingTranslator |
-| Microsoft.BingTravel |  | Microsoft.BingTravel |
-| Microsoft.BingWeather |  | Microsoft.BingWeather |
-| Microsoft.Getstarted |  | Microsoft.Getstarted |
-| Microsoft.Messaging |  | Microsoft.Messaging |
-| Microsoft.Microsoft3DViewer |  | Microsoft.Microsoft3DViewer |
-| Microsoft.MicrosoftJournal |  | Microsoft.MicrosoftJournal |
-| Microsoft.MicrosoftOfficeHub |  | Microsoft.MicrosoftOfficeHub |
-| Microsoft.MicrosoftPowerBIForWindows |  | Microsoft.MicrosoftPowerBIForWindows |
-| Microsoft.MicrosoftSolitaireCollection |  | Microsoft.MicrosoftSolitaireCollection |
-| Microsoft.MicrosoftStickyNotes |  | Microsoft.MicrosoftStickyNotes |
-| Microsoft.MixedReality.Portal |  | Microsoft.MixedReality.Portal |
-| Microsoft.NetworkSpeedTest |  | Microsoft.NetworkSpeedTest |
-| Microsoft.Office.OneNote |  | Microsoft.Office.OneNote |
-| Microsoft.Office.Sway |  | Microsoft.Office.Sway |
-| Microsoft.OneConnect |  | Microsoft.OneConnect |
-| Microsoft.PCManager, Microsoft.MicrosoftPCManager |  | Microsoft.PCManager, Microsoft.MicrosoftPCManager |
-| Microsoft.PowerAutomateDesktop |  | Microsoft.PowerAutomateDesktop |
-| Microsoft.Print3D |  | Microsoft.Print3D |
-| Microsoft.SkypeApp |  | Microsoft.SkypeApp |
-| Microsoft.Todos |  | Microsoft.Todos |
-| Microsoft.Windows.AIHub |  | Microsoft.Windows.AIHub |
-| Microsoft.Windows.DevHome |  | Microsoft.Windows.DevHome |
-| Microsoft.WindowsAlarms |  | Microsoft.WindowsAlarms |
-| Microsoft.WindowsFeedbackHub |  | Microsoft.WindowsFeedbackHub |
-| Microsoft.WindowsMaps |  | Microsoft.WindowsMaps |
-| Microsoft.WindowsSoundRecorder |  | Microsoft.WindowsSoundRecorder |
-| Microsoft.XboxApp |  | Microsoft.XboxApp |
-| Microsoft.ZuneVideo |  | Microsoft.ZuneVideo |
-| MicrosoftCorporationII.MicrosoftFamily |  | MicrosoftCorporationII.MicrosoftFamily |
-| MicrosoftCorporationII.QuickAssist |  | MicrosoftCorporationII.QuickAssist |
-| MicrosoftTeams |  | MicrosoftTeams |
-| MSTeams |  | MSTeams |
+| 3D Builder | Basic 3D modeling software (discontinued) | Microsoft.3DBuilder |
+| 3D Viewer | Viewer for 3D models (discontinued) | Microsoft.Microsoft3DViewer |
+| Clock | App for alarms, timers, stopwatch, and focus sessions | Microsoft.WindowsAlarms |
+| Copilot+ AI Hub | Explore AI features and apps for Copilot+ PCs | Microsoft.Windows.AIHub |
+| Cortana | Microsoft Cortana voice assistant (discontinued) | Microsoft.549981C3F5F10 |
+| Dev Home | Developer dashboard and tool configuration utility (discontinued) | Microsoft.Windows.DevHome |
+| Family | App for managing family screen time, content filters, and activity reports | MicrosoftCorporationII.MicrosoftFamily |
+| Feedback Hub | App for providing feedback to Microsoft on Windows | Microsoft.WindowsFeedbackHub |
+| Journal | Take handwritten notes and draw sketches with a digital pen | Microsoft.MicrosoftJournal |
+| Maps | Maps and navigation app (discontinued) | Microsoft.WindowsMaps |
+| Microsoft 365 Copilot | AI chat, content creation, file search, and access to Microsoft 365 apps | Microsoft.MicrosoftOfficeHub |
+| Microsoft Clipchamp | Create and edit videos with trimming, captions, and audio | Clipchamp.Clipchamp |
+| Microsoft Teams (New) | Chat, calls, and meetings for work, school, and personal accounts | MSTeams |
+| Microsoft Teams (Old) | Legacy Teams client for personal chats and calls | MicrosoftTeams |
+| Microsoft To Do | To-do list and task management app | Microsoft.Todos |
+| Microsoft Translator | Translation app from Microsoft (discontinued) | Microsoft.BingTranslator |
+| Mixed Reality Portal | Portal for Windows Mixed Reality headsets (deprecated) | Microsoft.MixedReality.Portal |
+| Mobile Plans | Choose a mobile data plan for a compatible PC with a supported SIM | Microsoft.OneConnect |
+| Money | Finance news and tracking app from Microsoft | Microsoft.BingFinance |
+| Movies & TV | App for playing purchased video content (new rentals and purchases have been discontinued) | Microsoft.ZuneVideo |
+| MSN Food & Drink | Recipes and food news (discontinued) | Microsoft.BingFoodAndDrink |
+| MSN Health & Fitness | Health and fitness tracking/news (discontinued) | Microsoft.BingHealthAndFitness |
+| MSN Sports | Sports news and scores (discontinued) | Microsoft.BingSports |
+| MSN Travel | Travel planning and news (discontinued) | Microsoft.BingTravel |
+| Network Speed Test | Measure download and upload speeds and network latency | Microsoft.NetworkSpeedTest |
+| News | Personalized news feeds and breaking-news alerts | Microsoft.BingNews |
+| OneNote for Windows 10 | Digital note-taking app (Universal Windows Platform version; discontinued) | Microsoft.Office.OneNote |
+| Operator messages | Receive data-plan and billing SMS on cellular-capable PCs; cannot send messages | Microsoft.Messaging |
+| PC Manager | Microsoft PC Manager system cleanup and optimization tool (often preinstalled) | Microsoft.PCManager, Microsoft.MicrosoftPCManager |
+| Power Automate | Automate repetitive PC tasks with desktop workflows | Microsoft.PowerAutomateDesktop |
+| Power BI | Business analytics service client (discontinued) | Microsoft.MicrosoftPowerBIForWindows |
+| Print 3D | Prepare 3D models for printing (deprecated) | Microsoft.Print3D |
+| Quick Assist | Screen sharing and remote control for PC troubleshooting | MicrosoftCorporationII.QuickAssist |
+| Skype | Skype communication app, Universal Windows Platform version (discontinued) | Microsoft.SkypeApp |
+| Solitaire & Casual Games | Collection of solitaire card games | Microsoft.MicrosoftSolitaireCollection |
+| Sound Recorder | Record and play audio from a microphone | Microsoft.WindowsSoundRecorder |
+| Sticky Notes | Create desktop notes and sync them across devices | Microsoft.MicrosoftStickyNotes |
+| Sway | Create and share interactive presentations, reports, and stories | Microsoft.Office.Sway |
+| Tips | Tips and guides for using Windows features (deprecated) | Microsoft.Getstarted |
+| Weather | Weather forecast app from Microsoft | Microsoft.BingWeather |
+| Xbox Console Companion | Old Xbox Console Companion App (discontinued) | Microsoft.XboxApp |
 
 ### Third-party Apps
 
 | Name | Description | App ID |
 | --- | --- | --- |
-| 4DF9E0F8.Netflix |  | 4DF9E0F8.Netflix |
-| ACGMediaPlayer |  | ACGMediaPlayer |
-| ActiproSoftwareLLC |  | ActiproSoftwareLLC |
-| AdobeSystemsIncorporated.AdobePhotoshopExpress |  | AdobeSystemsIncorporated.AdobePhotoshopExpress |
-| Amazon.com.Amazon |  | Amazon.com.Amazon |
-| AmazonVideo.PrimeVideo |  | AmazonVideo.PrimeVideo |
-| Asphalt8Airborne |  | Asphalt8Airborne |
-| AutodeskSketchBook |  | AutodeskSketchBook |
-| BytedancePte.Ltd.TikTok |  | BytedancePte.Ltd.TikTok |
-| CaesarsSlotsFreeCasino |  | CaesarsSlotsFreeCasino |
-| COOKINGFEVER |  | COOKINGFEVER |
-| CyberLinkMediaSuiteEssentials |  | CyberLinkMediaSuiteEssentials |
-| Disney.37853FC22B2CE |  | Disney.37853FC22B2CE |
-| DisneyMagicKingdoms |  | DisneyMagicKingdoms |
-| DrawboardPDF |  | DrawboardPDF |
-| Duolingo-LearnLanguagesforFree |  | Duolingo-LearnLanguagesforFree |
-| FACEBOOK.FACEBOOK |  | FACEBOOK.FACEBOOK |
-| Facebook.Instagram |  | Facebook.Instagram |
-| FarmVille2CountryEscape |  | FarmVille2CountryEscape |
-| flaregamesGmbH.RoyalRevolt |  | flaregamesGmbH.RoyalRevolt |
-| Flipboard |  | Flipboard |
-| HiddenCity |  | HiddenCity |
-| HULULLC.HULUPLUS |  | HULULLC.HULUPLUS |
-| iHeartRadio |  | iHeartRadio |
-| king.com.BubbleWitch3Saga |  | king.com.BubbleWitch3Saga |
-| king.com.CandyCrushSaga |  | king.com.CandyCrushSaga |
-| king.com.CandyCrushSodaSaga |  | king.com.CandyCrushSodaSaga |
-| LinkedInforWindows |  | LinkedInforWindows |
-| MarchofEmpires |  | MarchofEmpires |
-| NYTCrossword |  | NYTCrossword |
-| OneCalendar |  | OneCalendar |
-| PandoraMediaInc |  | PandoraMediaInc |
-| PhototasticCollage |  | PhototasticCollage |
-| PicsArt-PhotoStudio |  | PicsArt-PhotoStudio |
-| PolarrPhotoEditorAcademicEdition |  | PolarrPhotoEditorAcademicEdition |
-| Sidia.LiveWallpaper |  | Sidia.LiveWallpaper |
-| SlingTV |  | SlingTV |
-| SpotifyAB.SpotifyMusic |  | SpotifyAB.SpotifyMusic |
-| TuneInRadio |  | TuneInRadio |
-| WinZipUniversal |  | WinZipUniversal |
-| XP9CXNGPPJ97XX |  | XP9CXNGPPJ97XX |
+| ACG Player | Play local audio and video with subtitles and DLNA streaming | ACGMediaPlayer |
+| Actipro apps (Code Writer) | Actipro apps, including the Code Writer text and code editor | ActiproSoftwareLLC |
+| Adobe Express Photos | Edit photos, remove objects and backgrounds, and annotate screenshots | AdobeSystemsIncorporated.AdobePhotoshopExpress |
+| Amazon | Amazon shopping app | Amazon.com.Amazon |
+| Asphalt 8: Airborne | Arcade racing with cars, motorcycles, and multiplayer races | Asphalt8Airborne |
+| Autodesk SketchBook | Legacy Autodesk drawing and sketching app (discontinued) | AutodeskSketchBook |
+| Bubble Witch 3 Saga | Bubble-shooting puzzle game with magical challenges | king.com.BubbleWitch3Saga |
+| Caesars Casino - Casino Slots Game | Casino slot machine game | CaesarsSlotsFreeCasino |
+| Candy Crush Saga | Match-three candy puzzle game | king.com.CandyCrushSaga |
+| Candy Crush Soda Saga | Match-three candy puzzles with soda-themed levels and game modes | king.com.CandyCrushSodaSaga |
+| Cooking Fever | Cooking and restaurant time-management game | COOKINGFEVER |
+| CyberLink Media Suite | Multimedia software suite (often preinstalled by OEMs) | CyberLinkMediaSuiteEssentials |
+| Disney Magic Kingdoms | Disney theme park building game | DisneyMagicKingdoms |
+| Disney+ | Disney+ streaming service app | Disney.37853FC22B2CE |
+| Drawboard PDF | View, edit, and annotate PDF documents with a pen, touch, or mouse | DrawboardPDF |
+| Duolingo | Language learning app | Duolingo-LearnLanguagesforFree |
+| Facebook | Facebook social media app | FACEBOOK.FACEBOOK |
+| FarmVille 2: Country Escape | Farming simulation game | FarmVille2CountryEscape |
+| Flipboard | News and social network aggregator styled as a magazine | Flipboard |
+| Hidden City: Hidden Object Adventure | Hidden object puzzle adventure game | HiddenCity |
+| Hulu | Hulu streaming service app | HULULLC.HULUPLUS |
+| iHeart: Radio, Music, Podcasts | Stream live radio, music, and podcasts | iHeartRadio |
+| Instagram | Instagram social media app | Facebook.Instagram |
+| LinkedIn | LinkedIn professional networking app | LinkedInforWindows |
+| March of Empires | Strategy game | MarchofEmpires |
+| Microsoft Copilot | AI assistant for answering questions, drafting text, and generating images | XP9CXNGPPJ97XX |
+| Netflix | Netflix streaming service app | 4DF9E0F8.Netflix |
+| NYT Crossword | New York Times crossword puzzle app | NYTCrossword |
+| One Calendar | View and manage calendars from multiple accounts in one place | OneCalendar |
+| Pandora | Pandora music streaming app | PandoraMediaInc |
+| Phototastic Collage | Photo collage creation app | PhototasticCollage |
+| Picsart - Photo Studio | Photo editing and creative app | PicsArt-PhotoStudio |
+| Polarr Pro Photo Editor | Edit photos with filters, color adjustments, and selective masks | PolarrPhotoEditorAcademicEdition |
+| Prime Video | Amazon Prime Video streaming service app | AmazonVideo.PrimeVideo |
+| Royal Revolt! / Royal Revolt 2 | Lead troops and cast spells to conquer castles in action strategy battles | flaregamesGmbH.RoyalRevolt |
+| Samsung Live Wallpaper | Static and animated wallpapers for Samsung Galaxy Books | Sidia.LiveWallpaper |
+| Sling TV | Live TV streaming service app | SlingTV |
+| Spotify | Stream music and podcasts and manage playlists | SpotifyAB.SpotifyMusic |
+| TikTok | TikTok short-form video app | BytedancePte.Ltd.TikTok |
+| TuneIn Radio | Stream live radio, sports, news, and podcasts | TuneInRadio |
+| WinZip Universal | File compression and extraction utility (Universal Windows Platform version) | WinZipUniversal |
 
 ## Changing the default settings
 
