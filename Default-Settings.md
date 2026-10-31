@@ -4,27 +4,28 @@ You can apply the default settings quickly by selecting **Default Mode** in the 
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults
 ```
-  
+
 ## Default tweaks
 
 > [!TIP]
 > You can modify the default settings by editing the `DefaultSettings.json` in the `Config` folder. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings#changing-the-default-settings) for more info.
 
-- Disable telemetry, diagnostic data, activity history, app-launch tracking & targeted ads.
-- Disable tips, tricks, suggestions & ads across Windows.
-- Disable ads, suggestions and the MSN news feed in Microsoft Edge.
-- Disable & remove Bing web search, Bing AI and Cortana from Windows search.
-- Disable Microsoft Store app suggestions in Windows search. (W11 only)
-- Disable & remove Microsoft Copilot.
-- Disable Windows Recall. (W11 only)
-- Disable Click to Do, AI text & image analysis tool. (W11 only)
-- Prevent AI service (WSAIFabricSvc) from starting automatically. (W11 only)
-- Disable widgets on the taskbar & lockscreen.
-- Hide the Chat (meet now) icon from the taskbar. (W10 only)
-- Disable the Drag Tray for sharing & moving files. (W11 only)
-- Show file extensions for known file types.
-- Hide the 3D objects folder under 'This pc' from File Explorer. (W10 only)
-- Disable network connectivity during Modern Standby to reduce battery drain, if supported. (W11 only)
+- Create a system restore point
+- Disable telemetry, tracking & targeted ads
+- Disable tips, tricks & suggested content throughout Windows
+- Disable ads, suggestions and newsfeed in Edge
+- Disable tips & tricks on the lock screen
+- Disable Bing web search & Copilot integration in search
+- Disable Microsoft Store app suggestions in search (Requires Windows build >= 22621)
+- Disable Microsoft Copilot (Requires Windows build >= 22621)
+- Disable Windows Recall (Requires Windows build >= 22621)
+- Disable Click To Do, AI text & image analysis (Requires Windows build >= 22621)
+- Prevent AI service from starting automatically (Requires Windows build >= 22621)
+- Disable widgets on the taskbar & lock screen
+- Hide Chat (meet now) icon on the taskbar (Requires Windows build <= 22621)
+- Show file extensions for known file types
+- Hide '3D objects' folder under 'This PC' (Requires Windows build <= 21999)
+- Disable Modern Standby network connectivity (Requires Windows build >= 22000)
 
 ## Default app selection
 
@@ -152,7 +153,7 @@ This would look something like this:
 }
 ```
 
-For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Config/Features.json). 
+For a full list of all supported settings, please refer to the `Features.json` file found [here](https://github.com/Raphire/Win11Debloat/blob/master/Config/Features.json).
 
 ## Changing the default app selection
 
