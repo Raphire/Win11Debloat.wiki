@@ -42,7 +42,7 @@ Both the quick and advanced launch methods support command-line parameters. A fu
 | -SkipRegistryBackup | Skip the automatic registry backup before applying changes. |
 | -Sysprep | Run the script in Sysprep mode. User-specific changes will be applied to the Windows default user profile for new accounts. Machine-wide changes affect all users. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#sysprep-mode) for more details. |
 | -User `<USERNAME>` | This allows you to specify what user the script should apply changes to, instead of the currently logged in user. This user must have logged on at least once, and cannot be logged in at the time the script is run. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Advanced-Features#running-as-another-user) for more details. |
-| -WhatIf | Preview the changes that would be made without applying the selected tweaks or removing apps. |
+| -WhatIf | Preview the changes that would be made by the script, without actually applying the selected tweaks or removing apps. |
 
 ### Preset and configuration parameters
 
