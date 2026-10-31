@@ -33,7 +33,7 @@ Example:
 
 ## Sysprep Mode
 
-Sysprep Mode applies user-specific changes to the Windows default user profile, this ensures that any new user accounts created after running the script will automatically inherit all of the changes.
+Sysprep Mode applies user-specific changes to the Windows default user profile. This ensures that any new user accounts created after running the script will automatically inherit all of the changes.
 
 > [!NOTE]
 > Because of technical limitations some of the changes made in Sysprep Mode will only be applied after a new user logs in for the first time. This means that these changes will not be visible until the user logs out and back in again.
