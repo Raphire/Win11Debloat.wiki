@@ -1,3 +1,5 @@
+This information was automatically generated from `Config/Features.json`, `Config/DefaultSettings.json` and `Config/Apps.json` on 2026-10-31.
+
 Win11Debloat can remove a wide variety of applications from your PC, be it apps from Microsoft, OEMs such as HP, or third parties such as TikTok. The script uses Windows' built-in package management tools [Appx](https://learn.microsoft.com/en-us/powershell/module/appx/) and [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) for app removal.
 
 ## Supported apps
@@ -176,14 +178,14 @@ Win11Debloat includes the option to remove apps through the command-line, instea
 > [!IMPORTANT]
 > Please note that the app names supplied with the `-Apps` have to match the `AppId` of the app as it's written in the `Apps.json` file. Any apps that are not found in the `Apps.json` file will not be uninstalled, to prevent accidental removal of the wrong app.
 
-Example of removing the `Phone Link` and `Cross Device Experience` apps: 
+Example of removing the `Phone Link` and `Cross Device Experience` apps:
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveApps -Apps "Microsoft.YourPhone,MicrosoftWindows.CrossDevice"
 ```
 
-It's also possible to remove certain subsets of apps, such as removing gaming-related apps and HP specific apps. 
+It's also possible to remove certain subsets of apps, such as removing gaming-related apps and HP specific apps.
 
-Example of removing gaming-related apps: 
+Example of removing gaming-related apps:
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RemoveGamingApps
 ```
@@ -195,13 +197,14 @@ By default, Win11Debloat will remove apps for all users. It is however possible 
 
 Below is a table with all parameters related to app removal that are supported by the script. On [this page](https://github.com/Raphire/Win11Debloat/wiki/Command%E2%80%90line-Interface#parameters) you can find a complete list of all supported parameters.
 
-|          Parameter           | Description                                                                                                                                                                                                                                                                                                                                  |
-| :--------------------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|       -AppRemovalTarget `<USERNAME>`       | This allows you specify for which user(s) apps are removed. It's also possible to enter `AllUsers` or `CurrentUser` to remove apps for all users or the current user respectively. If this parameter is omitted, apps will be removed for all users. If you specify a specific user, the user must have logged on at least once.                                   |
-|         -RemoveApps          | Remove the apps specified with the `-Apps` parameter. If the `-Apps` parameter is omitted the default selection of apps is removed.                                                                                                                                                                                                          |
-|        -Apps `<APPS>`        | The selection of apps to remove, specified as a comma separated list. If the `-Apps` parameter is omitted the default selection of apps is removed. Example usage: `-RemoveApps -Apps "Microsoft.OneDrive,Microsoft.Whiteboard"`                                                                                                             |
-|      -RemoveGamingApps       | Remove the Xbox App and Xbox Gamebar.                                                                                                                                                                                                                                                                                                        |
-|        -RemoveHPApps         | Remove preinstalled HP apps.                                                                                                                                                                                                                                                                                                                 |
+| Parameter | Description |
+| :---: | --- |
+| -AppRemovalTarget `<USERNAME>` | This allows you specify for which user(s) apps are removed. It's also possible to enter `AllUsers` or `CurrentUser` to remove apps for all users or the current user respectively. If this parameter is omitted, apps will be removed for all users. If you specify a specific user, the user must have logged on at least once. |
+| -Apps `<APPS>` | The selection of apps to remove, specified as a comma separated list. If the `-Apps` parameter is omitted the default selection of apps is removed. Example usage: `-RemoveApps -Apps "Microsoft.OneDrive,Microsoft.Whiteboard"` |
+| -ForceRemoveEdge | Forcefully remove Microsoft Edge, this option leaves Core, WebView and Update components installed for compatibility. NOT RECOMMENDED! |
+| -RemoveApps | Remove the apps specified with the `-Apps` parameter. If the `-Apps` parameter is omitted the default selection of apps is removed. |
+| -RemoveGamingApps | Remove the Xbox App and Xbox Game Bar. |
+| -RemoveHPApps | Remove preinstalled HP apps. Click [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal#hp-apps) for a full list. |
 
 **Gaming apps**
 
@@ -209,9 +212,9 @@ Below is a table with all parameters related to app removal that are supported b
   <summary>Click to see what apps are removed when using the `-RemoveGamingApps` parameter</summary>
   <blockquote>
 
-    - Microsoft.GamingApp (Modern Xbox Gaming App, required for installing some games)
-    - Microsoft.XboxGameOverlay (Game overlay, required for some games)
-    - Microsoft.XboxGamingOverlay (Game overlay, required for some games)
+    - Microsoft.GamingApp
+    - Microsoft.XboxGameOverlay
+    - Microsoft.XboxGamingOverlay
 </blockquote>
 </details>
 
