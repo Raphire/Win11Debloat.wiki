@@ -33,7 +33,7 @@ Example:
 
 ## Sysprep Mode
 
-Sysprep Mode in Win11Debloat lets you apply changes to the default user profile of your Windows installation. This ensures that any new user accounts created after running the script will automatically have all of the changes applied to it. 
+Sysprep Mode applies user-specific changes to the Windows default user profile, this ensures that any new user accounts created after running the script will automatically have all of the changes applied to it.  Machine-wide changes affect all users.
 
 > [!NOTE]
 > Because of technical limitations some of the changes made in Sysprep Mode will only be applied after a new user logs in for the first time. This means that these changes will not be visible until the user logs out and back in again.
