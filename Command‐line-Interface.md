@@ -47,7 +47,7 @@ Both the quick and advanced launch methods support command-line parameters. A fu
 
 | Parameter | Description |
 | :---: | --- |
-| -Config `<PATH>` | Run the script with the settings from the provided config file. A config file can currently only be generated through the graphical interface. See [Importing & Exporting Configuration](https://github.com/Raphire/Win11Debloat/wiki/Importing-&-Exporting-Configuration) for more details. |
+| -Config `<PATH>` | Run the script with the settings from the provided config file. A config file can currently only be generated through the graphical interface. [Click here](https://github.com/Raphire/Win11Debloat/wiki/Importing-&-Exporting-Configuration) for more details. |
 | -RunDefaults | Run the script with the [default settings](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings), including removing the default selection of apps. |
 | -RunDefaultsLite | Run the script with the [default settings](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings), but without removing any apps. |
 | -RunSavedSettings | Run the script with the settings from last time. These settings are saved to and read from `%LOCALAPPDATA%\Win11Debloat\LastUsedSettings.json`. If LOCALAPPDATA is unavailable, this file is stored in the script directory. |
