@@ -1,4 +1,4 @@
-This information was automatically generated from `Config/Features.json` on 2026-08-24.
+This information was automatically generated from `Config/Features.json` on 2026-10-31.
 
 ## App Removal
 
@@ -30,19 +30,6 @@ Registry files:
 
 - **Apply:** [Disable_Windows_Suggestions.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Windows_Suggestions.reg)
 - **Undo:** [Enable_Windows_Suggestions.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Windows_Suggestions.reg)
-
-
-### Disable Windows Notifications (From apps and other senders)
-
-Disables native Windows notifications from apps and other senders, this includes notifications from apps like Discord, WhatsApp, Teams, and Slack.
-
-Parameter: 
-`-DisableNotifications`
-
-Registry files:
-
-- **Apply:** [Disable_Notifications.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Notifications.reg)
-- **Undo:** [Enable_Notifications.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Notifications.reg)
 
 
 ### Disable Windows location services & app location access
@@ -189,6 +176,21 @@ Registry files:
 *Requires Windows build >= 22621*
 
 
+### Disable AI features in Google Chrome
+
+Disables Google Chrome's built-in AI tools and integrations, including Gemini, AI search & suggestions, writing assistance, autofill and more. It also removes local AI models. This feature uses policies, which will lock down certain settings.
+
+Parameter: 
+`-DisableChromeAI`
+
+Registry files:
+
+- **Apply:** [Disable_Chrome_AI_Features.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Chrome_AI_Features.reg)
+- **Undo:** [Enable_Chrome_AI_Features.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Chrome_AI_Features.reg)
+
+*Requires Windows build >= 22621*
+
+
 ### Disable AI features in Paint
 
 This will turn off AI features in Paint, such as the AI-powered image generation and editing tools. This feature uses policies, which will lock down certain settings.
@@ -221,19 +223,17 @@ Registry files:
 
 ## System
 
-### Disable 'Drag Tray' for sharing & moving files
+### Disable Windows system and app notifications
 
-The Drag Tray is a new feature for sharing & moving files in Windows 11, it appears at the top of the screen when dragging files.
+Disables native Windows system and app notifications, this includes notifications from apps like Discord, WhatsApp, Teams, and Slack.
 
 Parameter: 
-`-DisableDragTray`
+`-DisableNotifications`
 
 Registry files:
 
-- **Apply:** [Disable_Share_Drag_Tray.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Share_Drag_Tray.reg)
-- **Undo:** [Enable_Share_Drag_Tray.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Share_Drag_Tray.reg)
-
-*Requires Windows build >= 26200*
+- **Apply:** [Disable_Notifications.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Notifications.reg)
+- **Undo:** [Enable_Notifications.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Notifications.reg)
 
 
 ### Use classic Windows 10 context menu style
@@ -363,6 +363,19 @@ Registry files:
 
 - **Apply:** [Prevent_Auto_Reboot.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Prevent_Auto_Reboot.reg)
 - **Undo:** [Allow_Auto_Reboot.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Allow_Auto_Reboot.reg)
+
+
+### Disable driver updates through Windows Update
+
+Prevents Windows from automatically downloading and installing driver updates via regular Windows quality updates. Windows can still automatically install drivers for new devices. Drivers included in security, critical, or feature updates may still be installed.
+
+Parameter: 
+`-DisableDriverUpdates`
+
+Registry files:
+
+- **Apply:** [Disable_Driver_Updates.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Driver_Updates.reg)
+- **Undo:** [Enable_Driver_Updates.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Driver_Updates.reg)
 
 
 ### Disable sharing downloaded updates with other PCs
@@ -743,7 +756,7 @@ Registry files:
 
 ### Hide 'Home' from navigation pane
 
-Hides the 'Home' section from the File Explorer navigation pane.
+Hides the 'Home' section from the File Explorer navigation pane. Warning: This may prevent Quick access links from updating until you restart your PC or Windows Explorer.
 
 Parameter: 
 `-HideHome`
