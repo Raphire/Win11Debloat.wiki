@@ -26,7 +26,7 @@ It is not currently possible to export a configuration via the command-line inte
 > Importing a configuration does not immediately apply any changes. It only updates the selection in the interface, so you can review and adjust it before applying the changes.
 
 1. Launch Win11Debloat.
-2. Open the script menu in the top left and click **Import config**.
+2. Open the script menu in the top right and click **Import config**.
 3. An open dialog appears. Browse to the config file you wish to import.
 4. The **Import Configuration** window appears, listing the same three categories as the export window. Each category shows a summary of the settings included in the config. Any category that isn't present in the file is greyed out.
 5. Tick the categories you wish to import and click **Import Settings**.
