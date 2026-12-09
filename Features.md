@@ -1,5 +1,3 @@
-This information was automatically generated from `Config/Features.json` on 2026-10-31.
-
 ## App Removal
 
 Win11Debloat can remove a wide variety of applications from your PC. You can find more information about app removal [here](https://github.com/Raphire/Win11Debloat/wiki/App-Removal).
@@ -10,7 +8,7 @@ Win11Debloat can remove a wide variety of applications from your PC. You can fin
 
 This setting disables telemetry, diagnostic data collection, activity history, app-launch tracking, targeted ads and more. It limits the data that is sent to Microsoft about your device and usage. If you are a Windows Insider, updates may be blocked until optional diagnostic data collection is turned back on.
 
-Parameter: 
+Parameter:
 `-DisableTelemetry`
 
 Registry files:
@@ -21,9 +19,9 @@ Registry files:
 
 ### Disable tips, tricks & suggested content throughout Windows
 
-This setting removes many annoying distractions from Windows. This includes things like notifications, reminders and sync provider ads. It also prevents automated installation of suggested apps.
+This setting removes many annoying distractions from Windows. This includes things like notifications, reminders, ads and other interruptions. It also prevents automated installation of suggested apps.
 
-Parameter: 
+Parameter:
 `-DisableSuggestions`
 
 Registry files:
@@ -36,7 +34,7 @@ Registry files:
 
 This will turn off Windows Location Services and deny apps access to your location. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableLocationServices`
 
 Registry files:
@@ -49,7 +47,7 @@ Registry files:
 
 This will turn off the 'Find My Device' feature, which periodically sends your device's location to Microsoft. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableFindMyDevice`
 
 Registry files:
@@ -62,7 +60,7 @@ Registry files:
 
 This will turn off the lockscreen spotlight option and disable the tips, tricks and fun facts that appear on the lock screen.
 
-Parameter: 
+Parameter:
 `-DisableLockscreenTips`
 
 Registry files:
@@ -75,7 +73,7 @@ Registry files:
 
 This will turn off various distractions from Microsoft Edge such as ads, suggestions and the MSN news feed. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableEdgeAds`
 
 Registry files:
@@ -88,7 +86,7 @@ Registry files:
 
 This will turn off the Microsoft 365 Copilot ads that appear in the Settings Home page.
 
-Parameter: 
+Parameter:
 `-DisableSettings365Ads`
 
 Registry files:
@@ -105,7 +103,7 @@ Registry files:
 
 This will disable and uninstall Microsoft Copilot, Windows' built-in AI assistant.
 
-Parameter: 
+Parameter:
 `-DisableCopilot`
 
 Registry files:
@@ -120,7 +118,7 @@ Registry files:
 
 This will disable Windows Recall, an AI-powered feature that provides quick access to recently used files, apps and activities. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableRecall`
 
 Registry files:
@@ -131,26 +129,11 @@ Registry files:
 *Requires Windows build >= 22621*
 
 
-### Disable Click To Do, AI text & image analysis
-
-This will disable Click To Do, which provides AI-powered text and image analysis features in Windows. This feature uses policies, which will lock down certain settings.
-
-Parameter: 
-`-DisableClickToDo`
-
-Registry files:
-
-- **Apply:** [Disable_Click_to_Do.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Click_to_Do.reg)
-- **Undo:** [Enable_Click_to_Do.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Click_to_Do.reg)
-
-*Requires Windows build >= 22621*
-
-
 ### Prevent AI service from starting automatically
 
 This will set the WSAIFabricSvc service to manual startup, preventing the service from starting automatically with Windows.
 
-Parameter: 
+Parameter:
 `-DisableAISvcAutoStart`
 
 Registry files:
@@ -165,7 +148,7 @@ Registry files:
 
 This will turn off AI features in Microsoft Edge, such as the AI-powered sidebar and Copilot features. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableEdgeAI`
 
 Registry files:
@@ -180,7 +163,7 @@ Registry files:
 
 Disables Google Chrome's built-in AI tools and integrations, including Gemini, AI search & suggestions, writing assistance, autofill and more. It also removes local AI models. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableChromeAI`
 
 Registry files:
@@ -195,7 +178,7 @@ Registry files:
 
 This will turn off AI features in Paint, such as the AI-powered image generation and editing tools. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisablePaintAI`
 
 Registry files:
@@ -210,7 +193,7 @@ Registry files:
 
 This will turn off AI features in Notepad, such as the AI-powered writing suggestions. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableNotepadAI`
 
 Registry files:
@@ -227,7 +210,7 @@ Registry files:
 
 Disables native Windows system and app notifications, this includes notifications from apps like Discord, WhatsApp, Teams, and Slack.
 
-Parameter: 
+Parameter:
 `-DisableNotifications`
 
 Registry files:
@@ -240,7 +223,7 @@ Registry files:
 
 This will restore the classic Windows 10 style context menu, which is normally hidden behind the 'Show more options' entry in the new Windows 11 context menu.
 
-Parameter: 
+Parameter:
 `-RevertContextMenu`
 
 Registry files:
@@ -255,7 +238,7 @@ Registry files:
 
 This will disable mouse acceleration which is enabled by default in Windows. This makes mouse movement more consistent and predictable.
 
-Parameter: 
+Parameter:
 `-DisableMouseAcceleration`
 
 Registry files:
@@ -268,7 +251,7 @@ Registry files:
 
 This will prevent the Sticky Keys dialog from appearing when you press the Shift key 5 times in a row.
 
-Parameter: 
+Parameter:
 `-DisableStickyKeys`
 
 Registry files:
@@ -283,7 +266,7 @@ Registry files:
 
 This will disable Storage Sense, which automatically frees up disk space by deleting temporary files, emptying the recycle bin and cleaning up files in the Downloads folder.
 
-Parameter: 
+Parameter:
 `-DisableStorageSense`
 
 Registry files:
@@ -294,11 +277,24 @@ Registry files:
 *Requires Windows build >= 22000*
 
 
+### Disable delayed launch of startup apps
+
+Disables the delay before Windows runs startup apps after you sign in, allowing them to start sooner. This can make Windows less responsive after sign-in on less powerful or older devices.
+
+Parameter:
+`-DisableStartupDelay`
+
+Registry files:
+
+- **Apply:** [Disable_Startup_Delay.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Startup_Delay.reg)
+- **Undo:** [Enable_Startup_Delay.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Startup_Delay.reg)
+
+
 ### Disable fast start-up
 
 Fast Start-up helps your PC start faster after shutdown by saving a system image to disk. Disabling Fast Start-up can help with certain issues, but may result in slightly longer boot times.
 
-Parameter: 
+Parameter:
 `-DisableFastStartup`
 
 Registry files:
@@ -311,7 +307,7 @@ Registry files:
 
 For devices that support it, Windows 11 automatically enables BitLocker device encryption. Disabling this will turn off automatic encryption of the device, but you can still manually enable BitLocker encryption if desired. Drives that are already encrypted with BitLocker will remain encrypted when this setting is applied.
 
-Parameter: 
+Parameter:
 `-DisableBitlockerAutoEncryption`
 
 Registry files:
@@ -326,7 +322,7 @@ Registry files:
 
 By default, devices that support Modern Standby maintain network connectivity while in sleep mode. Disabling network connectivity during Modern Standby can help save battery life.
 
-Parameter: 
+Parameter:
 `-DisableModernStandbyNetworking`
 
 Registry files:
@@ -343,7 +339,7 @@ Registry files:
 
 This will prevent your PC from being among the first to receive new non-security updates. Your PC will still receive these updates eventually.
 
-Parameter: 
+Parameter:
 `-DisableUpdateASAP`
 
 Registry files:
@@ -356,7 +352,7 @@ Registry files:
 
 This will prevent your PC from automatically restarting after updates while any user is signed in.
 
-Parameter: 
+Parameter:
 `-PreventUpdateAutoReboot`
 
 Registry files:
@@ -369,7 +365,7 @@ Registry files:
 
 Prevents Windows from automatically downloading and installing driver updates via regular Windows quality updates. Windows can still automatically install drivers for new devices. Drivers included in security, critical, or feature updates may still be installed.
 
-Parameter: 
+Parameter:
 `-DisableDriverUpdates`
 
 Registry files:
@@ -382,7 +378,7 @@ Registry files:
 
 This will prevent your PC from sharing downloaded updates with other PCs on the local network or on the internet. This also prevents your PC from downloading updates from other PCs.
 
-Parameter: 
+Parameter:
 `-DisableDeliveryOptimization`
 
 Registry files:
@@ -391,11 +387,11 @@ Registry files:
 - **Undo:** [Enable_Delivery_Optimization.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Delivery_Optimization.reg)
 
 
-### Prevent Windows from auto-installing device companion apps
+### Prevent automatic installation of device & manufacturer apps
 
-Stops Windows from silently installing device companion apps via Windows Update when you connect certain devices, like monitors from LG and Alienware. These devices will still work as expected, this only stops Windows Update from automatically installing additional apps without consent.
+Stops Windows from silently installing companion apps when you connect certain devices, like monitors or mice, and stops PC manufacturers from automatically installing their own software, like Armoury Crate or Lenovo Vantage. Your devices will still work as expected, and apps that are already installed are not removed. Some older devices may need their software installed manually, and anti-theft software built into some laptops will no longer work.
 
-Parameter: 
+Parameter:
 `-DisableDeviceAutoAppDownload`
 
 Registry files:
@@ -410,7 +406,7 @@ Registry files:
 
 This will set the app and system theme to dark mode.
 
-Parameter: 
+Parameter:
 `-EnableDarkMode`
 
 Registry files:
@@ -423,7 +419,7 @@ Registry files:
 
 This will disable transparency effects on Windows and interfaces. Which can help improve performance on older hardware.
 
-Parameter: 
+Parameter:
 `-DisableTransparency`
 
 Registry files:
@@ -436,7 +432,7 @@ Registry files:
 
 This will disable animations and some visual effects in Windows, which can make the interface feel snappier, especially on older hardware.
 
-Parameter: 
+Parameter:
 `-DisableAnimations`
 
 Registry files:
@@ -449,7 +445,7 @@ Registry files:
 
 This setting controls the Windows spotlight desktop background option. Keep the rotating wallpaper with or without the 'Learn about this picture' shortcut, or disable Windows spotlight entirely.
 
-Parameters: 
+Parameters:
 `-EnableDesktopSpotlight` `-HideDesktopSpotlightIcon` `-DisableDesktopSpotlight`
 
 Registry files:
@@ -458,46 +454,39 @@ Registry files:
 - **Hide 'Learn about this picture' shortcut**: [Hide_Desktop_Spotlight_Icon.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Desktop_Spotlight_Icon.reg)
 - **Disable Windows spotlight desktop background**: [Disable_Desktop_Spotlight.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Desktop_Spotlight.reg)
 
-
 ## Start Menu & Search
 
 ### Remove pinned apps from the start menu
 
 This setting allows you to quickly remove all pinned apps from the start menu.
 
-Parameters: 
+Parameters:
 `-ClearStart` `-ClearStartAllUsers`
 
 Registry files:
 
-- **Remove for the selected user**
-- **Remove for all users**
-
-*Requires Windows build >= 22621*
-
+- **Remove for the selected user** *(Requires Windows build >= 22621)*
+- **Remove for all users** *(Requires Windows build >= 22621)*
 
 ### Start menu 'All Apps' view
 
 This setting allows you to change the layout of the 'All Apps' section in the start menu, or hide it entirely. Hiding this section may make it harder to find installed apps on your system. This feature uses policies, which will lock down certain settings.
 
-Parameters: 
+Parameters:
 `-DisableStartAllApps` `-StartAllAppsCategory` `-StartAllAppsGrid` `-StartAllAppsList`
 
 Registry files:
 
-- **Hide**: [Disable_Start_All_Apps.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Start_All_Apps.reg)
-- **Category (Default)**: [Start_AllApps_Category.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_Category.reg)
-- **Grid**: [Start_AllApps_Grid.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_Grid.reg)
-- **List**: [Start_AllApps_List.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_List.reg)
-
-*Requires Windows build >= 26200*
-
+- **Hide**: [Disable_Start_All_Apps.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Start_All_Apps.reg) *(Requires Windows build >= 26200)*
+- **Category (Default)**: [Start_AllApps_Category.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_Category.reg) *(Requires Windows build >= 26200)*
+- **Grid**: [Start_AllApps_Grid.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_Grid.reg) *(Requires Windows build >= 26200)*
+- **List**: [Start_AllApps_List.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Start_AllApps_List.reg) *(Requires Windows build >= 26200)*
 
 ### Hide recommended section in the start menu
 
 This will hide the recommended section in the start menu, which shows recently added apps, recently opened files and app recommendations. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableStartRecommended`
 
 Registry files:
@@ -512,7 +501,7 @@ Registry files:
 
 This will remove the Phone Link integration in the start menu when you have a mobile device linked to your PC.
 
-Parameter: 
+Parameter:
 `-DisableStartPhoneLink`
 
 Registry files:
@@ -527,7 +516,7 @@ Registry files:
 
 This will turn off Bing web search results and Copilot integration in the Windows search experience. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableBing`
 
 Registry files:
@@ -540,11 +529,26 @@ Registry files:
 
 This will disable the Microsoft Store app suggestions in Windows search.
 
-Parameter: 
+Parameter:
 `-DisableStoreSearchSuggestions`
 
 
 *Requires Windows build >= 22621*
+
+
+### Optimize Windows search memory usage by disabling WebView2
+
+Reduces memory usage by preventing Windows search from using WebView2. This setting applies to all users.
+
+Parameter:
+`-DisableStartWebView2`
+
+Registry files:
+
+- **Apply:** [Disable_Start_WebView2.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Disable_Start_WebView2.reg)
+- **Undo:** [Enable_Start_WebView2.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Undo/Enable_Start_WebView2.reg)
+
+*Requires Windows build >= 22000*
 
 
 ## Taskbar
@@ -553,7 +557,7 @@ Parameter:
 
 By default, Windows 11 has the taskbar buttons centered. Enabling this setting will move the taskbar buttons to the left, similar to previous versions of Windows.
 
-Parameter: 
+Parameter:
 `-TaskbarAlignLeft`
 
 Registry files:
@@ -568,24 +572,21 @@ Registry files:
 
 This setting allows you to customize the appearance of the search box on the taskbar.
 
-Parameters: 
+Parameters:
 `-ShowSearchBoxTb` `-ShowSearchLabelTb` `-ShowSearchIconTb` `-HideSearchTb`
 
 Registry files:
 
-- **Show search box (Default)**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg)
-- **Show search icon and label**: [Show_Search_Icon_And_Label.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon_And_Label.reg)
-- **Show search icon only**: [Show_Search_Icon.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon.reg)
-- **Hide**: [Hide_Search_Taskbar.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Search_Taskbar.reg)
-
-*Requires Windows build >= 22000*
-
+- **Show search box (Default)**: [Show_Search_Box.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Box.reg) *(Requires Windows build >= 22000)*
+- **Show search icon and label**: [Show_Search_Icon_And_Label.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon_And_Label.reg) *(Requires Windows build >= 22000)*
+- **Show search icon only**: [Show_Search_Icon.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Search_Icon.reg) *(Requires Windows build >= 22000)*
+- **Hide**: [Hide_Search_Taskbar.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Search_Taskbar.reg) *(Requires Windows build >= 22000)*
 
 ### Hide 'Task view' button on the taskbar
 
 This will disable the 'Task view' button on the taskbar, which allows you to see all your open windows and virtual desktops.
 
-Parameter: 
+Parameter:
 `-HideTaskview`
 
 Registry files:
@@ -600,7 +601,7 @@ Registry files:
 
 This will disable the widgets features in Windows, including the widgets button on the taskbar and the widgets that can appear on the lock screen.
 
-Parameter: 
+Parameter:
 `-DisableWidgets`
 
 
@@ -609,7 +610,7 @@ Parameter:
 
 This will disable the Chat (meet now) icon on the taskbar.
 
-Parameter: 
+Parameter:
 `-HideChat`
 
 Registry files:
@@ -624,7 +625,7 @@ Registry files:
 
 When enabled, adds an 'End Task' option to the right-click context menu for apps in the taskbar, allowing you to quickly force close apps.
 
-Parameter: 
+Parameter:
 `-EnableEndTask`
 
 Registry files:
@@ -639,7 +640,7 @@ Registry files:
 
 When enabled, clicking on an app in the taskbar will switch to the last active window of that app, instead of only showing the thumbnail preview.
 
-Parameter: 
+Parameter:
 `-EnableLastActiveClick`
 
 Registry files:
@@ -654,49 +655,40 @@ Registry files:
 
 This setting allows you to choose where taskbar app buttons are shown when using multiple monitors.
 
-Parameters: 
+Parameters:
 `-MMTaskbarModeAll` `-MMTaskbarModeMainActive` `-MMTaskbarModeActive`
 
 Registry files:
 
-- **All taskbars (Default)**: [MMTaskbarMode_All.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_All.reg)
-- **Main taskbar and taskbar where window is open**: [MMTaskbarMode_Main_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Main_Active.reg)
-- **Taskbar where window is open**: [MMTaskbarMode_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Active.reg)
-
-*Requires Windows build >= 22000*
-
+- **All taskbars (Default)**: [MMTaskbarMode_All.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_All.reg) *(Requires Windows build >= 22000)*
+- **Main taskbar and taskbar where window is open**: [MMTaskbarMode_Main_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Main_Active.reg) *(Requires Windows build >= 22000)*
+- **Taskbar where window is open**: [MMTaskbarMode_Active.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/MMTaskbarMode_Active.reg) *(Requires Windows build >= 22000)*
 
 ### Combine taskbar buttons on the main display
 
 This setting allows you to choose how taskbar buttons are combined on the main display.
 
-Parameters: 
+Parameters:
 `-CombineTaskbarAlways` `-CombineTaskbarWhenFull` `-CombineTaskbarNever`
 
 Registry files:
 
-- **Always (Default)**: [Combine_Taskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Always.reg)
-- **When taskbar is full**: [Combine_Taskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_When_Full.reg)
-- **Never**: [Combine_Taskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Never.reg)
-
-*Requires Windows build >= 22000*
-
+- **Always (Default)**: [Combine_Taskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Always.reg) *(Requires Windows build >= 22000)*
+- **When taskbar is full**: [Combine_Taskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_When_Full.reg) *(Requires Windows build >= 22000)*
+- **Never**: [Combine_Taskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_Taskbar_Never.reg) *(Requires Windows build >= 22000)*
 
 ### Combine taskbar buttons on secondary displays
 
 This setting allows you to choose how taskbar buttons are combined on secondary displays.
 
-Parameters: 
+Parameters:
 `-CombineMMTaskbarAlways` `-CombineMMTaskbarWhenFull` `-CombineMMTaskbarNever`
 
 Registry files:
 
-- **Always (Default)**: [Combine_MMTaskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Always.reg)
-- **When taskbar is full**: [Combine_MMTaskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_When_Full.reg)
-- **Never**: [Combine_MMTaskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Never.reg)
-
-*Requires Windows build >= 22000*
-
+- **Always (Default)**: [Combine_MMTaskbar_Always.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Always.reg) *(Requires Windows build >= 22000)*
+- **When taskbar is full**: [Combine_MMTaskbar_When_Full.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_When_Full.reg) *(Requires Windows build >= 22000)*
+- **Never**: [Combine_MMTaskbar_Never.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Combine_MMTaskbar_Never.reg) *(Requires Windows build >= 22000)*
 
 ## File Explorer
 
@@ -704,7 +696,7 @@ Registry files:
 
 This setting allows you to choose the default location that File Explorer opens to.
 
-Parameters: 
+Parameters:
 `-ExplorerToHome` `-ExplorerToThisPC` `-ExplorerToDownloads` `-ExplorerToOneDrive`
 
 Registry files:
@@ -714,12 +706,11 @@ Registry files:
 - **Downloads**: [Launch_File_Explorer_To_Downloads.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_Downloads.reg)
 - **OneDrive**: [Launch_File_Explorer_To_OneDrive.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Launch_File_Explorer_To_OneDrive.reg)
 
-
 ### Show file extensions for known file types
 
 This will show file extensions for known file types. By default, Windows hides file extensions for known file types which can lead to confusion and security risks.
 
-Parameter: 
+Parameter:
 `-ShowKnownFileExt`
 
 Registry files:
@@ -732,7 +723,7 @@ Registry files:
 
 By default, Windows hides certain files, folders and drives to prevent accidental modification or deletion. Turn this on to show all files in File Explorer.
 
-Parameter: 
+Parameter:
 `-ShowHiddenFolders`
 
 Registry files:
@@ -745,7 +736,7 @@ Registry files:
 
 By default, Windows shows removable drives both under 'This PC' and in the navigation pane with its own entry. Enable this setting to only show removable drives under 'This PC'.
 
-Parameter: 
+Parameter:
 `-HideDupliDrive`
 
 Registry files:
@@ -758,7 +749,7 @@ Registry files:
 
 Hides the 'Home' section from the File Explorer navigation pane. Warning: This may prevent Quick access links from updating until you restart your PC or Windows Explorer.
 
-Parameter: 
+Parameter:
 `-HideHome`
 
 Registry files:
@@ -773,7 +764,7 @@ Registry files:
 
 Hides the 'Gallery' section from the File Explorer navigation pane.
 
-Parameter: 
+Parameter:
 `-HideGallery`
 
 Registry files:
@@ -788,7 +779,7 @@ Registry files:
 
 Hides the 'OneDrive' section from the File Explorer navigation pane.
 
-Parameter: 
+Parameter:
 `-HideOnedrive`
 
 Registry files:
@@ -801,7 +792,7 @@ Registry files:
 
 Hides the '3D objects' folder from the File Explorer navigation pane.
 
-Parameter: 
+Parameter:
 `-Hide3dObjects`
 
 Registry files:
@@ -816,7 +807,7 @@ Registry files:
 
 Hides the 'Music' folder from the File Explorer navigation pane.
 
-Parameter: 
+Parameter:
 `-HideMusic`
 
 Registry files:
@@ -831,7 +822,7 @@ Registry files:
 
 This setting will add common folders like Desktop, Documents, Downloads, Music, Pictures and Videos back to the 'This PC' page in File Explorer.
 
-Parameter: 
+Parameter:
 `-AddFoldersToThisPC`
 
 Registry files:
@@ -846,7 +837,7 @@ Registry files:
 
 Hides the 'Include in library' option from the File Explorer context menu.
 
-Parameter: 
+Parameter:
 `-HideIncludeInLibrary`
 
 Registry files:
@@ -861,7 +852,7 @@ Registry files:
 
 Hides the 'Give access to' option from the File Explorer context menu.
 
-Parameter: 
+Parameter:
 `-HideGiveAccessTo`
 
 Registry files:
@@ -876,7 +867,7 @@ Registry files:
 
 Hides the 'Share' option from the File Explorer context menu.
 
-Parameter: 
+Parameter:
 `-HideShare`
 
 Registry files:
@@ -891,7 +882,7 @@ Registry files:
 
 This setting allows you to choose where drive letters are shown in File Explorer.
 
-Parameters: 
+Parameters:
 `-ShowDriveLettersLast` `-ShowDriveLettersFirst` `-ShowNetworkDriveLettersFirst` `-HideDriveLetters`
 
 Registry files:
@@ -901,14 +892,13 @@ Registry files:
 - **Show network drive letters before drive label**: [Show_Network_Drive_Letters_First.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_Network_Drive_Letters_First.reg)
 - **Hide all drive letters**: [Hide_Drive_Letters.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Drive_Letters.reg)
 
-
 ## Multi-tasking
 
 ### Disable window snapping
 
 This will turn off the ability to snap windows to the sides or corners of the screen.
 
-Parameter: 
+Parameter:
 `-DisableWindowSnapping`
 
 Registry files:
@@ -921,7 +911,7 @@ Registry files:
 
 This will turn off app suggestions when you snap windows to the sides or corners of the screen.
 
-Parameter: 
+Parameter:
 `-DisableSnapAssist`
 
 Registry files:
@@ -936,7 +926,7 @@ Registry files:
 
 This will turn off the snap layout flyout that appears when you hover over the maximize button or drag windows to the top of the screen.
 
-Parameter: 
+Parameter:
 `-DisableSnapLayouts`
 
 Registry files:
@@ -951,18 +941,15 @@ Registry files:
 
 This setting allows you to choose whether to show tabs from apps (such as Edge browser tabs) when snapping windows or pressing Alt+Tab.
 
-Parameters: 
+Parameters:
 `-HideTabsInAltTab` `-Show3TabsInAltTab` `-Show5TabsInAltTab` `-Show20TabsInAltTab`
 
 Registry files:
 
-- **Don't show tabs**: [Hide_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Tabs_In_Alt_Tab.reg)
-- **Show 3 most recent tabs (Default)**: [Show_3_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_3_Tabs_In_Alt_Tab.reg)
-- **Show 5 most recent tabs**: [Show_5_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_5_Tabs_In_Alt_Tab.reg)
-- **Show 20 most recent tabs**: [Show_20_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_20_Tabs_In_Alt_Tab.reg)
-
-*Requires Windows build >= 22000*
-
+- **Don't show tabs**: [Hide_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Hide_Tabs_In_Alt_Tab.reg) *(Requires Windows build >= 22000)*
+- **Show 3 most recent tabs (Default)**: [Show_3_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_3_Tabs_In_Alt_Tab.reg) *(Requires Windows build >= 22000)*
+- **Show 5 most recent tabs**: [Show_5_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_5_Tabs_In_Alt_Tab.reg) *(Requires Windows build >= 22000)*
+- **Show 20 most recent tabs**: [Show_20_Tabs_In_Alt_Tab.reg](https://github.com/Raphire/Win11Debloat/blob/master/Regfiles/Show_20_Tabs_In_Alt_Tab.reg) *(Requires Windows build >= 22000)*
 
 ## Gaming
 
@@ -970,7 +957,7 @@ Registry files:
 
 This will disable the Xbox game/screen recording features included with the Game Bar app. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableDVR`
 
 Registry files:
@@ -983,7 +970,7 @@ Registry files:
 
 This will disable the Game Bar integration with games and controllers. This stops annoying ms-gamebar popups when launching games or connecting a controller.
 
-Parameter: 
+Parameter:
 `-DisableGameBarIntegration`
 
 Registry files:
@@ -998,7 +985,7 @@ Registry files:
 
 Removes the 'Home' page from the Settings app.
 
-Parameter: 
+Parameter:
 `-DisableSettingsHome`
 
 Registry files:
@@ -1013,7 +1000,7 @@ Registry files:
 
 This will disable Brave's built-in AI features, Crypto wallet, News, Rewards, Talk and VPN. This feature uses policies, which will lock down certain settings.
 
-Parameter: 
+Parameter:
 `-DisableBraveBloat`
 
 Registry files:
@@ -1026,9 +1013,9 @@ Registry files:
 
 ### Enable Windows Sandbox
 
-Windows Sandbox is a lightweight desktop environment for safely running applications in isolation. Software installed inside the Windows Sandbox environment remains 'sandboxed' and runs separately from the host machine. Only supported on Windows 11 Pro, Workstation, and Enterprise editions.
+Windows Sandbox is a lightweight desktop environment for safely running applications in isolation. Software installed inside the Windows Sandbox environment remains 'sandboxed' and runs separately from the host machine. Only supported on Windows 11 Pro, Workstation, Enterprise, and Education editions.
 
-Parameter: 
+Parameter:
 `-EnableWindowsSandbox`
 
 
@@ -1039,10 +1026,8 @@ Parameter:
 
 Windows Subsystem for Linux allows you to run a Linux environment directly on Windows without the need for a virtual machine.
 
-Parameter: 
+Parameter:
 `-EnableWindowsSubsystemForLinux`
 
 
 *Requires Windows build >= 22000*
-
-
