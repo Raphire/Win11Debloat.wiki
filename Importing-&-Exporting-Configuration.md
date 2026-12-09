@@ -53,7 +53,7 @@ Every time you run Win11Debloat, the script automatically saves the selected app
 
 #### Through the graphical interface
 
-Launch the script and choose **Custom Setup**. On the **App Removal** and **System Tweaks** pages, you should see the **Previously selected apps** and **Previously selected settings** options in the **Quick Select** menu. Tick these to quickly select your previously used settings.
+Launch the script and choose **Custom Mode**. On the **App Removal** and **System Tweaks** pages, you should see the **Previously selected apps** and **Previously selected settings** options in the **Quick Select** menu. Tick these to quickly select your previously used settings.
 
 #### Through the command-line
 
