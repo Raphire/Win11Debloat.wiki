@@ -1,6 +1,6 @@
 Win11Debloat's **Default Mode** allows you to quickly and easily apply the changes that are recommended for most people. This includes removing many annoying distractions, disabling telemetry and tracking and optionally uninstalling a wide range of apps.
 
-You can apply the default settings quickly by selecting **Default Mode** in the menu, or in the **Custom Mode** by ticking the **Default apps** and **Default settings** options under the **Quick Select** menu. You can even bypass the graphical interface all together by running the script with either the `-RunDefaults` or `-RunDefaultsLite` parameter. Using the `-RunDefaults` parameter will apply the default settings and remove the default selection of apps. While using the `-RunDefaultsLite` parameter will apply the default settings without removing any apps. Example:
+You can apply the default settings quickly by selecting **Default Mode** in the menu, or in the **Custom Setup** by ticking the **Default apps** and **Default settings** options under the **Quick Select** menu. You can even bypass the graphical interface all together by running the script with either the `-RunDefaults` or `-RunDefaultsLite` parameter. Using the `-RunDefaults` parameter will apply the default settings and remove the default selection of apps. While using the `-RunDefaultsLite` parameter will apply the default settings without removing any apps. Example:
 ```Powershell
 & ([scriptblock]::Create((irm "https://debloat.raphi.re/"))) -RunDefaults
 ```
@@ -19,7 +19,6 @@ You can apply the default settings quickly by selecting **Default Mode** in the 
 - Disable Microsoft Store app suggestions in search (Requires Windows build >= 22621)
 - Disable Microsoft Copilot (Requires Windows build >= 22621)
 - Disable Windows Recall (Requires Windows build >= 22621)
-- Disable Click To Do, AI text & image analysis (Requires Windows build >= 22621)
 - Prevent AI service from starting automatically (Requires Windows build >= 22621)
 - Disable widgets on the taskbar & lock screen
 - Hide Chat (meet now) icon on the taskbar (Requires Windows build <= 22621)
