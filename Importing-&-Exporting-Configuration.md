@@ -9,7 +9,7 @@ Win11Debloat allows you to easily export your selected apps, tweaks and deployme
 
 1. Launch Win11Debloat.
 2. In the main window, select the apps, tweaks and deployment options you wish to save, just like you would normally.
-3. Open the script menu in the top left and click **Export config**.
+3. Open the script menu in the top right and click **Export config**.
 4. The **Export Configuration** window appears, listing the three categories (Applications, System Tweaks and Deployment Settings). Each category shows a short summary of what's currently selected. Any category with nothing selected is greyed out.
 5. Tick the categories you wish to include in the export and click **Export Settings**.
 6. A save dialog appears, pick a location and hit **Save**.
