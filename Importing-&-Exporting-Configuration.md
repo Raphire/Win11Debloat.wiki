@@ -30,7 +30,7 @@ It is not currently possible to export a configuration via the command-line inte
 3. An open dialog appears. Browse to the config file you wish to import.
 4. The **Import Configuration** window appears, listing the same three categories as the export window. Each category shows a summary of the settings included in the config. Any category that isn't present in the file is greyed out.
 5. Tick the categories you wish to import and click **Import Settings**.
-6. You'll be taken to the **Review Changes** tab where you can review the imported changes and apply them.
+6. You'll be taken to the **Deployment Settings** tab where you can review the imported changes and apply them.
 
 #### Through the command-line
 
