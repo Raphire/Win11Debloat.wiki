@@ -20,6 +20,10 @@ On [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) yo
 
 All of the changes made by Win11Debloat can easily be reverted and almost all of the apps can be reinstalled through the Microsoft Store. Most changes can be reverted by running the script again and unchecking the tweak you want to undo. It is also possible to restore a registry backup to undo all of the system registry settings that were changed by the script. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes) for more information.
 
+### Will my changes survive Windows updates?
+
+Usually, but major updates can reset some settings or bring back removed apps. If that happens, run the script again.
+
 ### Why do some settings say "managed by your organization"?
 
 Unlike what the message may suggest, your machine/browser is not actually managed by any organization. This message shows up because Win11Debloat uses local machine policies to change certain settings in Windows and Microsoft Edge. Policies are normally used by organisations to change and lock certain settings, which is why the message shows up. We try to avoid using policies as much as possible, but for some settings it's the only way to apply the respective changes. If you wish, you can remove the message by [reverting the changes](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes) made by the script.
