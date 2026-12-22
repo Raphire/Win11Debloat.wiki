@@ -12,13 +12,13 @@ Win11Debloat is a lightweight, easy to use PowerShell script that allows you to 
 
 Win11Debloat works for both Windows 10 and Windows 11. However, some features may be limited to specific Windows versions.
 
-### What changes are included as part of the default settings?
+### What do the default settings change?
 
-On [this page](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings) you can find a full list of all changes included in the default settings.
+The default settings are designed to improve your everyday Windows experience while minimizing compatibility issues. They remove selected preinstalled apps and disable telemetry, ads, suggestions, widgets, Copilot, and Recall. [See the full list of default changes](https://github.com/Raphire/Win11Debloat/wiki/Default-Settings).
 
 ### Can I undo changes made by Win11Debloat?
 
-All of the changes made by Win11Debloat can easily be reverted and almost all of the apps can be reinstalled through the Microsoft Store. Most changes can be reverted by running the script again and unchecking the tweak you want to undo. It is also possible to restore a registry backup to undo all of the system registry settings that were changed by the script. Click [here](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes) for more information.
+Most changes can be undone by running the script again and unchecking the tweaks you want to undo. You can also restore a registry backup to undo all registry changes made by the script. Almost all removed apps can be reinstalled from the Microsoft Store. [Learn how to undo changes](https://github.com/Raphire/Win11Debloat/wiki/Reverting-Changes).
 
 ### Will my changes survive Windows updates?
 
